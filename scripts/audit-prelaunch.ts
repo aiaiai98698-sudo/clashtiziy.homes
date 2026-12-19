@@ -51,7 +51,8 @@ function main() {
   const distFiles = walkFiles(DIST_DIR)
   for (const df of distFiles) {
     const rel = path.relative(DIST_DIR, df)
-    if (rel.endsWith('.txt') && rel !== 'robots.txt' && rel !== 'llms.txt') {
+    const isIndexNowKeyFile = /^[0-9a-f]{32}\.txt$/.test(rel)
+    if (rel.endsWith('.txt') && rel !== 'robots.txt' && rel !== 'llms.txt' && !isIndexNowKeyFile) {
       errors.push(`Unexpected TXT file inside public dist: ${rel}`)
     }
     if (rel.includes('review-ledger') || rel.includes('affiliate-links')) {
