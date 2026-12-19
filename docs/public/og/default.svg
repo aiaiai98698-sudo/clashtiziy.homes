@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" fill="none">
+  <defs>
+    <linearGradient id="og-bg" x1="0" y1="0" x2="1200" y2="630" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="55%" stop-color="#F2F7FF"/>
+      <stop offset="100%" stop-color="#DCEBFF"/>
+    </linearGradient>
+    <linearGradient id="og-wing1" x1="720" y1="260" x2="1080" y2="120" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#246BFF"/>
+      <stop offset="100%" stop-color="#1556ED"/>
+    </linearGradient>
+    <linearGradient id="og-wing2" x1="880" y1="360" x2="1080" y2="120" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#1556ED"/>
+      <stop offset="100%" stop-color="#0E3FB8"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#og-bg)"/>
+  <circle cx="960" cy="480" r="220" fill="#FFFFFF" opacity="0.65"/>
+  <circle cx="810" cy="520" r="150" fill="#FFFFFF" opacity="0.8"/>
+  <circle cx="1110" cy="540" r="170" fill="#FFFFFF" opacity="0.85"/>
+  <path d="M510 515C620 535 725 495 815 415" stroke="#246BFF" stroke-width="5" stroke-linecap="round" stroke-dasharray="12 16" opacity="0.72"/>
+  <path d="M1070 130L730 270l128 52L1070 130z" fill="url(#og-wing1)"/>
+  <path d="M1070 130L858 322l34 110 52-70L1070 130z" fill="#FFFFFF"/>
+  <path d="M1070 130L944 362l82 54L1070 130z" fill="url(#og-wing2)"/>
+  <path d="M858 322l86 40-52 70-34-110z" fill="#C7DCFF"/>
+  <rect x="76" y="74" width="196" height="38" rx="19" fill="#EAF3FF" stroke="#CFE1FF" stroke-width="1.5"/>
+  <text x="102" y="99" fill="#1556ED" font-family="-apple-system,BlinkMacSystemFont,PingFang SC,Microsoft YaHei,sans-serif" font-size="16" font-weight="700" letter-spacing="1.2">CLASH TIZIY · 独立研究</text>
+  <text x="76" y="218" fill="#101D36" font-family="-apple-system,BlinkMacSystemFont,PingFang SC,Microsoft YaHei,sans-serif" font-size="64" font-weight="800">选机场，</text>
+  <text x="76" y="298" fill="#1556ED" font-family="-apple-system,BlinkMacSystemFont,PingFang SC,Microsoft YaHei,sans-serif" font-size="64" font-weight="800">先算清流量</text>
+  <text x="76" y="368" fill="#52647D" font-family="-apple-system,BlinkMacSystemFont,PingFang SC,Microsoft YaHei,sans-serif" font-size="25">34 家品牌档案 · 231 条原始套餐记录 · 28 款客户端兼容性</text>
+  <text x="76" y="408" fill="#52647D" font-family="-apple-system,BlinkMacSystemFont,PingFang SC,Microsoft YaHei,sans-serif" font-size="25">看懂真实付款、流量重置规则与消费决策工具</text>
+  <text x="76" y="544" fill="#101D36" font-family="-apple-system,BlinkMacSystemFont,PingFang SC,Microsoft YaHei,sans-serif" font-size="24" font-weight="700">clash梯子云</text>
+  <text x="234" y="544" fill="#52647D" font-family="-apple-system,BlinkMacSystemFont,PingFang SC,Microsoft YaHei,sans-serif" font-size="22">clashtiziy.homes</text>
+</svg>

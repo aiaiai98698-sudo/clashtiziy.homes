@@ -1,0 +1,6640 @@
+{
+  "generatedAt": "2026-12-19",
+  "counts": {
+    "coreKeywords": 14,
+    "brandCandidateKeywords": 816,
+    "clientCandidateKeywords": 336,
+    "shortDramaCandidateKeywords": 480
+  },
+  "coreKeywords": [
+    {
+      "keyword": "机场推荐",
+      "intent": "商业决策",
+      "priority": "P0",
+      "cluster": "核心选购",
+      "canonicalUrl": "/"
+    },
+    {
+      "keyword": "Clash订阅怎么选",
+      "intent": "消费决策",
+      "priority": "P0",
+      "cluster": "核心选购",
+      "canonicalUrl": "/plans/match/"
+    },
+    {
+      "keyword": "Clash机场套餐对比",
+      "intent": "价格对比",
+      "priority": "P0",
+      "cluster": "套餐研究",
+      "canonicalUrl": "/plans/"
+    },
+    {
+      "keyword": "机场流量计算器",
+      "intent": "消费工具",
+      "priority": "P0",
+      "cluster": "消费工具",
+      "canonicalUrl": "/plans/usage/"
+    },
+    {
+      "keyword": "机场品牌横向对比",
+      "intent": "横向比较",
+      "priority": "P1",
+      "cluster": "横向比较",
+      "canonicalUrl": "/plans/compare/"
+    },
+    {
+      "keyword": "100元以内年付机场对比",
+      "intent": "百元年付研究",
+      "priority": "P1",
+      "cluster": "数据研究",
+      "canonicalUrl": "/lab/annual/"
+    },
+    {
+      "keyword": "机场年付和月付哪个好",
+      "intent": "周期研究",
+      "priority": "P1",
+      "cluster": "套餐研究",
+      "canonicalUrl": "/plans/cycles/"
+    },
+    {
+      "keyword": "机场不限时套餐怎么选",
+      "intent": "总量包研究",
+      "priority": "P1",
+      "cluster": "套餐研究",
+      "canonicalUrl": "/plans/lifetime/"
+    },
+    {
+      "keyword": "光速云套餐怎么选",
+      "intent": "主推品牌评测",
+      "priority": "P0",
+      "cluster": "品牌深评",
+      "canonicalUrl": "/brands/guangsuyun/"
+    },
+    {
+      "keyword": "机场客户端兼容性查询",
+      "intent": "兼容性工具",
+      "priority": "P1",
+      "cluster": "客户端",
+      "canonicalUrl": "/clients/platform/"
+    },
+    {
+      "keyword": "Clash Verge Rev使用指南",
+      "intent": "客户端教程",
+      "priority": "P2",
+      "cluster": "客户端",
+      "canonicalUrl": "/clients/clash-verge-rev/"
+    },
+    {
+      "keyword": "订阅失败与节点超时排查",
+      "intent": "故障诊断",
+      "priority": "P2",
+      "cluster": "故障诊断",
+      "canonicalUrl": "/guide/diagnose/"
+    },
+    {
+      "keyword": "IEPL与IPLC专线区别",
+      "intent": "网络技术",
+      "priority": "P2",
+      "cluster": "网络技术",
+      "canonicalUrl": "/guide/network/"
+    },
+    {
+      "keyword": "AI短剧与AI漫剧制作工具",
+      "intent": "扩展专题",
+      "priority": "P3",
+      "cluster": "AI短剧",
+      "canonicalUrl": "/ai/short-drama/"
+    }
+  ],
+  "brandKeywords": [
+    {
+      "brandSlug": "guangsuyun",
+      "brandName": "光速云",
+      "keyword": "光速云机场",
+      "intent": "品牌认知",
+      "priority": "P1",
+      "canonicalUrl": "/brands/guangsuyun/"
+    },
+    {
+      "brandSlug": "guangsuyun",
+      "brandName": "光速云",
+      "keyword": "光速云评测",
+      "intent": "商业研究",
+      "priority": "P1",
+      "canonicalUrl": "/brands/guangsuyun/"
+    },
+    {
+      "brandSlug": "guangsuyun",
+      "brandName": "光速云",
+      "keyword": "光速云套餐价格",
+      "intent": "商业调查",
+      "priority": "P1",
+      "canonicalUrl": "/brands/guangsuyun/"
+    },
+    {
+      "brandSlug": "guangsuyun",
+      "brandName": "光速云",
+      "keyword": "光速云 99元年付",
+      "intent": "商业调查",
+      "priority": "P1",
+      "canonicalUrl": "/brands/guangsuyun/"
+    },
+    {
+      "brandSlug": "guangsuyun",
+      "brandName": "光速云",
+      "keyword": "光速云 147元不限时",
+      "intent": "商业调查",
+      "priority": "P1",
+      "canonicalUrl": "/brands/guangsuyun/"
+    },
+    {
+      "brandSlug": "guangsuyun",
+      "brandName": "光速云",
+      "keyword": "光速云 极速版168GB",
+      "intent": "商业调查",
+      "priority": "P1",
+      "canonicalUrl": "/brands/guangsuyun/"
+    },
+    {
+      "brandSlug": "guangsuyun",
+      "brandName": "光速云",
+      "keyword": "光速云 量子版568GB",
+      "intent": "商业调查",
+      "priority": "P1",
+      "canonicalUrl": "/brands/guangsuyun/"
+    },
+    {
+      "brandSlug": "guangsuyun",
+      "brandName": "光速云",
+      "keyword": "光速云 定制套餐",
+      "intent": "商业调查",
+      "priority": "P1",
+      "canonicalUrl": "/brands/guangsuyun/"
+    },
+    {
+      "brandSlug": "guangsuyun",
+      "brandName": "光速云",
+      "keyword": "光速云怎么样",
+      "intent": "商业调查",
+      "priority": "P1",
+      "canonicalUrl": "/brands/guangsuyun/"
+    },
+    {
+      "brandSlug": "guangsuyun",
+      "brandName": "光速云",
+      "keyword": "光速云注册链接",
+      "intent": "导航型",
+      "priority": "P1",
+      "canonicalUrl": "/brands/guangsuyun/"
+    },
+    {
+      "brandSlug": "guangsuyun",
+      "brandName": "光速云",
+      "keyword": "光速云优惠码",
+      "intent": "交易条件",
+      "priority": "P1",
+      "canonicalUrl": "/brands/guangsuyun/"
+    },
+    {
+      "brandSlug": "guangsuyun",
+      "brandName": "光速云",
+      "keyword": "光速云 AMM优惠码",
+      "intent": "交易条件",
+      "priority": "P1",
+      "canonicalUrl": "/brands/guangsuyun/"
+    },
+    {
+      "brandSlug": "guangsuyun",
+      "brandName": "光速云",
+      "keyword": "光速云客户端",
+      "intent": "技术信息",
+      "priority": "P1",
+      "canonicalUrl": "/brands/guangsuyun/"
+    },
+    {
+      "brandSlug": "guangsuyun",
+      "brandName": "光速云",
+      "keyword": "光速云使用教程",
+      "intent": "技术信息",
+      "priority": "P1",
+      "canonicalUrl": "/brands/guangsuyun/"
+    },
+    {
+      "brandSlug": "guangsuyun",
+      "brandName": "光速云",
+      "keyword": "光速云 Clash订阅",
+      "intent": "技术信息",
+      "priority": "P1",
+      "canonicalUrl": "/brands/guangsuyun/"
+    },
+    {
+      "brandSlug": "guangsuyun",
+      "brandName": "光速云",
+      "keyword": "光速云 Shadowrocket兼容",
+      "intent": "技术信息",
+      "priority": "P1",
+      "canonicalUrl": "/brands/guangsuyun/"
+    },
+    {
+      "brandSlug": "guangsuyun",
+      "brandName": "光速云",
+      "keyword": "光速云节点与线路",
+      "intent": "技术信息",
+      "priority": "P1",
+      "canonicalUrl": "/brands/guangsuyun/"
+    },
+    {
+      "brandSlug": "guangsuyun",
+      "brandName": "光速云",
+      "keyword": "光速云退款政策",
+      "intent": "售后信息",
+      "priority": "P1",
+      "canonicalUrl": "/brands/guangsuyun/"
+    },
+    {
+      "brandSlug": "guangsuyun",
+      "brandName": "光速云",
+      "keyword": "光速云适合什么人",
+      "intent": "消费研究",
+      "priority": "P1",
+      "canonicalUrl": "/brands/guangsuyun/"
+    },
+    {
+      "brandSlug": "guangsuyun",
+      "brandName": "光速云",
+      "keyword": "光速云运营状态",
+      "intent": "事实核验",
+      "priority": "P1",
+      "canonicalUrl": "/brands/guangsuyun/"
+    },
+    {
+      "brandSlug": "guangsuyun",
+      "brandName": "光速云",
+      "keyword": "光速云 节点地区",
+      "intent": "事实核验",
+      "priority": "P1",
+      "canonicalUrl": "/brands/guangsuyun/"
+    },
+    {
+      "brandSlug": "guangsuyun",
+      "brandName": "光速云",
+      "keyword": "光速云 历史测速",
+      "intent": "事实核验",
+      "priority": "P1",
+      "canonicalUrl": "/brands/guangsuyun/"
+    },
+    {
+      "brandSlug": "guangsuyun",
+      "brandName": "光速云",
+      "keyword": "光速云 IEPL和IPLC",
+      "intent": "技术或消费信息",
+      "priority": "P1",
+      "canonicalUrl": "/brands/guangsuyun/"
+    },
+    {
+      "brandSlug": "guangsuyun",
+      "brandName": "光速云",
+      "keyword": "光速云 ChatGPT可用性",
+      "intent": "场景核查",
+      "priority": "P1",
+      "canonicalUrl": "/brands/guangsuyun/"
+    },
+    {
+      "brandSlug": "twilight",
+      "brandName": "暮光加速",
+      "keyword": "暮光加速机场",
+      "intent": "品牌认知",
+      "priority": "P1",
+      "canonicalUrl": "/brands/twilight/"
+    },
+    {
+      "brandSlug": "twilight",
+      "brandName": "暮光加速",
+      "keyword": "暮光加速评测",
+      "intent": "商业研究",
+      "priority": "P1",
+      "canonicalUrl": "/brands/twilight/"
+    },
+    {
+      "brandSlug": "twilight",
+      "brandName": "暮光加速",
+      "keyword": "暮光加速套餐价格",
+      "intent": "商业调查",
+      "priority": "P1",
+      "canonicalUrl": "/brands/twilight/"
+    },
+    {
+      "brandSlug": "twilight",
+      "brandName": "暮光加速",
+      "keyword": "暮光加速 20元120GB",
+      "intent": "商业调查",
+      "priority": "P1",
+      "canonicalUrl": "/brands/twilight/"
+    },
+    {
+      "brandSlug": "twilight",
+      "brandName": "暮光加速",
+      "keyword": "暮光加速 109元年付",
+      "intent": "商业调查",
+      "priority": "P1",
+      "canonicalUrl": "/brands/twilight/"
+    },
+    {
+      "brandSlug": "twilight",
+      "brandName": "暮光加速",
+      "keyword": "暮光加速 150GB不限时",
+      "intent": "商业调查",
+      "priority": "P1",
+      "canonicalUrl": "/brands/twilight/"
+    },
+    {
+      "brandSlug": "twilight",
+      "brandName": "暮光加速",
+      "keyword": "暮光加速 400GB不限时",
+      "intent": "商业调查",
+      "priority": "P1",
+      "canonicalUrl": "/brands/twilight/"
+    },
+    {
+      "brandSlug": "twilight",
+      "brandName": "暮光加速",
+      "keyword": "暮光加速 800GB不限时",
+      "intent": "商业调查",
+      "priority": "P1",
+      "canonicalUrl": "/brands/twilight/"
+    },
+    {
+      "brandSlug": "twilight",
+      "brandName": "暮光加速",
+      "keyword": "暮光加速 多设备",
+      "intent": "商业调查",
+      "priority": "P1",
+      "canonicalUrl": "/brands/twilight/"
+    },
+    {
+      "brandSlug": "twilight",
+      "brandName": "暮光加速",
+      "keyword": "暮光加速怎么样",
+      "intent": "商业调查",
+      "priority": "P1",
+      "canonicalUrl": "/brands/twilight/"
+    },
+    {
+      "brandSlug": "twilight",
+      "brandName": "暮光加速",
+      "keyword": "暮光加速注册链接",
+      "intent": "导航型",
+      "priority": "P1",
+      "canonicalUrl": "/brands/twilight/"
+    },
+    {
+      "brandSlug": "twilight",
+      "brandName": "暮光加速",
+      "keyword": "暮光加速优惠码",
+      "intent": "交易条件",
+      "priority": "P1",
+      "canonicalUrl": "/brands/twilight/"
+    },
+    {
+      "brandSlug": "twilight",
+      "brandName": "暮光加速",
+      "keyword": "暮光加速客户端",
+      "intent": "技术信息",
+      "priority": "P1",
+      "canonicalUrl": "/brands/twilight/"
+    },
+    {
+      "brandSlug": "twilight",
+      "brandName": "暮光加速",
+      "keyword": "暮光加速使用教程",
+      "intent": "技术信息",
+      "priority": "P1",
+      "canonicalUrl": "/brands/twilight/"
+    },
+    {
+      "brandSlug": "twilight",
+      "brandName": "暮光加速",
+      "keyword": "暮光加速节点与线路",
+      "intent": "技术信息",
+      "priority": "P1",
+      "canonicalUrl": "/brands/twilight/"
+    },
+    {
+      "brandSlug": "twilight",
+      "brandName": "暮光加速",
+      "keyword": "暮光加速退款政策",
+      "intent": "售后信息",
+      "priority": "P1",
+      "canonicalUrl": "/brands/twilight/"
+    },
+    {
+      "brandSlug": "twilight",
+      "brandName": "暮光加速",
+      "keyword": "暮光加速适合什么人",
+      "intent": "消费研究",
+      "priority": "P1",
+      "canonicalUrl": "/brands/twilight/"
+    },
+    {
+      "brandSlug": "twilight",
+      "brandName": "暮光加速",
+      "keyword": "暮光加速运营状态",
+      "intent": "事实核验",
+      "priority": "P1",
+      "canonicalUrl": "/brands/twilight/"
+    },
+    {
+      "brandSlug": "twilight",
+      "brandName": "暮光加速",
+      "keyword": "暮光加速 定制节点",
+      "intent": "事实核验",
+      "priority": "P1",
+      "canonicalUrl": "/brands/twilight/"
+    },
+    {
+      "brandSlug": "twilight",
+      "brandName": "暮光加速",
+      "keyword": "暮光加速 暮光基础版",
+      "intent": "技术或消费信息",
+      "priority": "P1",
+      "canonicalUrl": "/brands/twilight/"
+    },
+    {
+      "brandSlug": "twilight",
+      "brandName": "暮光加速",
+      "keyword": "暮光加速 暮光标准版",
+      "intent": "技术或消费信息",
+      "priority": "P1",
+      "canonicalUrl": "/brands/twilight/"
+    },
+    {
+      "brandSlug": "twilight",
+      "brandName": "暮光加速",
+      "keyword": "暮光加速 BGP调度",
+      "intent": "技术或消费信息",
+      "priority": "P1",
+      "canonicalUrl": "/brands/twilight/"
+    },
+    {
+      "brandSlug": "twilight",
+      "brandName": "暮光加速",
+      "keyword": "暮光加速 muguang5555",
+      "intent": "技术或消费信息",
+      "priority": "P1",
+      "canonicalUrl": "/brands/twilight/"
+    },
+    {
+      "brandSlug": "twilight",
+      "brandName": "暮光加速",
+      "keyword": "暮光加速 AI办公",
+      "intent": "场景核查",
+      "priority": "P1",
+      "canonicalUrl": "/brands/twilight/"
+    },
+    {
+      "brandSlug": "flycat",
+      "brandName": "飞猫云",
+      "keyword": "飞猫云机场",
+      "intent": "品牌认知",
+      "priority": "P1",
+      "canonicalUrl": "/brands/flycat/"
+    },
+    {
+      "brandSlug": "flycat",
+      "brandName": "飞猫云",
+      "keyword": "飞猫云评测",
+      "intent": "商业研究",
+      "priority": "P1",
+      "canonicalUrl": "/brands/flycat/"
+    },
+    {
+      "brandSlug": "flycat",
+      "brandName": "飞猫云",
+      "keyword": "飞猫云套餐价格",
+      "intent": "商业调查",
+      "priority": "P1",
+      "canonicalUrl": "/brands/flycat/"
+    },
+    {
+      "brandSlug": "flycat",
+      "brandName": "飞猫云",
+      "keyword": "飞猫云 84元学生版",
+      "intent": "商业调查",
+      "priority": "P1",
+      "canonicalUrl": "/brands/flycat/"
+    },
+    {
+      "brandSlug": "flycat",
+      "brandName": "飞猫云",
+      "keyword": "飞猫云 50GB年付",
+      "intent": "商业调查",
+      "priority": "P1",
+      "canonicalUrl": "/brands/flycat/"
+    },
+    {
+      "brandSlug": "flycat",
+      "brandName": "飞猫云",
+      "keyword": "飞猫云 星耀版150GB",
+      "intent": "商业调查",
+      "priority": "P1",
+      "canonicalUrl": "/brands/flycat/"
+    },
+    {
+      "brandSlug": "flycat",
+      "brandName": "飞猫云",
+      "keyword": "飞猫云 星环版300GB",
+      "intent": "商业调查",
+      "priority": "P1",
+      "canonicalUrl": "/brands/flycat/"
+    },
+    {
+      "brandSlug": "flycat",
+      "brandName": "飞猫云",
+      "keyword": "飞猫云 银河版600GB",
+      "intent": "商业调查",
+      "priority": "P1",
+      "canonicalUrl": "/brands/flycat/"
+    },
+    {
+      "brandSlug": "flycat",
+      "brandName": "飞猫云",
+      "keyword": "飞猫云 宇宙版1000GB",
+      "intent": "商业调查",
+      "priority": "P1",
+      "canonicalUrl": "/brands/flycat/"
+    },
+    {
+      "brandSlug": "flycat",
+      "brandName": "飞猫云",
+      "keyword": "飞猫云 不限时1000GB",
+      "intent": "商业调查",
+      "priority": "P1",
+      "canonicalUrl": "/brands/flycat/"
+    },
+    {
+      "brandSlug": "flycat",
+      "brandName": "飞猫云",
+      "keyword": "飞猫云怎么样",
+      "intent": "商业调查",
+      "priority": "P1",
+      "canonicalUrl": "/brands/flycat/"
+    },
+    {
+      "brandSlug": "flycat",
+      "brandName": "飞猫云",
+      "keyword": "飞猫云注册链接",
+      "intent": "导航型",
+      "priority": "P1",
+      "canonicalUrl": "/brands/flycat/"
+    },
+    {
+      "brandSlug": "flycat",
+      "brandName": "飞猫云",
+      "keyword": "飞猫云优惠码",
+      "intent": "交易条件",
+      "priority": "P1",
+      "canonicalUrl": "/brands/flycat/"
+    },
+    {
+      "brandSlug": "flycat",
+      "brandName": "飞猫云",
+      "keyword": "飞猫云客户端",
+      "intent": "技术信息",
+      "priority": "P1",
+      "canonicalUrl": "/brands/flycat/"
+    },
+    {
+      "brandSlug": "flycat",
+      "brandName": "飞猫云",
+      "keyword": "飞猫云使用教程",
+      "intent": "技术信息",
+      "priority": "P1",
+      "canonicalUrl": "/brands/flycat/"
+    },
+    {
+      "brandSlug": "flycat",
+      "brandName": "飞猫云",
+      "keyword": "飞猫云 专属客户端",
+      "intent": "技术信息",
+      "priority": "P1",
+      "canonicalUrl": "/brands/flycat/"
+    },
+    {
+      "brandSlug": "flycat",
+      "brandName": "飞猫云",
+      "keyword": "飞猫云 第三方订阅",
+      "intent": "技术信息",
+      "priority": "P1",
+      "canonicalUrl": "/brands/flycat/"
+    },
+    {
+      "brandSlug": "flycat",
+      "brandName": "飞猫云",
+      "keyword": "飞猫云节点与线路",
+      "intent": "技术信息",
+      "priority": "P1",
+      "canonicalUrl": "/brands/flycat/"
+    },
+    {
+      "brandSlug": "flycat",
+      "brandName": "飞猫云",
+      "keyword": "飞猫云退款政策",
+      "intent": "售后信息",
+      "priority": "P1",
+      "canonicalUrl": "/brands/flycat/"
+    },
+    {
+      "brandSlug": "flycat",
+      "brandName": "飞猫云",
+      "keyword": "飞猫云适合什么人",
+      "intent": "消费研究",
+      "priority": "P1",
+      "canonicalUrl": "/brands/flycat/"
+    },
+    {
+      "brandSlug": "flycat",
+      "brandName": "飞猫云",
+      "keyword": "飞猫云运营状态",
+      "intent": "事实核验",
+      "priority": "P1",
+      "canonicalUrl": "/brands/flycat/"
+    },
+    {
+      "brandSlug": "flycat",
+      "brandName": "飞猫云",
+      "keyword": "飞猫云 登录使用",
+      "intent": "技术或消费信息",
+      "priority": "P1",
+      "canonicalUrl": "/brands/flycat/"
+    },
+    {
+      "brandSlug": "flycat",
+      "brandName": "飞猫云",
+      "keyword": "飞猫云 flycat888",
+      "intent": "技术或消费信息",
+      "priority": "P1",
+      "canonicalUrl": "/brands/flycat/"
+    },
+    {
+      "brandSlug": "flycat",
+      "brandName": "飞猫云",
+      "keyword": "飞猫云 新手机场",
+      "intent": "技术或消费信息",
+      "priority": "P1",
+      "canonicalUrl": "/brands/flycat/"
+    },
+    {
+      "brandSlug": "breezenet",
+      "brandName": "微风网络",
+      "keyword": "微风网络机场",
+      "intent": "品牌认知",
+      "priority": "P1",
+      "canonicalUrl": "/brands/breezenet/"
+    },
+    {
+      "brandSlug": "breezenet",
+      "brandName": "微风网络",
+      "keyword": "微风网络评测",
+      "intent": "商业研究",
+      "priority": "P1",
+      "canonicalUrl": "/brands/breezenet/"
+    },
+    {
+      "brandSlug": "breezenet",
+      "brandName": "微风网络",
+      "keyword": "微风网络套餐价格",
+      "intent": "商业调查",
+      "priority": "P1",
+      "canonicalUrl": "/brands/breezenet/"
+    },
+    {
+      "brandSlug": "breezenet",
+      "brandName": "微风网络",
+      "keyword": "微风网络 清风137元",
+      "intent": "商业调查",
+      "priority": "P1",
+      "canonicalUrl": "/brands/breezenet/"
+    },
+    {
+      "brandSlug": "breezenet",
+      "brandName": "微风网络",
+      "keyword": "微风网络 乘风27元",
+      "intent": "商业调查",
+      "priority": "P1",
+      "canonicalUrl": "/brands/breezenet/"
+    },
+    {
+      "brandSlug": "breezenet",
+      "brandName": "微风网络",
+      "keyword": "微风网络 破风500GB",
+      "intent": "商业调查",
+      "priority": "P1",
+      "canonicalUrl": "/brands/breezenet/"
+    },
+    {
+      "brandSlug": "breezenet",
+      "brandName": "微风网络",
+      "keyword": "微风网络 御风1200GB",
+      "intent": "商业调查",
+      "priority": "P1",
+      "canonicalUrl": "/brands/breezenet/"
+    },
+    {
+      "brandSlug": "breezenet",
+      "brandName": "微风网络",
+      "keyword": "微风网络 旧价格区别",
+      "intent": "商业调查",
+      "priority": "P1",
+      "canonicalUrl": "/brands/breezenet/"
+    },
+    {
+      "brandSlug": "breezenet",
+      "brandName": "微风网络",
+      "keyword": "微风网络 100GB年付",
+      "intent": "商业调查",
+      "priority": "P1",
+      "canonicalUrl": "/brands/breezenet/"
+    },
+    {
+      "brandSlug": "breezenet",
+      "brandName": "微风网络",
+      "keyword": "微风网络怎么样",
+      "intent": "商业调查",
+      "priority": "P1",
+      "canonicalUrl": "/brands/breezenet/"
+    },
+    {
+      "brandSlug": "breezenet",
+      "brandName": "微风网络",
+      "keyword": "微风网络注册链接",
+      "intent": "导航型",
+      "priority": "P1",
+      "canonicalUrl": "/brands/breezenet/"
+    },
+    {
+      "brandSlug": "breezenet",
+      "brandName": "微风网络",
+      "keyword": "微风网络优惠码",
+      "intent": "交易条件",
+      "priority": "P1",
+      "canonicalUrl": "/brands/breezenet/"
+    },
+    {
+      "brandSlug": "breezenet",
+      "brandName": "微风网络",
+      "keyword": "微风网络客户端",
+      "intent": "技术信息",
+      "priority": "P1",
+      "canonicalUrl": "/brands/breezenet/"
+    },
+    {
+      "brandSlug": "breezenet",
+      "brandName": "微风网络",
+      "keyword": "微风网络使用教程",
+      "intent": "技术信息",
+      "priority": "P1",
+      "canonicalUrl": "/brands/breezenet/"
+    },
+    {
+      "brandSlug": "breezenet",
+      "brandName": "微风网络",
+      "keyword": "微风网络节点与线路",
+      "intent": "技术信息",
+      "priority": "P1",
+      "canonicalUrl": "/brands/breezenet/"
+    },
+    {
+      "brandSlug": "breezenet",
+      "brandName": "微风网络",
+      "keyword": "微风网络退款政策",
+      "intent": "售后信息",
+      "priority": "P1",
+      "canonicalUrl": "/brands/breezenet/"
+    },
+    {
+      "brandSlug": "breezenet",
+      "brandName": "微风网络",
+      "keyword": "微风网络适合什么人",
+      "intent": "消费研究",
+      "priority": "P1",
+      "canonicalUrl": "/brands/breezenet/"
+    },
+    {
+      "brandSlug": "breezenet",
+      "brandName": "微风网络",
+      "keyword": "微风网络运营状态",
+      "intent": "事实核验",
+      "priority": "P1",
+      "canonicalUrl": "/brands/breezenet/"
+    },
+    {
+      "brandSlug": "breezenet",
+      "brandName": "微风网络",
+      "keyword": "微风网络 信风不限时",
+      "intent": "技术或消费信息",
+      "priority": "P1",
+      "canonicalUrl": "/brands/breezenet/"
+    },
+    {
+      "brandSlug": "breezenet",
+      "brandName": "微风网络",
+      "keyword": "微风网络 长风不限时",
+      "intent": "技术或消费信息",
+      "priority": "P1",
+      "canonicalUrl": "/brands/breezenet/"
+    },
+    {
+      "brandSlug": "breezenet",
+      "brandName": "微风网络",
+      "keyword": "微风网络 flat888",
+      "intent": "技术或消费信息",
+      "priority": "P1",
+      "canonicalUrl": "/brands/breezenet/"
+    },
+    {
+      "brandSlug": "breezenet",
+      "brandName": "微风网络",
+      "keyword": "微风网络 IEPL",
+      "intent": "技术或消费信息",
+      "priority": "P1",
+      "canonicalUrl": "/brands/breezenet/"
+    },
+    {
+      "brandSlug": "breezenet",
+      "brandName": "微风网络",
+      "keyword": "微风网络 VLESS",
+      "intent": "技术或消费信息",
+      "priority": "P1",
+      "canonicalUrl": "/brands/breezenet/"
+    },
+    {
+      "brandSlug": "breezenet",
+      "brandName": "微风网络",
+      "keyword": "微风网络 原生IP",
+      "intent": "技术或消费信息",
+      "priority": "P1",
+      "canonicalUrl": "/brands/breezenet/"
+    },
+    {
+      "brandSlug": "dalaoyun",
+      "brandName": "大佬云",
+      "keyword": "大佬云机场",
+      "intent": "品牌认知",
+      "priority": "P1",
+      "canonicalUrl": "/brands/dalaoyun/"
+    },
+    {
+      "brandSlug": "dalaoyun",
+      "brandName": "大佬云",
+      "keyword": "大佬云评测",
+      "intent": "商业研究",
+      "priority": "P1",
+      "canonicalUrl": "/brands/dalaoyun/"
+    },
+    {
+      "brandSlug": "dalaoyun",
+      "brandName": "大佬云",
+      "keyword": "大佬云套餐价格",
+      "intent": "商业调查",
+      "priority": "P1",
+      "canonicalUrl": "/brands/dalaoyun/"
+    },
+    {
+      "brandSlug": "dalaoyun",
+      "brandName": "大佬云",
+      "keyword": "大佬云 5.6元折算",
+      "intent": "商业调查",
+      "priority": "P1",
+      "canonicalUrl": "/brands/dalaoyun/"
+    },
+    {
+      "brandSlug": "dalaoyun",
+      "brandName": "大佬云",
+      "keyword": "大佬云 60GB年付",
+      "intent": "商业调查",
+      "priority": "P1",
+      "canonicalUrl": "/brands/dalaoyun/"
+    },
+    {
+      "brandSlug": "dalaoyun",
+      "brandName": "大佬云",
+      "keyword": "大佬云 实际年付金额",
+      "intent": "商业调查",
+      "priority": "P1",
+      "canonicalUrl": "/brands/dalaoyun/"
+    },
+    {
+      "brandSlug": "dalaoyun",
+      "brandName": "大佬云",
+      "keyword": "大佬云 设备限制",
+      "intent": "商业调查",
+      "priority": "P1",
+      "canonicalUrl": "/brands/dalaoyun/"
+    },
+    {
+      "brandSlug": "dalaoyun",
+      "brandName": "大佬云",
+      "keyword": "大佬云 套餐总价",
+      "intent": "商业调查",
+      "priority": "P1",
+      "canonicalUrl": "/brands/dalaoyun/"
+    },
+    {
+      "brandSlug": "dalaoyun",
+      "brandName": "大佬云",
+      "keyword": "大佬云怎么样",
+      "intent": "商业调查",
+      "priority": "P1",
+      "canonicalUrl": "/brands/dalaoyun/"
+    },
+    {
+      "brandSlug": "dalaoyun",
+      "brandName": "大佬云",
+      "keyword": "大佬云注册链接",
+      "intent": "导航型",
+      "priority": "P1",
+      "canonicalUrl": "/brands/dalaoyun/"
+    },
+    {
+      "brandSlug": "dalaoyun",
+      "brandName": "大佬云",
+      "keyword": "大佬云优惠码",
+      "intent": "交易条件",
+      "priority": "P1",
+      "canonicalUrl": "/brands/dalaoyun/"
+    },
+    {
+      "brandSlug": "dalaoyun",
+      "brandName": "大佬云",
+      "keyword": "大佬云 季付7折",
+      "intent": "交易条件",
+      "priority": "P1",
+      "canonicalUrl": "/brands/dalaoyun/"
+    },
+    {
+      "brandSlug": "dalaoyun",
+      "brandName": "大佬云",
+      "keyword": "大佬云客户端",
+      "intent": "技术信息",
+      "priority": "P1",
+      "canonicalUrl": "/brands/dalaoyun/"
+    },
+    {
+      "brandSlug": "dalaoyun",
+      "brandName": "大佬云",
+      "keyword": "大佬云使用教程",
+      "intent": "技术信息",
+      "priority": "P1",
+      "canonicalUrl": "/brands/dalaoyun/"
+    },
+    {
+      "brandSlug": "dalaoyun",
+      "brandName": "大佬云",
+      "keyword": "大佬云 第三方订阅",
+      "intent": "技术信息",
+      "priority": "P1",
+      "canonicalUrl": "/brands/dalaoyun/"
+    },
+    {
+      "brandSlug": "dalaoyun",
+      "brandName": "大佬云",
+      "keyword": "大佬云节点与线路",
+      "intent": "技术信息",
+      "priority": "P1",
+      "canonicalUrl": "/brands/dalaoyun/"
+    },
+    {
+      "brandSlug": "dalaoyun",
+      "brandName": "大佬云",
+      "keyword": "大佬云退款政策",
+      "intent": "售后信息",
+      "priority": "P1",
+      "canonicalUrl": "/brands/dalaoyun/"
+    },
+    {
+      "brandSlug": "dalaoyun",
+      "brandName": "大佬云",
+      "keyword": "大佬云适合什么人",
+      "intent": "消费研究",
+      "priority": "P1",
+      "canonicalUrl": "/brands/dalaoyun/"
+    },
+    {
+      "brandSlug": "dalaoyun",
+      "brandName": "大佬云",
+      "keyword": "大佬云运营状态",
+      "intent": "事实核验",
+      "priority": "P1",
+      "canonicalUrl": "/brands/dalaoyun/"
+    },
+    {
+      "brandSlug": "dalaoyun",
+      "brandName": "大佬云",
+      "keyword": "大佬云 dly888",
+      "intent": "技术或消费信息",
+      "priority": "P1",
+      "canonicalUrl": "/brands/dalaoyun/"
+    },
+    {
+      "brandSlug": "dalaoyun",
+      "brandName": "大佬云",
+      "keyword": "大佬云 IEPL",
+      "intent": "技术或消费信息",
+      "priority": "P1",
+      "canonicalUrl": "/brands/dalaoyun/"
+    },
+    {
+      "brandSlug": "dalaoyun",
+      "brandName": "大佬云",
+      "keyword": "大佬云 VLESS",
+      "intent": "技术或消费信息",
+      "priority": "P1",
+      "canonicalUrl": "/brands/dalaoyun/"
+    },
+    {
+      "brandSlug": "dalaoyun",
+      "brandName": "大佬云",
+      "keyword": "大佬云 轻量预算",
+      "intent": "技术或消费信息",
+      "priority": "P1",
+      "canonicalUrl": "/brands/dalaoyun/"
+    },
+    {
+      "brandSlug": "dalaoyun",
+      "brandName": "大佬云",
+      "keyword": "大佬云 同价位比较",
+      "intent": "比较研究",
+      "priority": "P1",
+      "canonicalUrl": "/brands/dalaoyun/"
+    },
+    {
+      "brandSlug": "xingdaomeng",
+      "brandName": "星岛梦",
+      "keyword": "星岛梦机场",
+      "intent": "品牌认知",
+      "priority": "P2",
+      "canonicalUrl": "/brands/xingdaomeng/"
+    },
+    {
+      "brandSlug": "xingdaomeng",
+      "brandName": "星岛梦",
+      "keyword": "星岛梦评测",
+      "intent": "商业研究",
+      "priority": "P2",
+      "canonicalUrl": "/brands/xingdaomeng/"
+    },
+    {
+      "brandSlug": "xingdaomeng",
+      "brandName": "星岛梦",
+      "keyword": "星岛梦套餐价格",
+      "intent": "商业调查",
+      "priority": "P2",
+      "canonicalUrl": "/brands/xingdaomeng/"
+    },
+    {
+      "brandSlug": "xingdaomeng",
+      "brandName": "星岛梦",
+      "keyword": "星岛梦 96元年付",
+      "intent": "商业调查",
+      "priority": "P2",
+      "canonicalUrl": "/brands/xingdaomeng/"
+    },
+    {
+      "brandSlug": "xingdaomeng",
+      "brandName": "星岛梦",
+      "keyword": "星岛梦 超量150G",
+      "intent": "商业调查",
+      "priority": "P2",
+      "canonicalUrl": "/brands/xingdaomeng/"
+    },
+    {
+      "brandSlug": "xingdaomeng",
+      "brandName": "星岛梦",
+      "keyword": "星岛梦 进阶300G",
+      "intent": "商业调查",
+      "priority": "P2",
+      "canonicalUrl": "/brands/xingdaomeng/"
+    },
+    {
+      "brandSlug": "xingdaomeng",
+      "brandName": "星岛梦",
+      "keyword": "星岛梦 闪光500G",
+      "intent": "商业调查",
+      "priority": "P2",
+      "canonicalUrl": "/brands/xingdaomeng/"
+    },
+    {
+      "brandSlug": "xingdaomeng",
+      "brandName": "星岛梦",
+      "keyword": "星岛梦 1倍流量",
+      "intent": "商业调查",
+      "priority": "P2",
+      "canonicalUrl": "/brands/xingdaomeng/"
+    },
+    {
+      "brandSlug": "xingdaomeng",
+      "brandName": "星岛梦",
+      "keyword": "星岛梦 多设备",
+      "intent": "商业调查",
+      "priority": "P2",
+      "canonicalUrl": "/brands/xingdaomeng/"
+    },
+    {
+      "brandSlug": "xingdaomeng",
+      "brandName": "星岛梦",
+      "keyword": "星岛梦怎么样",
+      "intent": "商业调查",
+      "priority": "P2",
+      "canonicalUrl": "/brands/xingdaomeng/"
+    },
+    {
+      "brandSlug": "xingdaomeng",
+      "brandName": "星岛梦",
+      "keyword": "星岛梦注册链接",
+      "intent": "导航型",
+      "priority": "P2",
+      "canonicalUrl": "/brands/xingdaomeng/"
+    },
+    {
+      "brandSlug": "xingdaomeng",
+      "brandName": "星岛梦",
+      "keyword": "星岛梦优惠码",
+      "intent": "交易条件",
+      "priority": "P2",
+      "canonicalUrl": "/brands/xingdaomeng/"
+    },
+    {
+      "brandSlug": "xingdaomeng",
+      "brandName": "星岛梦",
+      "keyword": "星岛梦客户端",
+      "intent": "技术信息",
+      "priority": "P2",
+      "canonicalUrl": "/brands/xingdaomeng/"
+    },
+    {
+      "brandSlug": "xingdaomeng",
+      "brandName": "星岛梦",
+      "keyword": "星岛梦使用教程",
+      "intent": "技术信息",
+      "priority": "P2",
+      "canonicalUrl": "/brands/xingdaomeng/"
+    },
+    {
+      "brandSlug": "xingdaomeng",
+      "brandName": "星岛梦",
+      "keyword": "星岛梦节点与线路",
+      "intent": "技术信息",
+      "priority": "P2",
+      "canonicalUrl": "/brands/xingdaomeng/"
+    },
+    {
+      "brandSlug": "xingdaomeng",
+      "brandName": "星岛梦",
+      "keyword": "星岛梦退款政策",
+      "intent": "售后信息",
+      "priority": "P2",
+      "canonicalUrl": "/brands/xingdaomeng/"
+    },
+    {
+      "brandSlug": "xingdaomeng",
+      "brandName": "星岛梦",
+      "keyword": "星岛梦适合什么人",
+      "intent": "消费研究",
+      "priority": "P2",
+      "canonicalUrl": "/brands/xingdaomeng/"
+    },
+    {
+      "brandSlug": "xingdaomeng",
+      "brandName": "星岛梦",
+      "keyword": "星岛梦运营状态",
+      "intent": "事实核验",
+      "priority": "P2",
+      "canonicalUrl": "/brands/xingdaomeng/"
+    },
+    {
+      "brandSlug": "xingdaomeng",
+      "brandName": "星岛梦",
+      "keyword": "星岛梦 贴心小包",
+      "intent": "技术或消费信息",
+      "priority": "P2",
+      "canonicalUrl": "/brands/xingdaomeng/"
+    },
+    {
+      "brandSlug": "xingdaomeng",
+      "brandName": "星岛梦",
+      "keyword": "星岛梦 旗舰1T",
+      "intent": "技术或消费信息",
+      "priority": "P2",
+      "canonicalUrl": "/brands/xingdaomeng/"
+    },
+    {
+      "brandSlug": "xingdaomeng",
+      "brandName": "星岛梦",
+      "keyword": "星岛梦 永久不限时100",
+      "intent": "技术或消费信息",
+      "priority": "P2",
+      "canonicalUrl": "/brands/xingdaomeng/"
+    },
+    {
+      "brandSlug": "xingdaomeng",
+      "brandName": "星岛梦",
+      "keyword": "星岛梦 永久不限时1TB",
+      "intent": "技术或消费信息",
+      "priority": "P2",
+      "canonicalUrl": "/brands/xingdaomeng/"
+    },
+    {
+      "brandSlug": "xingdaomeng",
+      "brandName": "星岛梦",
+      "keyword": "星岛梦 nmw888",
+      "intent": "技术或消费信息",
+      "priority": "P2",
+      "canonicalUrl": "/brands/xingdaomeng/"
+    },
+    {
+      "brandSlug": "xingdaomeng",
+      "brandName": "星岛梦",
+      "keyword": "星岛梦 IEPL",
+      "intent": "技术或消费信息",
+      "priority": "P2",
+      "canonicalUrl": "/brands/xingdaomeng/"
+    },
+    {
+      "brandSlug": "jilianyun",
+      "brandName": "极连云",
+      "keyword": "极连云机场",
+      "intent": "品牌认知",
+      "priority": "P2",
+      "canonicalUrl": "/brands/jilianyun/"
+    },
+    {
+      "brandSlug": "jilianyun",
+      "brandName": "极连云",
+      "keyword": "极连云评测",
+      "intent": "商业研究",
+      "priority": "P2",
+      "canonicalUrl": "/brands/jilianyun/"
+    },
+    {
+      "brandSlug": "jilianyun",
+      "brandName": "极连云",
+      "keyword": "极连云套餐价格",
+      "intent": "商业调查",
+      "priority": "P2",
+      "canonicalUrl": "/brands/jilianyun/"
+    },
+    {
+      "brandSlug": "jilianyun",
+      "brandName": "极连云",
+      "keyword": "极连云 18元100GB",
+      "intent": "商业调查",
+      "priority": "P2",
+      "canonicalUrl": "/brands/jilianyun/"
+    },
+    {
+      "brandSlug": "jilianyun",
+      "brandName": "极连云",
+      "keyword": "极连云 18元专线",
+      "intent": "商业调查",
+      "priority": "P2",
+      "canonicalUrl": "/brands/jilianyun/"
+    },
+    {
+      "brandSlug": "jilianyun",
+      "brandName": "极连云",
+      "keyword": "极连云 月度流量",
+      "intent": "商业调查",
+      "priority": "P2",
+      "canonicalUrl": "/brands/jilianyun/"
+    },
+    {
+      "brandSlug": "jilianyun",
+      "brandName": "极连云",
+      "keyword": "极连云 设备限制",
+      "intent": "商业调查",
+      "priority": "P2",
+      "canonicalUrl": "/brands/jilianyun/"
+    },
+    {
+      "brandSlug": "jilianyun",
+      "brandName": "极连云",
+      "keyword": "极连云 入门套餐",
+      "intent": "商业调查",
+      "priority": "P2",
+      "canonicalUrl": "/brands/jilianyun/"
+    },
+    {
+      "brandSlug": "jilianyun",
+      "brandName": "极连云",
+      "keyword": "极连云怎么样",
+      "intent": "商业调查",
+      "priority": "P2",
+      "canonicalUrl": "/brands/jilianyun/"
+    },
+    {
+      "brandSlug": "jilianyun",
+      "brandName": "极连云",
+      "keyword": "极连云注册链接",
+      "intent": "导航型",
+      "priority": "P2",
+      "canonicalUrl": "/brands/jilianyun/"
+    },
+    {
+      "brandSlug": "jilianyun",
+      "brandName": "极连云",
+      "keyword": "极连云优惠码",
+      "intent": "交易条件",
+      "priority": "P2",
+      "canonicalUrl": "/brands/jilianyun/"
+    },
+    {
+      "brandSlug": "jilianyun",
+      "brandName": "极连云",
+      "keyword": "极连云客户端",
+      "intent": "技术信息",
+      "priority": "P2",
+      "canonicalUrl": "/brands/jilianyun/"
+    },
+    {
+      "brandSlug": "jilianyun",
+      "brandName": "极连云",
+      "keyword": "极连云使用教程",
+      "intent": "技术信息",
+      "priority": "P2",
+      "canonicalUrl": "/brands/jilianyun/"
+    },
+    {
+      "brandSlug": "jilianyun",
+      "brandName": "极连云",
+      "keyword": "极连云 协议类型",
+      "intent": "技术信息",
+      "priority": "P2",
+      "canonicalUrl": "/brands/jilianyun/"
+    },
+    {
+      "brandSlug": "jilianyun",
+      "brandName": "极连云",
+      "keyword": "极连云 自研客户端",
+      "intent": "技术信息",
+      "priority": "P2",
+      "canonicalUrl": "/brands/jilianyun/"
+    },
+    {
+      "brandSlug": "jilianyun",
+      "brandName": "极连云",
+      "keyword": "极连云 第三方客户端",
+      "intent": "技术信息",
+      "priority": "P2",
+      "canonicalUrl": "/brands/jilianyun/"
+    },
+    {
+      "brandSlug": "jilianyun",
+      "brandName": "极连云",
+      "keyword": "极连云节点与线路",
+      "intent": "技术信息",
+      "priority": "P2",
+      "canonicalUrl": "/brands/jilianyun/"
+    },
+    {
+      "brandSlug": "jilianyun",
+      "brandName": "极连云",
+      "keyword": "极连云退款政策",
+      "intent": "售后信息",
+      "priority": "P2",
+      "canonicalUrl": "/brands/jilianyun/"
+    },
+    {
+      "brandSlug": "jilianyun",
+      "brandName": "极连云",
+      "keyword": "极连云适合什么人",
+      "intent": "消费研究",
+      "priority": "P2",
+      "canonicalUrl": "/brands/jilianyun/"
+    },
+    {
+      "brandSlug": "jilianyun",
+      "brandName": "极连云",
+      "keyword": "极连云运营状态",
+      "intent": "事实核验",
+      "priority": "P2",
+      "canonicalUrl": "/brands/jilianyun/"
+    },
+    {
+      "brandSlug": "jilianyun",
+      "brandName": "极连云",
+      "keyword": "极连云 ji8888",
+      "intent": "技术或消费信息",
+      "priority": "P2",
+      "canonicalUrl": "/brands/jilianyun/"
+    },
+    {
+      "brandSlug": "jilianyun",
+      "brandName": "极连云",
+      "keyword": "极连云 IEPL",
+      "intent": "技术或消费信息",
+      "priority": "P2",
+      "canonicalUrl": "/brands/jilianyun/"
+    },
+    {
+      "brandSlug": "jilianyun",
+      "brandName": "极连云",
+      "keyword": "极连云与光年梯",
+      "intent": "比较研究",
+      "priority": "P2",
+      "canonicalUrl": "/brands/jilianyun/"
+    },
+    {
+      "brandSlug": "jilianyun",
+      "brandName": "极连云",
+      "keyword": "极连云 AI场景",
+      "intent": "场景核查",
+      "priority": "P2",
+      "canonicalUrl": "/brands/jilianyun/"
+    },
+    {
+      "brandSlug": "speedworld",
+      "brandName": "速界",
+      "keyword": "速界机场",
+      "intent": "品牌认知",
+      "priority": "P2",
+      "canonicalUrl": "/brands/speedworld/"
+    },
+    {
+      "brandSlug": "speedworld",
+      "brandName": "速界",
+      "keyword": "速界评测",
+      "intent": "商业研究",
+      "priority": "P2",
+      "canonicalUrl": "/brands/speedworld/"
+    },
+    {
+      "brandSlug": "speedworld",
+      "brandName": "速界",
+      "keyword": "速界套餐价格",
+      "intent": "商业调查",
+      "priority": "P2",
+      "canonicalUrl": "/brands/speedworld/"
+    },
+    {
+      "brandSlug": "speedworld",
+      "brandName": "速界",
+      "keyword": "速界 25元150GB",
+      "intent": "商业调查",
+      "priority": "P2",
+      "canonicalUrl": "/brands/speedworld/"
+    },
+    {
+      "brandSlug": "speedworld",
+      "brandName": "速界",
+      "keyword": "速界 25元机场",
+      "intent": "商业调查",
+      "priority": "P2",
+      "canonicalUrl": "/brands/speedworld/"
+    },
+    {
+      "brandSlug": "speedworld",
+      "brandName": "速界",
+      "keyword": "速界怎么样",
+      "intent": "商业调查",
+      "priority": "P2",
+      "canonicalUrl": "/brands/speedworld/"
+    },
+    {
+      "brandSlug": "speedworld",
+      "brandName": "速界",
+      "keyword": "速界注册链接",
+      "intent": "导航型",
+      "priority": "P2",
+      "canonicalUrl": "/brands/speedworld/"
+    },
+    {
+      "brandSlug": "speedworld",
+      "brandName": "速界",
+      "keyword": "速界优惠码",
+      "intent": "交易条件",
+      "priority": "P2",
+      "canonicalUrl": "/brands/speedworld/"
+    },
+    {
+      "brandSlug": "speedworld",
+      "brandName": "速界",
+      "keyword": "速界客户端",
+      "intent": "技术信息",
+      "priority": "P2",
+      "canonicalUrl": "/brands/speedworld/"
+    },
+    {
+      "brandSlug": "speedworld",
+      "brandName": "速界",
+      "keyword": "速界使用教程",
+      "intent": "技术信息",
+      "priority": "P2",
+      "canonicalUrl": "/brands/speedworld/"
+    },
+    {
+      "brandSlug": "speedworld",
+      "brandName": "速界",
+      "keyword": "速界 第三方订阅",
+      "intent": "技术信息",
+      "priority": "P2",
+      "canonicalUrl": "/brands/speedworld/"
+    },
+    {
+      "brandSlug": "speedworld",
+      "brandName": "速界",
+      "keyword": "速界节点与线路",
+      "intent": "技术信息",
+      "priority": "P2",
+      "canonicalUrl": "/brands/speedworld/"
+    },
+    {
+      "brandSlug": "speedworld",
+      "brandName": "速界",
+      "keyword": "速界退款政策",
+      "intent": "售后信息",
+      "priority": "P2",
+      "canonicalUrl": "/brands/speedworld/"
+    },
+    {
+      "brandSlug": "speedworld",
+      "brandName": "速界",
+      "keyword": "速界适合什么人",
+      "intent": "消费研究",
+      "priority": "P2",
+      "canonicalUrl": "/brands/speedworld/"
+    },
+    {
+      "brandSlug": "speedworld",
+      "brandName": "速界",
+      "keyword": "速界运营状态",
+      "intent": "事实核验",
+      "priority": "P2",
+      "canonicalUrl": "/brands/speedworld/"
+    },
+    {
+      "brandSlug": "speedworld",
+      "brandName": "速界",
+      "keyword": "速界 节点可用性",
+      "intent": "事实核验",
+      "priority": "P2",
+      "canonicalUrl": "/brands/speedworld/"
+    },
+    {
+      "brandSlug": "speedworld",
+      "brandName": "速界",
+      "keyword": "速界 sss1111",
+      "intent": "技术或消费信息",
+      "priority": "P2",
+      "canonicalUrl": "/brands/speedworld/"
+    },
+    {
+      "brandSlug": "speedworld",
+      "brandName": "速界",
+      "keyword": "速界 IEPL",
+      "intent": "技术或消费信息",
+      "priority": "P2",
+      "canonicalUrl": "/brands/speedworld/"
+    },
+    {
+      "brandSlug": "speedworld",
+      "brandName": "速界",
+      "keyword": "速界 VLESS",
+      "intent": "技术或消费信息",
+      "priority": "P2",
+      "canonicalUrl": "/brands/speedworld/"
+    },
+    {
+      "brandSlug": "speedworld",
+      "brandName": "速界",
+      "keyword": "速界 ChatGPT网络",
+      "intent": "场景核查",
+      "priority": "P2",
+      "canonicalUrl": "/brands/speedworld/"
+    },
+    {
+      "brandSlug": "speedworld",
+      "brandName": "速界",
+      "keyword": "速界 Claude网络",
+      "intent": "场景核查",
+      "priority": "P2",
+      "canonicalUrl": "/brands/speedworld/"
+    },
+    {
+      "brandSlug": "speedworld",
+      "brandName": "速界",
+      "keyword": "速界 Gemini网络",
+      "intent": "场景核查",
+      "priority": "P2",
+      "canonicalUrl": "/brands/speedworld/"
+    },
+    {
+      "brandSlug": "speedworld",
+      "brandName": "速界",
+      "keyword": "速界 AI办公",
+      "intent": "场景核查",
+      "priority": "P2",
+      "canonicalUrl": "/brands/speedworld/"
+    },
+    {
+      "brandSlug": "speedworld",
+      "brandName": "速界",
+      "keyword": "速界与可信云",
+      "intent": "比较研究",
+      "priority": "P2",
+      "canonicalUrl": "/brands/speedworld/"
+    },
+    {
+      "brandSlug": "invisible",
+      "brandName": "隐形人",
+      "keyword": "隐形人机场",
+      "intent": "品牌认知",
+      "priority": "P2",
+      "canonicalUrl": "/brands/invisible/"
+    },
+    {
+      "brandSlug": "invisible",
+      "brandName": "隐形人",
+      "keyword": "隐形人评测",
+      "intent": "商业研究",
+      "priority": "P2",
+      "canonicalUrl": "/brands/invisible/"
+    },
+    {
+      "brandSlug": "invisible",
+      "brandName": "隐形人",
+      "keyword": "隐形人套餐价格",
+      "intent": "商业调查",
+      "priority": "P2",
+      "canonicalUrl": "/brands/invisible/"
+    },
+    {
+      "brandSlug": "invisible",
+      "brandName": "隐形人",
+      "keyword": "隐形人 白银纪元144GB",
+      "intent": "商业调查",
+      "priority": "P2",
+      "canonicalUrl": "/brands/invisible/"
+    },
+    {
+      "brandSlug": "invisible",
+      "brandName": "隐形人",
+      "keyword": "隐形人 黄金序列360GB",
+      "intent": "商业调查",
+      "priority": "P2",
+      "canonicalUrl": "/brands/invisible/"
+    },
+    {
+      "brandSlug": "invisible",
+      "brandName": "隐形人",
+      "keyword": "隐形人 星耀风暴109元",
+      "intent": "商业调查",
+      "priority": "P2",
+      "canonicalUrl": "/brands/invisible/"
+    },
+    {
+      "brandSlug": "invisible",
+      "brandName": "隐形人",
+      "keyword": "隐形人 一次性流量",
+      "intent": "商业调查",
+      "priority": "P2",
+      "canonicalUrl": "/brands/invisible/"
+    },
+    {
+      "brandSlug": "invisible",
+      "brandName": "隐形人",
+      "keyword": "隐形人 年付80GB",
+      "intent": "商业调查",
+      "priority": "P2",
+      "canonicalUrl": "/brands/invisible/"
+    },
+    {
+      "brandSlug": "invisible",
+      "brandName": "隐形人",
+      "keyword": "隐形人怎么样",
+      "intent": "商业调查",
+      "priority": "P2",
+      "canonicalUrl": "/brands/invisible/"
+    },
+    {
+      "brandSlug": "invisible",
+      "brandName": "隐形人",
+      "keyword": "隐形人注册链接",
+      "intent": "导航型",
+      "priority": "P2",
+      "canonicalUrl": "/brands/invisible/"
+    },
+    {
+      "brandSlug": "invisible",
+      "brandName": "隐形人",
+      "keyword": "隐形人优惠码",
+      "intent": "交易条件",
+      "priority": "P2",
+      "canonicalUrl": "/brands/invisible/"
+    },
+    {
+      "brandSlug": "invisible",
+      "brandName": "隐形人",
+      "keyword": "隐形人客户端",
+      "intent": "技术信息",
+      "priority": "P2",
+      "canonicalUrl": "/brands/invisible/"
+    },
+    {
+      "brandSlug": "invisible",
+      "brandName": "隐形人",
+      "keyword": "隐形人使用教程",
+      "intent": "技术信息",
+      "priority": "P2",
+      "canonicalUrl": "/brands/invisible/"
+    },
+    {
+      "brandSlug": "invisible",
+      "brandName": "隐形人",
+      "keyword": "隐形人 专属客户端",
+      "intent": "技术信息",
+      "priority": "P2",
+      "canonicalUrl": "/brands/invisible/"
+    },
+    {
+      "brandSlug": "invisible",
+      "brandName": "隐形人",
+      "keyword": "隐形人 不提供订阅",
+      "intent": "技术信息",
+      "priority": "P2",
+      "canonicalUrl": "/brands/invisible/"
+    },
+    {
+      "brandSlug": "invisible",
+      "brandName": "隐形人",
+      "keyword": "隐形人 Clash支持情况",
+      "intent": "技术信息",
+      "priority": "P2",
+      "canonicalUrl": "/brands/invisible/"
+    },
+    {
+      "brandSlug": "invisible",
+      "brandName": "隐形人",
+      "keyword": "隐形人节点与线路",
+      "intent": "技术信息",
+      "priority": "P2",
+      "canonicalUrl": "/brands/invisible/"
+    },
+    {
+      "brandSlug": "invisible",
+      "brandName": "隐形人",
+      "keyword": "隐形人退款政策",
+      "intent": "售后信息",
+      "priority": "P2",
+      "canonicalUrl": "/brands/invisible/"
+    },
+    {
+      "brandSlug": "invisible",
+      "brandName": "隐形人",
+      "keyword": "隐形人适合什么人",
+      "intent": "消费研究",
+      "priority": "P2",
+      "canonicalUrl": "/brands/invisible/"
+    },
+    {
+      "brandSlug": "invisible",
+      "brandName": "隐形人",
+      "keyword": "隐形人运营状态",
+      "intent": "事实核验",
+      "priority": "P2",
+      "canonicalUrl": "/brands/invisible/"
+    },
+    {
+      "brandSlug": "invisible",
+      "brandName": "隐形人",
+      "keyword": "隐形人 IPLC",
+      "intent": "技术或消费信息",
+      "priority": "P2",
+      "canonicalUrl": "/brands/invisible/"
+    },
+    {
+      "brandSlug": "invisible",
+      "brandName": "隐形人",
+      "keyword": "隐形人 moon80",
+      "intent": "技术或消费信息",
+      "priority": "P2",
+      "canonicalUrl": "/brands/invisible/"
+    },
+    {
+      "brandSlug": "invisible",
+      "brandName": "隐形人",
+      "keyword": "隐形人 yxr888",
+      "intent": "技术或消费信息",
+      "priority": "P2",
+      "canonicalUrl": "/brands/invisible/"
+    },
+    {
+      "brandSlug": "invisible",
+      "brandName": "隐形人",
+      "keyword": "隐形人 晚高峰证据",
+      "intent": "技术或消费信息",
+      "priority": "P2",
+      "canonicalUrl": "/brands/invisible/"
+    },
+    {
+      "brandSlug": "u1s1",
+      "brandName": "U1S1",
+      "keyword": "U1S1机场",
+      "intent": "品牌认知",
+      "priority": "P2",
+      "canonicalUrl": "/brands/u1s1/"
+    },
+    {
+      "brandSlug": "u1s1",
+      "brandName": "U1S1",
+      "keyword": "U1S1评测",
+      "intent": "商业研究",
+      "priority": "P2",
+      "canonicalUrl": "/brands/u1s1/"
+    },
+    {
+      "brandSlug": "u1s1",
+      "brandName": "U1S1",
+      "keyword": "U1S1套餐价格",
+      "intent": "商业调查",
+      "priority": "P2",
+      "canonicalUrl": "/brands/u1s1/"
+    },
+    {
+      "brandSlug": "u1s1",
+      "brandName": "U1S1",
+      "keyword": "U1S1 20元120GB",
+      "intent": "商业调查",
+      "priority": "P2",
+      "canonicalUrl": "/brands/u1s1/"
+    },
+    {
+      "brandSlug": "u1s1",
+      "brandName": "U1S1",
+      "keyword": "U1S1 40元300GB",
+      "intent": "商业调查",
+      "priority": "P2",
+      "canonicalUrl": "/brands/u1s1/"
+    },
+    {
+      "brandSlug": "u1s1",
+      "brandName": "U1S1",
+      "keyword": "U1S1 1500GB套餐",
+      "intent": "商业调查",
+      "priority": "P2",
+      "canonicalUrl": "/brands/u1s1/"
+    },
+    {
+      "brandSlug": "u1s1",
+      "brandName": "U1S1",
+      "keyword": "U1S1 96元年付",
+      "intent": "商业调查",
+      "priority": "P2",
+      "canonicalUrl": "/brands/u1s1/"
+    },
+    {
+      "brandSlug": "u1s1",
+      "brandName": "U1S1",
+      "keyword": "U1S1 不限设备",
+      "intent": "商业调查",
+      "priority": "P2",
+      "canonicalUrl": "/brands/u1s1/"
+    },
+    {
+      "brandSlug": "u1s1",
+      "brandName": "U1S1",
+      "keyword": "U1S1 一次性套餐核查",
+      "intent": "商业调查",
+      "priority": "P2",
+      "canonicalUrl": "/brands/u1s1/"
+    },
+    {
+      "brandSlug": "u1s1",
+      "brandName": "U1S1",
+      "keyword": "U1S1 大流量",
+      "intent": "商业调查",
+      "priority": "P2",
+      "canonicalUrl": "/brands/u1s1/"
+    },
+    {
+      "brandSlug": "u1s1",
+      "brandName": "U1S1",
+      "keyword": "U1S1怎么样",
+      "intent": "商业调查",
+      "priority": "P2",
+      "canonicalUrl": "/brands/u1s1/"
+    },
+    {
+      "brandSlug": "u1s1",
+      "brandName": "U1S1",
+      "keyword": "U1S1注册链接",
+      "intent": "导航型",
+      "priority": "P2",
+      "canonicalUrl": "/brands/u1s1/"
+    },
+    {
+      "brandSlug": "u1s1",
+      "brandName": "U1S1",
+      "keyword": "U1S1优惠码",
+      "intent": "交易条件",
+      "priority": "P2",
+      "canonicalUrl": "/brands/u1s1/"
+    },
+    {
+      "brandSlug": "u1s1",
+      "brandName": "U1S1",
+      "keyword": "U1S1客户端",
+      "intent": "技术信息",
+      "priority": "P2",
+      "canonicalUrl": "/brands/u1s1/"
+    },
+    {
+      "brandSlug": "u1s1",
+      "brandName": "U1S1",
+      "keyword": "U1S1使用教程",
+      "intent": "技术信息",
+      "priority": "P2",
+      "canonicalUrl": "/brands/u1s1/"
+    },
+    {
+      "brandSlug": "u1s1",
+      "brandName": "U1S1",
+      "keyword": "U1S1节点与线路",
+      "intent": "技术信息",
+      "priority": "P2",
+      "canonicalUrl": "/brands/u1s1/"
+    },
+    {
+      "brandSlug": "u1s1",
+      "brandName": "U1S1",
+      "keyword": "U1S1退款政策",
+      "intent": "售后信息",
+      "priority": "P2",
+      "canonicalUrl": "/brands/u1s1/"
+    },
+    {
+      "brandSlug": "u1s1",
+      "brandName": "U1S1",
+      "keyword": "U1S1适合什么人",
+      "intent": "消费研究",
+      "priority": "P2",
+      "canonicalUrl": "/brands/u1s1/"
+    },
+    {
+      "brandSlug": "u1s1",
+      "brandName": "U1S1",
+      "keyword": "U1S1运营状态",
+      "intent": "事实核验",
+      "priority": "P2",
+      "canonicalUrl": "/brands/u1s1/"
+    },
+    {
+      "brandSlug": "u1s1",
+      "brandName": "U1S1",
+      "keyword": "U1S1 2000Mbps标称",
+      "intent": "事实核验",
+      "priority": "P2",
+      "canonicalUrl": "/brands/u1s1/"
+    },
+    {
+      "brandSlug": "u1s1",
+      "brandName": "U1S1",
+      "keyword": "U1S1 akaka",
+      "intent": "技术或消费信息",
+      "priority": "P2",
+      "canonicalUrl": "/brands/u1s1/"
+    },
+    {
+      "brandSlug": "u1s1",
+      "brandName": "U1S1",
+      "keyword": "U1S1 IPLC",
+      "intent": "技术或消费信息",
+      "priority": "P2",
+      "canonicalUrl": "/brands/u1s1/"
+    },
+    {
+      "brandSlug": "u1s1",
+      "brandName": "U1S1",
+      "keyword": "U1S1 普通人真够了包",
+      "intent": "技术或消费信息",
+      "priority": "P2",
+      "canonicalUrl": "/brands/u1s1/"
+    },
+    {
+      "brandSlug": "u1s1",
+      "brandName": "U1S1",
+      "keyword": "U1S1 我全都要包",
+      "intent": "技术或消费信息",
+      "priority": "P2",
+      "canonicalUrl": "/brands/u1s1/"
+    },
+    {
+      "brandSlug": "weitu",
+      "brandName": "唯兔云",
+      "keyword": "唯兔云机场",
+      "intent": "品牌认知",
+      "priority": "P2",
+      "canonicalUrl": "/brands/weitu/"
+    },
+    {
+      "brandSlug": "weitu",
+      "brandName": "唯兔云",
+      "keyword": "唯兔云评测",
+      "intent": "商业研究",
+      "priority": "P2",
+      "canonicalUrl": "/brands/weitu/"
+    },
+    {
+      "brandSlug": "weitu",
+      "brandName": "唯兔云",
+      "keyword": "唯兔云套餐价格",
+      "intent": "商业调查",
+      "priority": "P2",
+      "canonicalUrl": "/brands/weitu/"
+    },
+    {
+      "brandSlug": "weitu",
+      "brandName": "唯兔云",
+      "keyword": "唯兔云 普通版19.9元",
+      "intent": "商业调查",
+      "priority": "P2",
+      "canonicalUrl": "/brands/weitu/"
+    },
+    {
+      "brandSlug": "weitu",
+      "brandName": "唯兔云",
+      "keyword": "唯兔云 节假日14.9元",
+      "intent": "商业调查",
+      "priority": "P2",
+      "canonicalUrl": "/brands/weitu/"
+    },
+    {
+      "brandSlug": "weitu",
+      "brandName": "唯兔云",
+      "keyword": "唯兔云 79.9元限量年付",
+      "intent": "商业调查",
+      "priority": "P2",
+      "canonicalUrl": "/brands/weitu/"
+    },
+    {
+      "brandSlug": "weitu",
+      "brandName": "唯兔云",
+      "keyword": "唯兔云 120元加强专线",
+      "intent": "商业调查",
+      "priority": "P2",
+      "canonicalUrl": "/brands/weitu/"
+    },
+    {
+      "brandSlug": "weitu",
+      "brandName": "唯兔云",
+      "keyword": "唯兔云 1倍流量",
+      "intent": "商业调查",
+      "priority": "P2",
+      "canonicalUrl": "/brands/weitu/"
+    },
+    {
+      "brandSlug": "weitu",
+      "brandName": "唯兔云",
+      "keyword": "唯兔云 永久不限时500GB",
+      "intent": "商业调查",
+      "priority": "P2",
+      "canonicalUrl": "/brands/weitu/"
+    },
+    {
+      "brandSlug": "weitu",
+      "brandName": "唯兔云",
+      "keyword": "唯兔云 设备限制",
+      "intent": "商业调查",
+      "priority": "P2",
+      "canonicalUrl": "/brands/weitu/"
+    },
+    {
+      "brandSlug": "weitu",
+      "brandName": "唯兔云",
+      "keyword": "唯兔云怎么样",
+      "intent": "商业调查",
+      "priority": "P2",
+      "canonicalUrl": "/brands/weitu/"
+    },
+    {
+      "brandSlug": "weitu",
+      "brandName": "唯兔云",
+      "keyword": "唯兔云注册链接",
+      "intent": "导航型",
+      "priority": "P2",
+      "canonicalUrl": "/brands/weitu/"
+    },
+    {
+      "brandSlug": "weitu",
+      "brandName": "唯兔云",
+      "keyword": "唯兔云优惠码",
+      "intent": "交易条件",
+      "priority": "P2",
+      "canonicalUrl": "/brands/weitu/"
+    },
+    {
+      "brandSlug": "weitu",
+      "brandName": "唯兔云",
+      "keyword": "唯兔云 优惠条件",
+      "intent": "交易条件",
+      "priority": "P2",
+      "canonicalUrl": "/brands/weitu/"
+    },
+    {
+      "brandSlug": "weitu",
+      "brandName": "唯兔云",
+      "keyword": "唯兔云客户端",
+      "intent": "技术信息",
+      "priority": "P2",
+      "canonicalUrl": "/brands/weitu/"
+    },
+    {
+      "brandSlug": "weitu",
+      "brandName": "唯兔云",
+      "keyword": "唯兔云使用教程",
+      "intent": "技术信息",
+      "priority": "P2",
+      "canonicalUrl": "/brands/weitu/"
+    },
+    {
+      "brandSlug": "weitu",
+      "brandName": "唯兔云",
+      "keyword": "唯兔云节点与线路",
+      "intent": "技术信息",
+      "priority": "P2",
+      "canonicalUrl": "/brands/weitu/"
+    },
+    {
+      "brandSlug": "weitu",
+      "brandName": "唯兔云",
+      "keyword": "唯兔云退款政策",
+      "intent": "售后信息",
+      "priority": "P2",
+      "canonicalUrl": "/brands/weitu/"
+    },
+    {
+      "brandSlug": "weitu",
+      "brandName": "唯兔云",
+      "keyword": "唯兔云适合什么人",
+      "intent": "消费研究",
+      "priority": "P2",
+      "canonicalUrl": "/brands/weitu/"
+    },
+    {
+      "brandSlug": "weitu",
+      "brandName": "唯兔云",
+      "keyword": "唯兔云运营状态",
+      "intent": "事实核验",
+      "priority": "P2",
+      "canonicalUrl": "/brands/weitu/"
+    },
+    {
+      "brandSlug": "weitu",
+      "brandName": "唯兔云",
+      "keyword": "唯兔云 Trojan",
+      "intent": "技术或消费信息",
+      "priority": "P2",
+      "canonicalUrl": "/brands/weitu/"
+    },
+    {
+      "brandSlug": "weitu",
+      "brandName": "唯兔云",
+      "keyword": "唯兔云 IPLC",
+      "intent": "技术或消费信息",
+      "priority": "P2",
+      "canonicalUrl": "/brands/weitu/"
+    },
+    {
+      "brandSlug": "weitu",
+      "brandName": "唯兔云",
+      "keyword": "唯兔云 weitu666",
+      "intent": "技术或消费信息",
+      "priority": "P2",
+      "canonicalUrl": "/brands/weitu/"
+    },
+    {
+      "brandSlug": "weitu",
+      "brandName": "唯兔云",
+      "keyword": "唯兔云 限量款",
+      "intent": "技术或消费信息",
+      "priority": "P2",
+      "canonicalUrl": "/brands/weitu/"
+    },
+    {
+      "brandSlug": "guangnianti",
+      "brandName": "光年梯",
+      "keyword": "光年梯机场",
+      "intent": "品牌认知",
+      "priority": "P2",
+      "canonicalUrl": "/brands/guangnianti/"
+    },
+    {
+      "brandSlug": "guangnianti",
+      "brandName": "光年梯",
+      "keyword": "光年梯评测",
+      "intent": "商业研究",
+      "priority": "P2",
+      "canonicalUrl": "/brands/guangnianti/"
+    },
+    {
+      "brandSlug": "guangnianti",
+      "brandName": "光年梯",
+      "keyword": "光年梯套餐价格",
+      "intent": "商业调查",
+      "priority": "P2",
+      "canonicalUrl": "/brands/guangnianti/"
+    },
+    {
+      "brandSlug": "guangnianti",
+      "brandName": "光年梯",
+      "keyword": "光年梯 18元110GB",
+      "intent": "商业调查",
+      "priority": "P2",
+      "canonicalUrl": "/brands/guangnianti/"
+    },
+    {
+      "brandSlug": "guangnianti",
+      "brandName": "光年梯",
+      "keyword": "光年梯 110GB月付",
+      "intent": "商业调查",
+      "priority": "P2",
+      "canonicalUrl": "/brands/guangnianti/"
+    },
+    {
+      "brandSlug": "guangnianti",
+      "brandName": "光年梯",
+      "keyword": "光年梯怎么样",
+      "intent": "商业调查",
+      "priority": "P2",
+      "canonicalUrl": "/brands/guangnianti/"
+    },
+    {
+      "brandSlug": "guangnianti",
+      "brandName": "光年梯",
+      "keyword": "光年梯注册链接",
+      "intent": "导航型",
+      "priority": "P2",
+      "canonicalUrl": "/brands/guangnianti/"
+    },
+    {
+      "brandSlug": "guangnianti",
+      "brandName": "光年梯",
+      "keyword": "光年梯优惠码",
+      "intent": "交易条件",
+      "priority": "P2",
+      "canonicalUrl": "/brands/guangnianti/"
+    },
+    {
+      "brandSlug": "guangnianti",
+      "brandName": "光年梯",
+      "keyword": "光年梯客户端",
+      "intent": "技术信息",
+      "priority": "P2",
+      "canonicalUrl": "/brands/guangnianti/"
+    },
+    {
+      "brandSlug": "guangnianti",
+      "brandName": "光年梯",
+      "keyword": "光年梯使用教程",
+      "intent": "技术信息",
+      "priority": "P2",
+      "canonicalUrl": "/brands/guangnianti/"
+    },
+    {
+      "brandSlug": "guangnianti",
+      "brandName": "光年梯",
+      "keyword": "光年梯 第三方订阅",
+      "intent": "技术信息",
+      "priority": "P2",
+      "canonicalUrl": "/brands/guangnianti/"
+    },
+    {
+      "brandSlug": "guangnianti",
+      "brandName": "光年梯",
+      "keyword": "光年梯 自研客户端",
+      "intent": "技术信息",
+      "priority": "P2",
+      "canonicalUrl": "/brands/guangnianti/"
+    },
+    {
+      "brandSlug": "guangnianti",
+      "brandName": "光年梯",
+      "keyword": "光年梯 协议兼容",
+      "intent": "技术信息",
+      "priority": "P2",
+      "canonicalUrl": "/brands/guangnianti/"
+    },
+    {
+      "brandSlug": "guangnianti",
+      "brandName": "光年梯",
+      "keyword": "光年梯节点与线路",
+      "intent": "技术信息",
+      "priority": "P2",
+      "canonicalUrl": "/brands/guangnianti/"
+    },
+    {
+      "brandSlug": "guangnianti",
+      "brandName": "光年梯",
+      "keyword": "光年梯退款政策",
+      "intent": "售后信息",
+      "priority": "P2",
+      "canonicalUrl": "/brands/guangnianti/"
+    },
+    {
+      "brandSlug": "guangnianti",
+      "brandName": "光年梯",
+      "keyword": "光年梯适合什么人",
+      "intent": "消费研究",
+      "priority": "P2",
+      "canonicalUrl": "/brands/guangnianti/"
+    },
+    {
+      "brandSlug": "guangnianti",
+      "brandName": "光年梯",
+      "keyword": "光年梯运营状态",
+      "intent": "事实核验",
+      "priority": "P2",
+      "canonicalUrl": "/brands/guangnianti/"
+    },
+    {
+      "brandSlug": "guangnianti",
+      "brandName": "光年梯",
+      "keyword": "光年梯与极连云",
+      "intent": "比较研究",
+      "priority": "P2",
+      "canonicalUrl": "/brands/guangnianti/"
+    },
+    {
+      "brandSlug": "guangnianti",
+      "brandName": "光年梯",
+      "keyword": "光年梯 同价位机场",
+      "intent": "比较研究",
+      "priority": "P2",
+      "canonicalUrl": "/brands/guangnianti/"
+    },
+    {
+      "brandSlug": "guangnianti",
+      "brandName": "光年梯",
+      "keyword": "光年梯 gnt6666",
+      "intent": "技术或消费信息",
+      "priority": "P2",
+      "canonicalUrl": "/brands/guangnianti/"
+    },
+    {
+      "brandSlug": "guangnianti",
+      "brandName": "光年梯",
+      "keyword": "光年梯 IEPL",
+      "intent": "技术或消费信息",
+      "priority": "P2",
+      "canonicalUrl": "/brands/guangnianti/"
+    },
+    {
+      "brandSlug": "guangnianti",
+      "brandName": "光年梯",
+      "keyword": "光年梯 VLESS",
+      "intent": "技术或消费信息",
+      "priority": "P2",
+      "canonicalUrl": "/brands/guangnianti/"
+    },
+    {
+      "brandSlug": "guangnianti",
+      "brandName": "光年梯",
+      "keyword": "光年梯 AI场景",
+      "intent": "场景核查",
+      "priority": "P2",
+      "canonicalUrl": "/brands/guangnianti/"
+    },
+    {
+      "brandSlug": "guangnianti",
+      "brandName": "光年梯",
+      "keyword": "光年梯 流媒体场景",
+      "intent": "场景核查",
+      "priority": "P2",
+      "canonicalUrl": "/brands/guangnianti/"
+    },
+    {
+      "brandSlug": "kuaili",
+      "brandName": "快狸",
+      "keyword": "快狸机场",
+      "intent": "品牌认知",
+      "priority": "P2",
+      "canonicalUrl": "/brands/kuaili/"
+    },
+    {
+      "brandSlug": "kuaili",
+      "brandName": "快狸",
+      "keyword": "快狸评测",
+      "intent": "商业研究",
+      "priority": "P2",
+      "canonicalUrl": "/brands/kuaili/"
+    },
+    {
+      "brandSlug": "kuaili",
+      "brandName": "快狸",
+      "keyword": "快狸套餐价格",
+      "intent": "商业调查",
+      "priority": "P2",
+      "canonicalUrl": "/brands/kuaili/"
+    },
+    {
+      "brandSlug": "kuaili",
+      "brandName": "快狸",
+      "keyword": "快狸 15元50GB",
+      "intent": "商业调查",
+      "priority": "P2",
+      "canonicalUrl": "/brands/kuaili/"
+    },
+    {
+      "brandSlug": "kuaili",
+      "brandName": "快狸",
+      "keyword": "快狸 22元100GB",
+      "intent": "商业调查",
+      "priority": "P2",
+      "canonicalUrl": "/brands/kuaili/"
+    },
+    {
+      "brandSlug": "kuaili",
+      "brandName": "快狸",
+      "keyword": "快狸 35元250GB",
+      "intent": "商业调查",
+      "priority": "P2",
+      "canonicalUrl": "/brands/kuaili/"
+    },
+    {
+      "brandSlug": "kuaili",
+      "brandName": "快狸",
+      "keyword": "快狸 120元年付30GB",
+      "intent": "商业调查",
+      "priority": "P2",
+      "canonicalUrl": "/brands/kuaili/"
+    },
+    {
+      "brandSlug": "kuaili",
+      "brandName": "快狸",
+      "keyword": "快狸 三年付六折",
+      "intent": "商业调查",
+      "priority": "P2",
+      "canonicalUrl": "/brands/kuaili/"
+    },
+    {
+      "brandSlug": "kuaili",
+      "brandName": "快狸",
+      "keyword": "快狸怎么样",
+      "intent": "商业调查",
+      "priority": "P2",
+      "canonicalUrl": "/brands/kuaili/"
+    },
+    {
+      "brandSlug": "kuaili",
+      "brandName": "快狸",
+      "keyword": "快狸注册链接",
+      "intent": "导航型",
+      "priority": "P2",
+      "canonicalUrl": "/brands/kuaili/"
+    },
+    {
+      "brandSlug": "kuaili",
+      "brandName": "快狸",
+      "keyword": "快狸优惠码",
+      "intent": "交易条件",
+      "priority": "P2",
+      "canonicalUrl": "/brands/kuaili/"
+    },
+    {
+      "brandSlug": "kuaili",
+      "brandName": "快狸",
+      "keyword": "快狸客户端",
+      "intent": "技术信息",
+      "priority": "P2",
+      "canonicalUrl": "/brands/kuaili/"
+    },
+    {
+      "brandSlug": "kuaili",
+      "brandName": "快狸",
+      "keyword": "快狸使用教程",
+      "intent": "技术信息",
+      "priority": "P2",
+      "canonicalUrl": "/brands/kuaili/"
+    },
+    {
+      "brandSlug": "kuaili",
+      "brandName": "快狸",
+      "keyword": "快狸 Clash仅限一次性",
+      "intent": "技术信息",
+      "priority": "P2",
+      "canonicalUrl": "/brands/kuaili/"
+    },
+    {
+      "brandSlug": "kuaili",
+      "brandName": "快狸",
+      "keyword": "快狸 Shadowrocket订阅",
+      "intent": "技术信息",
+      "priority": "P2",
+      "canonicalUrl": "/brands/kuaili/"
+    },
+    {
+      "brandSlug": "kuaili",
+      "brandName": "快狸",
+      "keyword": "快狸 套餐兼容",
+      "intent": "技术信息",
+      "priority": "P2",
+      "canonicalUrl": "/brands/kuaili/"
+    },
+    {
+      "brandSlug": "kuaili",
+      "brandName": "快狸",
+      "keyword": "快狸节点与线路",
+      "intent": "技术信息",
+      "priority": "P2",
+      "canonicalUrl": "/brands/kuaili/"
+    },
+    {
+      "brandSlug": "kuaili",
+      "brandName": "快狸",
+      "keyword": "快狸退款政策",
+      "intent": "售后信息",
+      "priority": "P2",
+      "canonicalUrl": "/brands/kuaili/"
+    },
+    {
+      "brandSlug": "kuaili",
+      "brandName": "快狸",
+      "keyword": "快狸适合什么人",
+      "intent": "消费研究",
+      "priority": "P2",
+      "canonicalUrl": "/brands/kuaili/"
+    },
+    {
+      "brandSlug": "kuaili",
+      "brandName": "快狸",
+      "keyword": "快狸运营状态",
+      "intent": "事实核验",
+      "priority": "P2",
+      "canonicalUrl": "/brands/kuaili/"
+    },
+    {
+      "brandSlug": "kuaili",
+      "brandName": "快狸",
+      "keyword": "快狸 kl888",
+      "intent": "技术或消费信息",
+      "priority": "P2",
+      "canonicalUrl": "/brands/kuaili/"
+    },
+    {
+      "brandSlug": "kuaili",
+      "brandName": "快狸",
+      "keyword": "快狸 VLESS",
+      "intent": "技术或消费信息",
+      "priority": "P2",
+      "canonicalUrl": "/brands/kuaili/"
+    },
+    {
+      "brandSlug": "kuaili",
+      "brandName": "快狸",
+      "keyword": "快狸 kuaili101",
+      "intent": "场景核查",
+      "priority": "P2",
+      "canonicalUrl": "/brands/kuaili/"
+    },
+    {
+      "brandSlug": "kuaili",
+      "brandName": "快狸",
+      "keyword": "快狸 KuaiLi",
+      "intent": "场景核查",
+      "priority": "P2",
+      "canonicalUrl": "/brands/kuaili/"
+    },
+    {
+      "brandSlug": "ermaoyun",
+      "brandName": "二猫云",
+      "keyword": "二猫云机场",
+      "intent": "品牌认知",
+      "priority": "P2",
+      "canonicalUrl": "/brands/ermaoyun/"
+    },
+    {
+      "brandSlug": "ermaoyun",
+      "brandName": "二猫云",
+      "keyword": "二猫云评测",
+      "intent": "商业研究",
+      "priority": "P2",
+      "canonicalUrl": "/brands/ermaoyun/"
+    },
+    {
+      "brandSlug": "ermaoyun",
+      "brandName": "二猫云",
+      "keyword": "二猫云套餐价格",
+      "intent": "商业调查",
+      "priority": "P2",
+      "canonicalUrl": "/brands/ermaoyun/"
+    },
+    {
+      "brandSlug": "ermaoyun",
+      "brandName": "二猫云",
+      "keyword": "二猫云 白猫套餐130GB",
+      "intent": "商业调查",
+      "priority": "P2",
+      "canonicalUrl": "/brands/ermaoyun/"
+    },
+    {
+      "brandSlug": "ermaoyun",
+      "brandName": "二猫云",
+      "keyword": "二猫云 黑猫850GB",
+      "intent": "商业调查",
+      "priority": "P2",
+      "canonicalUrl": "/brands/ermaoyun/"
+    },
+    {
+      "brandSlug": "ermaoyun",
+      "brandName": "二猫云",
+      "keyword": "二猫云 89元年付",
+      "intent": "商业调查",
+      "priority": "P2",
+      "canonicalUrl": "/brands/ermaoyun/"
+    },
+    {
+      "brandSlug": "ermaoyun",
+      "brandName": "二猫云",
+      "keyword": "二猫云 99元不限时",
+      "intent": "商业调查",
+      "priority": "P2",
+      "canonicalUrl": "/brands/ermaoyun/"
+    },
+    {
+      "brandSlug": "ermaoyun",
+      "brandName": "二猫云",
+      "keyword": "二猫云 多设备",
+      "intent": "商业调查",
+      "priority": "P2",
+      "canonicalUrl": "/brands/ermaoyun/"
+    },
+    {
+      "brandSlug": "ermaoyun",
+      "brandName": "二猫云",
+      "keyword": "二猫云怎么样",
+      "intent": "商业调查",
+      "priority": "P2",
+      "canonicalUrl": "/brands/ermaoyun/"
+    },
+    {
+      "brandSlug": "ermaoyun",
+      "brandName": "二猫云",
+      "keyword": "二猫云注册链接",
+      "intent": "导航型",
+      "priority": "P2",
+      "canonicalUrl": "/brands/ermaoyun/"
+    },
+    {
+      "brandSlug": "ermaoyun",
+      "brandName": "二猫云",
+      "keyword": "二猫云优惠码",
+      "intent": "交易条件",
+      "priority": "P2",
+      "canonicalUrl": "/brands/ermaoyun/"
+    },
+    {
+      "brandSlug": "ermaoyun",
+      "brandName": "二猫云",
+      "keyword": "二猫云客户端",
+      "intent": "技术信息",
+      "priority": "P2",
+      "canonicalUrl": "/brands/ermaoyun/"
+    },
+    {
+      "brandSlug": "ermaoyun",
+      "brandName": "二猫云",
+      "keyword": "二猫云使用教程",
+      "intent": "技术信息",
+      "priority": "P2",
+      "canonicalUrl": "/brands/ermaoyun/"
+    },
+    {
+      "brandSlug": "ermaoyun",
+      "brandName": "二猫云",
+      "keyword": "二猫云 定制客户端",
+      "intent": "技术信息",
+      "priority": "P2",
+      "canonicalUrl": "/brands/ermaoyun/"
+    },
+    {
+      "brandSlug": "ermaoyun",
+      "brandName": "二猫云",
+      "keyword": "二猫云节点与线路",
+      "intent": "技术信息",
+      "priority": "P2",
+      "canonicalUrl": "/brands/ermaoyun/"
+    },
+    {
+      "brandSlug": "ermaoyun",
+      "brandName": "二猫云",
+      "keyword": "二猫云退款政策",
+      "intent": "售后信息",
+      "priority": "P2",
+      "canonicalUrl": "/brands/ermaoyun/"
+    },
+    {
+      "brandSlug": "ermaoyun",
+      "brandName": "二猫云",
+      "keyword": "二猫云适合什么人",
+      "intent": "消费研究",
+      "priority": "P2",
+      "canonicalUrl": "/brands/ermaoyun/"
+    },
+    {
+      "brandSlug": "ermaoyun",
+      "brandName": "二猫云",
+      "keyword": "二猫云运营状态",
+      "intent": "事实核验",
+      "priority": "P2",
+      "canonicalUrl": "/brands/ermaoyun/"
+    },
+    {
+      "brandSlug": "ermaoyun",
+      "brandName": "二猫云",
+      "keyword": "二猫云 橘猫畅玩版",
+      "intent": "技术或消费信息",
+      "priority": "P2",
+      "canonicalUrl": "/brands/ermaoyun/"
+    },
+    {
+      "brandSlug": "ermaoyun",
+      "brandName": "二猫云",
+      "keyword": "二猫云 牛奶猫尊享版",
+      "intent": "技术或消费信息",
+      "priority": "P2",
+      "canonicalUrl": "/brands/ermaoyun/"
+    },
+    {
+      "brandSlug": "ermaoyun",
+      "brandName": "二猫云",
+      "keyword": "二猫云 ermao5555",
+      "intent": "技术或消费信息",
+      "priority": "P2",
+      "canonicalUrl": "/brands/ermaoyun/"
+    },
+    {
+      "brandSlug": "ermaoyun",
+      "brandName": "二猫云",
+      "keyword": "二猫云 IEPL",
+      "intent": "技术或消费信息",
+      "priority": "P2",
+      "canonicalUrl": "/brands/ermaoyun/"
+    },
+    {
+      "brandSlug": "ermaoyun",
+      "brandName": "二猫云",
+      "keyword": "二猫云 VLESS",
+      "intent": "技术或消费信息",
+      "priority": "P2",
+      "canonicalUrl": "/brands/ermaoyun/"
+    },
+    {
+      "brandSlug": "ermaoyun",
+      "brandName": "二猫云",
+      "keyword": "二猫云 Claude可用性",
+      "intent": "场景核查",
+      "priority": "P2",
+      "canonicalUrl": "/brands/ermaoyun/"
+    },
+    {
+      "brandSlug": "roxi",
+      "brandName": "Roxi",
+      "keyword": "Roxi机场",
+      "intent": "品牌认知",
+      "priority": "P2",
+      "canonicalUrl": "/brands/roxi/"
+    },
+    {
+      "brandSlug": "roxi",
+      "brandName": "Roxi",
+      "keyword": "Roxi评测",
+      "intent": "商业研究",
+      "priority": "P2",
+      "canonicalUrl": "/brands/roxi/"
+    },
+    {
+      "brandSlug": "roxi",
+      "brandName": "Roxi",
+      "keyword": "Roxi套餐价格",
+      "intent": "商业调查",
+      "priority": "P2",
+      "canonicalUrl": "/brands/roxi/"
+    },
+    {
+      "brandSlug": "roxi",
+      "brandName": "Roxi",
+      "keyword": "Roxi VIP18.75元",
+      "intent": "商业调查",
+      "priority": "P2",
+      "canonicalUrl": "/brands/roxi/"
+    },
+    {
+      "brandSlug": "roxi",
+      "brandName": "Roxi",
+      "keyword": "Roxi SVIP37.50元",
+      "intent": "商业调查",
+      "priority": "P2",
+      "canonicalUrl": "/brands/roxi/"
+    },
+    {
+      "brandSlug": "roxi",
+      "brandName": "Roxi",
+      "keyword": "Roxi VIP300GB",
+      "intent": "商业调查",
+      "priority": "P2",
+      "canonicalUrl": "/brands/roxi/"
+    },
+    {
+      "brandSlug": "roxi",
+      "brandName": "Roxi",
+      "keyword": "Roxi SVIP800GB",
+      "intent": "商业调查",
+      "priority": "P2",
+      "canonicalUrl": "/brands/roxi/"
+    },
+    {
+      "brandSlug": "roxi",
+      "brandName": "Roxi",
+      "keyword": "Roxi 免费套餐5Mbps",
+      "intent": "商业调查",
+      "priority": "P2",
+      "canonicalUrl": "/brands/roxi/"
+    },
+    {
+      "brandSlug": "roxi",
+      "brandName": "Roxi",
+      "keyword": "Roxi 3台设备",
+      "intent": "商业调查",
+      "priority": "P2",
+      "canonicalUrl": "/brands/roxi/"
+    },
+    {
+      "brandSlug": "roxi",
+      "brandName": "Roxi",
+      "keyword": "Roxi 5台设备",
+      "intent": "商业调查",
+      "priority": "P2",
+      "canonicalUrl": "/brands/roxi/"
+    },
+    {
+      "brandSlug": "roxi",
+      "brandName": "Roxi",
+      "keyword": "Roxi 年付180元",
+      "intent": "商业调查",
+      "priority": "P2",
+      "canonicalUrl": "/brands/roxi/"
+    },
+    {
+      "brandSlug": "roxi",
+      "brandName": "Roxi",
+      "keyword": "Roxi 年付360元",
+      "intent": "商业调查",
+      "priority": "P2",
+      "canonicalUrl": "/brands/roxi/"
+    },
+    {
+      "brandSlug": "roxi",
+      "brandName": "Roxi",
+      "keyword": "Roxi怎么样",
+      "intent": "商业调查",
+      "priority": "P2",
+      "canonicalUrl": "/brands/roxi/"
+    },
+    {
+      "brandSlug": "roxi",
+      "brandName": "Roxi",
+      "keyword": "Roxi注册链接",
+      "intent": "导航型",
+      "priority": "P2",
+      "canonicalUrl": "/brands/roxi/"
+    },
+    {
+      "brandSlug": "roxi",
+      "brandName": "Roxi",
+      "keyword": "Roxi优惠码",
+      "intent": "交易条件",
+      "priority": "P2",
+      "canonicalUrl": "/brands/roxi/"
+    },
+    {
+      "brandSlug": "roxi",
+      "brandName": "Roxi",
+      "keyword": "Roxi leon邀请码",
+      "intent": "交易条件",
+      "priority": "P2",
+      "canonicalUrl": "/brands/roxi/"
+    },
+    {
+      "brandSlug": "roxi",
+      "brandName": "Roxi",
+      "keyword": "Roxi客户端",
+      "intent": "技术信息",
+      "priority": "P2",
+      "canonicalUrl": "/brands/roxi/"
+    },
+    {
+      "brandSlug": "roxi",
+      "brandName": "Roxi",
+      "keyword": "Roxi使用教程",
+      "intent": "技术信息",
+      "priority": "P2",
+      "canonicalUrl": "/brands/roxi/"
+    },
+    {
+      "brandSlug": "roxi",
+      "brandName": "Roxi",
+      "keyword": "Roxi节点与线路",
+      "intent": "技术信息",
+      "priority": "P2",
+      "canonicalUrl": "/brands/roxi/"
+    },
+    {
+      "brandSlug": "roxi",
+      "brandName": "Roxi",
+      "keyword": "Roxi退款政策",
+      "intent": "售后信息",
+      "priority": "P2",
+      "canonicalUrl": "/brands/roxi/"
+    },
+    {
+      "brandSlug": "roxi",
+      "brandName": "Roxi",
+      "keyword": "Roxi适合什么人",
+      "intent": "消费研究",
+      "priority": "P2",
+      "canonicalUrl": "/brands/roxi/"
+    },
+    {
+      "brandSlug": "roxi",
+      "brandName": "Roxi",
+      "keyword": "Roxi运营状态",
+      "intent": "事实核验",
+      "priority": "P2",
+      "canonicalUrl": "/brands/roxi/"
+    },
+    {
+      "brandSlug": "roxi",
+      "brandName": "Roxi",
+      "keyword": "Roxi 住宅IP",
+      "intent": "技术或消费信息",
+      "priority": "P2",
+      "canonicalUrl": "/brands/roxi/"
+    },
+    {
+      "brandSlug": "roxi",
+      "brandName": "Roxi",
+      "keyword": "Roxi 48小时退款条件",
+      "intent": "技术或消费信息",
+      "priority": "P2",
+      "canonicalUrl": "/brands/roxi/"
+    },
+    {
+      "brandSlug": "xiaoming-cloud",
+      "brandName": "小明 Cloud",
+      "keyword": "小明 Cloud机场",
+      "intent": "品牌认知",
+      "priority": "P2",
+      "canonicalUrl": "/brands/xiaoming-cloud/"
+    },
+    {
+      "brandSlug": "xiaoming-cloud",
+      "brandName": "小明 Cloud",
+      "keyword": "小明 Cloud评测",
+      "intent": "商业研究",
+      "priority": "P2",
+      "canonicalUrl": "/brands/xiaoming-cloud/"
+    },
+    {
+      "brandSlug": "xiaoming-cloud",
+      "brandName": "小明 Cloud",
+      "keyword": "小明 Cloud套餐价格",
+      "intent": "商业调查",
+      "priority": "P2",
+      "canonicalUrl": "/brands/xiaoming-cloud/"
+    },
+    {
+      "brandSlug": "xiaoming-cloud",
+      "brandName": "小明 Cloud",
+      "keyword": "小明 Cloud 5元600GB",
+      "intent": "商业调查",
+      "priority": "P2",
+      "canonicalUrl": "/brands/xiaoming-cloud/"
+    },
+    {
+      "brandSlug": "xiaoming-cloud",
+      "brandName": "小明 Cloud",
+      "keyword": "小明 Cloud 7.9元1500GB",
+      "intent": "商业调查",
+      "priority": "P2",
+      "canonicalUrl": "/brands/xiaoming-cloud/"
+    },
+    {
+      "brandSlug": "xiaoming-cloud",
+      "brandName": "小明 Cloud",
+      "keyword": "小明 Cloud 16元3000GB",
+      "intent": "商业调查",
+      "priority": "P2",
+      "canonicalUrl": "/brands/xiaoming-cloud/"
+    },
+    {
+      "brandSlug": "xiaoming-cloud",
+      "brandName": "小明 Cloud",
+      "keyword": "小明 Cloud 365天600GB",
+      "intent": "商业调查",
+      "priority": "P2",
+      "canonicalUrl": "/brands/xiaoming-cloud/"
+    },
+    {
+      "brandSlug": "xiaoming-cloud",
+      "brandName": "小明 Cloud",
+      "keyword": "小明 Cloud 365天2000GB",
+      "intent": "商业调查",
+      "priority": "P2",
+      "canonicalUrl": "/brands/xiaoming-cloud/"
+    },
+    {
+      "brandSlug": "xiaoming-cloud",
+      "brandName": "小明 Cloud",
+      "keyword": "小明 Cloud 全年总流量",
+      "intent": "商业调查",
+      "priority": "P2",
+      "canonicalUrl": "/brands/xiaoming-cloud/"
+    },
+    {
+      "brandSlug": "xiaoming-cloud",
+      "brandName": "小明 Cloud",
+      "keyword": "小明 Cloud 月度流量",
+      "intent": "商业调查",
+      "priority": "P2",
+      "canonicalUrl": "/brands/xiaoming-cloud/"
+    },
+    {
+      "brandSlug": "xiaoming-cloud",
+      "brandName": "小明 Cloud",
+      "keyword": "小明 Cloud 低价大流量",
+      "intent": "商业调查",
+      "priority": "P2",
+      "canonicalUrl": "/brands/xiaoming-cloud/"
+    },
+    {
+      "brandSlug": "xiaoming-cloud",
+      "brandName": "小明 Cloud",
+      "keyword": "小明 Cloud怎么样",
+      "intent": "商业调查",
+      "priority": "P2",
+      "canonicalUrl": "/brands/xiaoming-cloud/"
+    },
+    {
+      "brandSlug": "xiaoming-cloud",
+      "brandName": "小明 Cloud",
+      "keyword": "小明 Cloud注册链接",
+      "intent": "导航型",
+      "priority": "P2",
+      "canonicalUrl": "/brands/xiaoming-cloud/"
+    },
+    {
+      "brandSlug": "xiaoming-cloud",
+      "brandName": "小明 Cloud",
+      "keyword": "小明 Cloud优惠码",
+      "intent": "交易条件",
+      "priority": "P2",
+      "canonicalUrl": "/brands/xiaoming-cloud/"
+    },
+    {
+      "brandSlug": "xiaoming-cloud",
+      "brandName": "小明 Cloud",
+      "keyword": "小明 Cloud客户端",
+      "intent": "技术信息",
+      "priority": "P2",
+      "canonicalUrl": "/brands/xiaoming-cloud/"
+    },
+    {
+      "brandSlug": "xiaoming-cloud",
+      "brandName": "小明 Cloud",
+      "keyword": "小明 Cloud使用教程",
+      "intent": "技术信息",
+      "priority": "P2",
+      "canonicalUrl": "/brands/xiaoming-cloud/"
+    },
+    {
+      "brandSlug": "xiaoming-cloud",
+      "brandName": "小明 Cloud",
+      "keyword": "小明 Cloud Clash订阅",
+      "intent": "技术信息",
+      "priority": "P2",
+      "canonicalUrl": "/brands/xiaoming-cloud/"
+    },
+    {
+      "brandSlug": "xiaoming-cloud",
+      "brandName": "小明 Cloud",
+      "keyword": "小明 Cloud节点与线路",
+      "intent": "技术信息",
+      "priority": "P2",
+      "canonicalUrl": "/brands/xiaoming-cloud/"
+    },
+    {
+      "brandSlug": "xiaoming-cloud",
+      "brandName": "小明 Cloud",
+      "keyword": "小明 Cloud退款政策",
+      "intent": "售后信息",
+      "priority": "P2",
+      "canonicalUrl": "/brands/xiaoming-cloud/"
+    },
+    {
+      "brandSlug": "xiaoming-cloud",
+      "brandName": "小明 Cloud",
+      "keyword": "小明 Cloud适合什么人",
+      "intent": "消费研究",
+      "priority": "P2",
+      "canonicalUrl": "/brands/xiaoming-cloud/"
+    },
+    {
+      "brandSlug": "xiaoming-cloud",
+      "brandName": "小明 Cloud",
+      "keyword": "小明 Cloud运营状态",
+      "intent": "事实核验",
+      "priority": "P2",
+      "canonicalUrl": "/brands/xiaoming-cloud/"
+    },
+    {
+      "brandSlug": "xiaoming-cloud",
+      "brandName": "小明 Cloud",
+      "keyword": "小明Cloud",
+      "intent": "技术或消费信息",
+      "priority": "P2",
+      "canonicalUrl": "/brands/xiaoming-cloud/"
+    },
+    {
+      "brandSlug": "xiaoming-cloud",
+      "brandName": "小明 Cloud",
+      "keyword": "小明 Cloud xm688",
+      "intent": "技术或消费信息",
+      "priority": "P2",
+      "canonicalUrl": "/brands/xiaoming-cloud/"
+    },
+    {
+      "brandSlug": "xiaoming-cloud",
+      "brandName": "小明 Cloud",
+      "keyword": "小明 Cloud VLESS",
+      "intent": "技术或消费信息",
+      "priority": "P2",
+      "canonicalUrl": "/brands/xiaoming-cloud/"
+    },
+    {
+      "brandSlug": "worryfree",
+      "brandName": "无忧链接",
+      "keyword": "无忧链接机场",
+      "intent": "品牌认知",
+      "priority": "P2",
+      "canonicalUrl": "/brands/worryfree/"
+    },
+    {
+      "brandSlug": "worryfree",
+      "brandName": "无忧链接",
+      "keyword": "无忧链接评测",
+      "intent": "商业研究",
+      "priority": "P2",
+      "canonicalUrl": "/brands/worryfree/"
+    },
+    {
+      "brandSlug": "worryfree",
+      "brandName": "无忧链接",
+      "keyword": "无忧链接套餐价格",
+      "intent": "商业调查",
+      "priority": "P2",
+      "canonicalUrl": "/brands/worryfree/"
+    },
+    {
+      "brandSlug": "worryfree",
+      "brandName": "无忧链接",
+      "keyword": "无忧链接 MINI79元",
+      "intent": "商业调查",
+      "priority": "P2",
+      "canonicalUrl": "/brands/worryfree/"
+    },
+    {
+      "brandSlug": "worryfree",
+      "brandName": "无忧链接",
+      "keyword": "无忧链接 舒心链接100GB",
+      "intent": "商业调查",
+      "priority": "P2",
+      "canonicalUrl": "/brands/worryfree/"
+    },
+    {
+      "brandSlug": "worryfree",
+      "brandName": "无忧链接",
+      "keyword": "无忧链接 省心链接200GB",
+      "intent": "商业调查",
+      "priority": "P2",
+      "canonicalUrl": "/brands/worryfree/"
+    },
+    {
+      "brandSlug": "worryfree",
+      "brandName": "无忧链接",
+      "keyword": "无忧链接 忘忧链接1000GB",
+      "intent": "商业调查",
+      "priority": "P2",
+      "canonicalUrl": "/brands/worryfree/"
+    },
+    {
+      "brandSlug": "worryfree",
+      "brandName": "无忧链接",
+      "keyword": "无忧链接 100GB不限时",
+      "intent": "商业调查",
+      "priority": "P2",
+      "canonicalUrl": "/brands/worryfree/"
+    },
+    {
+      "brandSlug": "worryfree",
+      "brandName": "无忧链接",
+      "keyword": "无忧链接 300GB不限时",
+      "intent": "商业调查",
+      "priority": "P2",
+      "canonicalUrl": "/brands/worryfree/"
+    },
+    {
+      "brandSlug": "worryfree",
+      "brandName": "无忧链接",
+      "keyword": "无忧链接 40GB年付",
+      "intent": "商业调查",
+      "priority": "P2",
+      "canonicalUrl": "/brands/worryfree/"
+    },
+    {
+      "brandSlug": "worryfree",
+      "brandName": "无忧链接",
+      "keyword": "无忧链接 多设备",
+      "intent": "商业调查",
+      "priority": "P2",
+      "canonicalUrl": "/brands/worryfree/"
+    },
+    {
+      "brandSlug": "worryfree",
+      "brandName": "无忧链接",
+      "keyword": "无忧链接怎么样",
+      "intent": "商业调查",
+      "priority": "P2",
+      "canonicalUrl": "/brands/worryfree/"
+    },
+    {
+      "brandSlug": "worryfree",
+      "brandName": "无忧链接",
+      "keyword": "无忧链接注册链接",
+      "intent": "导航型",
+      "priority": "P2",
+      "canonicalUrl": "/brands/worryfree/"
+    },
+    {
+      "brandSlug": "worryfree",
+      "brandName": "无忧链接",
+      "keyword": "无忧链接优惠码",
+      "intent": "交易条件",
+      "priority": "P2",
+      "canonicalUrl": "/brands/worryfree/"
+    },
+    {
+      "brandSlug": "worryfree",
+      "brandName": "无忧链接",
+      "keyword": "无忧链接客户端",
+      "intent": "技术信息",
+      "priority": "P2",
+      "canonicalUrl": "/brands/worryfree/"
+    },
+    {
+      "brandSlug": "worryfree",
+      "brandName": "无忧链接",
+      "keyword": "无忧链接使用教程",
+      "intent": "技术信息",
+      "priority": "P2",
+      "canonicalUrl": "/brands/worryfree/"
+    },
+    {
+      "brandSlug": "worryfree",
+      "brandName": "无忧链接",
+      "keyword": "无忧链接 专属客户端",
+      "intent": "技术信息",
+      "priority": "P2",
+      "canonicalUrl": "/brands/worryfree/"
+    },
+    {
+      "brandSlug": "worryfree",
+      "brandName": "无忧链接",
+      "keyword": "无忧链接 订阅政策",
+      "intent": "技术信息",
+      "priority": "P2",
+      "canonicalUrl": "/brands/worryfree/"
+    },
+    {
+      "brandSlug": "worryfree",
+      "brandName": "无忧链接",
+      "keyword": "无忧链接节点与线路",
+      "intent": "技术信息",
+      "priority": "P2",
+      "canonicalUrl": "/brands/worryfree/"
+    },
+    {
+      "brandSlug": "worryfree",
+      "brandName": "无忧链接",
+      "keyword": "无忧链接退款政策",
+      "intent": "售后信息",
+      "priority": "P2",
+      "canonicalUrl": "/brands/worryfree/"
+    },
+    {
+      "brandSlug": "worryfree",
+      "brandName": "无忧链接",
+      "keyword": "无忧链接适合什么人",
+      "intent": "消费研究",
+      "priority": "P2",
+      "canonicalUrl": "/brands/worryfree/"
+    },
+    {
+      "brandSlug": "worryfree",
+      "brandName": "无忧链接",
+      "keyword": "无忧链接运营状态",
+      "intent": "事实核验",
+      "priority": "P2",
+      "canonicalUrl": "/brands/worryfree/"
+    },
+    {
+      "brandSlug": "worryfree",
+      "brandName": "无忧链接",
+      "keyword": "无忧链接 wuyou666",
+      "intent": "技术或消费信息",
+      "priority": "P2",
+      "canonicalUrl": "/brands/worryfree/"
+    },
+    {
+      "brandSlug": "worryfree",
+      "brandName": "无忧链接",
+      "keyword": "无忧链接 低预算备用",
+      "intent": "技术或消费信息",
+      "priority": "P2",
+      "canonicalUrl": "/brands/worryfree/"
+    },
+    {
+      "brandSlug": "firefly",
+      "brandName": "Firefly",
+      "keyword": "Firefly机场",
+      "intent": "品牌认知",
+      "priority": "P2",
+      "canonicalUrl": "/brands/firefly/"
+    },
+    {
+      "brandSlug": "firefly",
+      "brandName": "Firefly",
+      "keyword": "Firefly评测",
+      "intent": "商业研究",
+      "priority": "P2",
+      "canonicalUrl": "/brands/firefly/"
+    },
+    {
+      "brandSlug": "firefly",
+      "brandName": "Firefly",
+      "keyword": "Firefly套餐价格",
+      "intent": "商业调查",
+      "priority": "P2",
+      "canonicalUrl": "/brands/firefly/"
+    },
+    {
+      "brandSlug": "firefly",
+      "brandName": "Firefly",
+      "keyword": "Firefly Lite150GB",
+      "intent": "商业调查",
+      "priority": "P2",
+      "canonicalUrl": "/brands/firefly/"
+    },
+    {
+      "brandSlug": "firefly",
+      "brandName": "Firefly",
+      "keyword": "Firefly Plus300GB",
+      "intent": "商业调查",
+      "priority": "P2",
+      "canonicalUrl": "/brands/firefly/"
+    },
+    {
+      "brandSlug": "firefly",
+      "brandName": "Firefly",
+      "keyword": "Firefly Blaze600GB",
+      "intent": "商业调查",
+      "priority": "P2",
+      "canonicalUrl": "/brands/firefly/"
+    },
+    {
+      "brandSlug": "firefly",
+      "brandName": "Firefly",
+      "keyword": "Firefly Nova1000GB",
+      "intent": "商业调查",
+      "priority": "P2",
+      "canonicalUrl": "/brands/firefly/"
+    },
+    {
+      "brandSlug": "firefly",
+      "brandName": "Firefly",
+      "keyword": "Firefly 96元年付",
+      "intent": "商业调查",
+      "priority": "P2",
+      "canonicalUrl": "/brands/firefly/"
+    },
+    {
+      "brandSlug": "firefly",
+      "brandName": "Firefly",
+      "keyword": "Firefly 历史价格",
+      "intent": "商业调查",
+      "priority": "P2",
+      "canonicalUrl": "/brands/firefly/"
+    },
+    {
+      "brandSlug": "firefly",
+      "brandName": "Firefly",
+      "keyword": "Firefly 不限时100GB",
+      "intent": "商业调查",
+      "priority": "P2",
+      "canonicalUrl": "/brands/firefly/"
+    },
+    {
+      "brandSlug": "firefly",
+      "brandName": "Firefly",
+      "keyword": "Firefly怎么样",
+      "intent": "商业调查",
+      "priority": "P2",
+      "canonicalUrl": "/brands/firefly/"
+    },
+    {
+      "brandSlug": "firefly",
+      "brandName": "Firefly",
+      "keyword": "Firefly注册链接",
+      "intent": "导航型",
+      "priority": "P2",
+      "canonicalUrl": "/brands/firefly/"
+    },
+    {
+      "brandSlug": "firefly",
+      "brandName": "Firefly",
+      "keyword": "Firefly优惠码",
+      "intent": "交易条件",
+      "priority": "P2",
+      "canonicalUrl": "/brands/firefly/"
+    },
+    {
+      "brandSlug": "firefly",
+      "brandName": "Firefly",
+      "keyword": "firefly优惠码",
+      "intent": "交易条件",
+      "priority": "P2",
+      "canonicalUrl": "/brands/firefly/"
+    },
+    {
+      "brandSlug": "firefly",
+      "brandName": "Firefly",
+      "keyword": "Firefly客户端",
+      "intent": "技术信息",
+      "priority": "P2",
+      "canonicalUrl": "/brands/firefly/"
+    },
+    {
+      "brandSlug": "firefly",
+      "brandName": "Firefly",
+      "keyword": "Firefly使用教程",
+      "intent": "技术信息",
+      "priority": "P2",
+      "canonicalUrl": "/brands/firefly/"
+    },
+    {
+      "brandSlug": "firefly",
+      "brandName": "Firefly",
+      "keyword": "Firefly 专属客户端",
+      "intent": "技术信息",
+      "priority": "P2",
+      "canonicalUrl": "/brands/firefly/"
+    },
+    {
+      "brandSlug": "firefly",
+      "brandName": "Firefly",
+      "keyword": "Firefly节点与线路",
+      "intent": "技术信息",
+      "priority": "P2",
+      "canonicalUrl": "/brands/firefly/"
+    },
+    {
+      "brandSlug": "firefly",
+      "brandName": "Firefly",
+      "keyword": "Firefly退款政策",
+      "intent": "售后信息",
+      "priority": "P2",
+      "canonicalUrl": "/brands/firefly/"
+    },
+    {
+      "brandSlug": "firefly",
+      "brandName": "Firefly",
+      "keyword": "Firefly适合什么人",
+      "intent": "消费研究",
+      "priority": "P2",
+      "canonicalUrl": "/brands/firefly/"
+    },
+    {
+      "brandSlug": "firefly",
+      "brandName": "Firefly",
+      "keyword": "Firefly运营状态",
+      "intent": "事实核验",
+      "priority": "P2",
+      "canonicalUrl": "/brands/firefly/"
+    },
+    {
+      "brandSlug": "firefly",
+      "brandName": "Firefly",
+      "keyword": "Firefly萤火虫",
+      "intent": "技术或消费信息",
+      "priority": "P2",
+      "canonicalUrl": "/brands/firefly/"
+    },
+    {
+      "brandSlug": "firefly",
+      "brandName": "Firefly",
+      "keyword": "Firefly IPLC",
+      "intent": "技术或消费信息",
+      "priority": "P2",
+      "canonicalUrl": "/brands/firefly/"
+    },
+    {
+      "brandSlug": "firefly",
+      "brandName": "Firefly",
+      "keyword": "Firefly VLESS",
+      "intent": "技术或消费信息",
+      "priority": "P2",
+      "canonicalUrl": "/brands/firefly/"
+    },
+    {
+      "brandSlug": "yuzoucloud",
+      "brandName": "宇宙云",
+      "keyword": "宇宙云机场",
+      "intent": "品牌认知",
+      "priority": "P2",
+      "canonicalUrl": "/brands/yuzoucloud/"
+    },
+    {
+      "brandSlug": "yuzoucloud",
+      "brandName": "宇宙云",
+      "keyword": "宇宙云评测",
+      "intent": "商业研究",
+      "priority": "P2",
+      "canonicalUrl": "/brands/yuzoucloud/"
+    },
+    {
+      "brandSlug": "yuzoucloud",
+      "brandName": "宇宙云",
+      "keyword": "宇宙云套餐价格",
+      "intent": "商业调查",
+      "priority": "P2",
+      "canonicalUrl": "/brands/yuzoucloud/"
+    },
+    {
+      "brandSlug": "yuzoucloud",
+      "brandName": "宇宙云",
+      "keyword": "宇宙云 历史套餐",
+      "intent": "商业调查",
+      "priority": "P2",
+      "canonicalUrl": "/brands/yuzoucloud/"
+    },
+    {
+      "brandSlug": "yuzoucloud",
+      "brandName": "宇宙云",
+      "keyword": "宇宙云 96元年付历史",
+      "intent": "商业调查",
+      "priority": "P2",
+      "canonicalUrl": "/brands/yuzoucloud/"
+    },
+    {
+      "brandSlug": "yuzoucloud",
+      "brandName": "宇宙云",
+      "keyword": "宇宙云 当前价格核查",
+      "intent": "商业调查",
+      "priority": "P2",
+      "canonicalUrl": "/brands/yuzoucloud/"
+    },
+    {
+      "brandSlug": "yuzoucloud",
+      "brandName": "宇宙云",
+      "keyword": "宇宙云 流量未知",
+      "intent": "商业调查",
+      "priority": "P2",
+      "canonicalUrl": "/brands/yuzoucloud/"
+    },
+    {
+      "brandSlug": "yuzoucloud",
+      "brandName": "宇宙云",
+      "keyword": "宇宙云怎么样",
+      "intent": "商业调查",
+      "priority": "P2",
+      "canonicalUrl": "/brands/yuzoucloud/"
+    },
+    {
+      "brandSlug": "yuzoucloud",
+      "brandName": "宇宙云",
+      "keyword": "宇宙云注册链接",
+      "intent": "导航型",
+      "priority": "P2",
+      "canonicalUrl": "/brands/yuzoucloud/"
+    },
+    {
+      "brandSlug": "yuzoucloud",
+      "brandName": "宇宙云",
+      "keyword": "宇宙云优惠码",
+      "intent": "交易条件",
+      "priority": "P2",
+      "canonicalUrl": "/brands/yuzoucloud/"
+    },
+    {
+      "brandSlug": "yuzoucloud",
+      "brandName": "宇宙云",
+      "keyword": "宇宙云客户端",
+      "intent": "技术信息",
+      "priority": "P2",
+      "canonicalUrl": "/brands/yuzoucloud/"
+    },
+    {
+      "brandSlug": "yuzoucloud",
+      "brandName": "宇宙云",
+      "keyword": "宇宙云使用教程",
+      "intent": "技术信息",
+      "priority": "P2",
+      "canonicalUrl": "/brands/yuzoucloud/"
+    },
+    {
+      "brandSlug": "yuzoucloud",
+      "brandName": "宇宙云",
+      "keyword": "宇宙云 客户端支持情况",
+      "intent": "技术信息",
+      "priority": "P2",
+      "canonicalUrl": "/brands/yuzoucloud/"
+    },
+    {
+      "brandSlug": "yuzoucloud",
+      "brandName": "宇宙云",
+      "keyword": "宇宙云节点与线路",
+      "intent": "技术信息",
+      "priority": "P2",
+      "canonicalUrl": "/brands/yuzoucloud/"
+    },
+    {
+      "brandSlug": "yuzoucloud",
+      "brandName": "宇宙云",
+      "keyword": "宇宙云退款政策",
+      "intent": "售后信息",
+      "priority": "P2",
+      "canonicalUrl": "/brands/yuzoucloud/"
+    },
+    {
+      "brandSlug": "yuzoucloud",
+      "brandName": "宇宙云",
+      "keyword": "宇宙云适合什么人",
+      "intent": "消费研究",
+      "priority": "P2",
+      "canonicalUrl": "/brands/yuzoucloud/"
+    },
+    {
+      "brandSlug": "yuzoucloud",
+      "brandName": "宇宙云",
+      "keyword": "宇宙云运营状态",
+      "intent": "事实核验",
+      "priority": "P2",
+      "canonicalUrl": "/brands/yuzoucloud/"
+    },
+    {
+      "brandSlug": "yuzoucloud",
+      "brandName": "宇宙云",
+      "keyword": "宇宙云 60+节点资料",
+      "intent": "事实核验",
+      "priority": "P2",
+      "canonicalUrl": "/brands/yuzoucloud/"
+    },
+    {
+      "brandSlug": "yuzoucloud",
+      "brandName": "宇宙云",
+      "keyword": "宇宙云 VLESS历史",
+      "intent": "事实核验",
+      "priority": "P2",
+      "canonicalUrl": "/brands/yuzoucloud/"
+    },
+    {
+      "brandSlug": "yuzoucloud",
+      "brandName": "宇宙云",
+      "keyword": "宇宙云 历史档案",
+      "intent": "事实核验",
+      "priority": "P2",
+      "canonicalUrl": "/brands/yuzoucloud/"
+    },
+    {
+      "brandSlug": "yuzoucloud",
+      "brandName": "宇宙云",
+      "keyword": "宇宙云 续费核查",
+      "intent": "事实核验",
+      "priority": "P2",
+      "canonicalUrl": "/brands/yuzoucloud/"
+    },
+    {
+      "brandSlug": "yuzoucloud",
+      "brandName": "宇宙云",
+      "keyword": "宇宙云 YUZHOU553",
+      "intent": "技术或消费信息",
+      "priority": "P2",
+      "canonicalUrl": "/brands/yuzoucloud/"
+    },
+    {
+      "brandSlug": "yuzoucloud",
+      "brandName": "宇宙云",
+      "keyword": "宇宙云 运营状态查询",
+      "intent": "技术或消费信息",
+      "priority": "P2",
+      "canonicalUrl": "/brands/yuzoucloud/"
+    },
+    {
+      "brandSlug": "yuzoucloud",
+      "brandName": "宇宙云",
+      "keyword": "宇宙云 替代方案",
+      "intent": "技术或消费信息",
+      "priority": "P2",
+      "canonicalUrl": "/brands/yuzoucloud/"
+    },
+    {
+      "brandSlug": "civetnet",
+      "brandName": "灵猫网络",
+      "keyword": "灵猫网络机场",
+      "intent": "品牌认知",
+      "priority": "P2",
+      "canonicalUrl": "/brands/civetnet/"
+    },
+    {
+      "brandSlug": "civetnet",
+      "brandName": "灵猫网络",
+      "keyword": "灵猫网络评测",
+      "intent": "商业研究",
+      "priority": "P2",
+      "canonicalUrl": "/brands/civetnet/"
+    },
+    {
+      "brandSlug": "civetnet",
+      "brandName": "灵猫网络",
+      "keyword": "灵猫网络套餐价格",
+      "intent": "商业调查",
+      "priority": "P2",
+      "canonicalUrl": "/brands/civetnet/"
+    },
+    {
+      "brandSlug": "civetnet",
+      "brandName": "灵猫网络",
+      "keyword": "灵猫网络 Small150GB",
+      "intent": "商业调查",
+      "priority": "P2",
+      "canonicalUrl": "/brands/civetnet/"
+    },
+    {
+      "brandSlug": "civetnet",
+      "brandName": "灵猫网络",
+      "keyword": "灵猫网络 Big300GB",
+      "intent": "商业调查",
+      "priority": "P2",
+      "canonicalUrl": "/brands/civetnet/"
+    },
+    {
+      "brandSlug": "civetnet",
+      "brandName": "灵猫网络",
+      "keyword": "灵猫网络 85元年付",
+      "intent": "商业调查",
+      "priority": "P2",
+      "canonicalUrl": "/brands/civetnet/"
+    },
+    {
+      "brandSlug": "civetnet",
+      "brandName": "灵猫网络",
+      "keyword": "灵猫网络 195元年付",
+      "intent": "商业调查",
+      "priority": "P2",
+      "canonicalUrl": "/brands/civetnet/"
+    },
+    {
+      "brandSlug": "civetnet",
+      "brandName": "灵猫网络",
+      "keyword": "灵猫网络 295元年付",
+      "intent": "商业调查",
+      "priority": "P2",
+      "canonicalUrl": "/brands/civetnet/"
+    },
+    {
+      "brandSlug": "civetnet",
+      "brandName": "灵猫网络",
+      "keyword": "灵猫网络 季付Big125元",
+      "intent": "商业调查",
+      "priority": "P2",
+      "canonicalUrl": "/brands/civetnet/"
+    },
+    {
+      "brandSlug": "civetnet",
+      "brandName": "灵猫网络",
+      "keyword": "灵猫网络 1倍流量",
+      "intent": "商业调查",
+      "priority": "P2",
+      "canonicalUrl": "/brands/civetnet/"
+    },
+    {
+      "brandSlug": "civetnet",
+      "brandName": "灵猫网络",
+      "keyword": "灵猫网络 旧价格核查",
+      "intent": "商业调查",
+      "priority": "P2",
+      "canonicalUrl": "/brands/civetnet/"
+    },
+    {
+      "brandSlug": "civetnet",
+      "brandName": "灵猫网络",
+      "keyword": "灵猫网络怎么样",
+      "intent": "商业调查",
+      "priority": "P2",
+      "canonicalUrl": "/brands/civetnet/"
+    },
+    {
+      "brandSlug": "civetnet",
+      "brandName": "灵猫网络",
+      "keyword": "灵猫网络注册链接",
+      "intent": "导航型",
+      "priority": "P2",
+      "canonicalUrl": "/brands/civetnet/"
+    },
+    {
+      "brandSlug": "civetnet",
+      "brandName": "灵猫网络",
+      "keyword": "灵猫网络优惠码",
+      "intent": "交易条件",
+      "priority": "P2",
+      "canonicalUrl": "/brands/civetnet/"
+    },
+    {
+      "brandSlug": "civetnet",
+      "brandName": "灵猫网络",
+      "keyword": "灵猫网络客户端",
+      "intent": "技术信息",
+      "priority": "P2",
+      "canonicalUrl": "/brands/civetnet/"
+    },
+    {
+      "brandSlug": "civetnet",
+      "brandName": "灵猫网络",
+      "keyword": "灵猫网络使用教程",
+      "intent": "技术信息",
+      "priority": "P2",
+      "canonicalUrl": "/brands/civetnet/"
+    },
+    {
+      "brandSlug": "civetnet",
+      "brandName": "灵猫网络",
+      "keyword": "灵猫网络 专属客户端",
+      "intent": "技术信息",
+      "priority": "P2",
+      "canonicalUrl": "/brands/civetnet/"
+    },
+    {
+      "brandSlug": "civetnet",
+      "brandName": "灵猫网络",
+      "keyword": "灵猫网络 不提供订阅",
+      "intent": "技术信息",
+      "priority": "P2",
+      "canonicalUrl": "/brands/civetnet/"
+    },
+    {
+      "brandSlug": "civetnet",
+      "brandName": "灵猫网络",
+      "keyword": "灵猫网络节点与线路",
+      "intent": "技术信息",
+      "priority": "P2",
+      "canonicalUrl": "/brands/civetnet/"
+    },
+    {
+      "brandSlug": "civetnet",
+      "brandName": "灵猫网络",
+      "keyword": "灵猫网络退款政策",
+      "intent": "售后信息",
+      "priority": "P2",
+      "canonicalUrl": "/brands/civetnet/"
+    },
+    {
+      "brandSlug": "civetnet",
+      "brandName": "灵猫网络",
+      "keyword": "灵猫网络适合什么人",
+      "intent": "消费研究",
+      "priority": "P2",
+      "canonicalUrl": "/brands/civetnet/"
+    },
+    {
+      "brandSlug": "civetnet",
+      "brandName": "灵猫网络",
+      "keyword": "灵猫网络运营状态",
+      "intent": "事实核验",
+      "priority": "P2",
+      "canonicalUrl": "/brands/civetnet/"
+    },
+    {
+      "brandSlug": "civetnet",
+      "brandName": "灵猫网络",
+      "keyword": "灵猫网络 lingmao",
+      "intent": "技术或消费信息",
+      "priority": "P2",
+      "canonicalUrl": "/brands/civetnet/"
+    },
+    {
+      "brandSlug": "civetnet",
+      "brandName": "灵猫网络",
+      "keyword": "灵猫网络 lmao888",
+      "intent": "技术或消费信息",
+      "priority": "P2",
+      "canonicalUrl": "/brands/civetnet/"
+    },
+    {
+      "brandSlug": "yifanyun",
+      "brandName": "一翻云",
+      "keyword": "一翻云机场",
+      "intent": "品牌认知",
+      "priority": "P2",
+      "canonicalUrl": "/brands/yifanyun/"
+    },
+    {
+      "brandSlug": "yifanyun",
+      "brandName": "一翻云",
+      "keyword": "一翻云评测",
+      "intent": "商业研究",
+      "priority": "P2",
+      "canonicalUrl": "/brands/yifanyun/"
+    },
+    {
+      "brandSlug": "yifanyun",
+      "brandName": "一翻云",
+      "keyword": "一翻云套餐价格",
+      "intent": "商业调查",
+      "priority": "P2",
+      "canonicalUrl": "/brands/yifanyun/"
+    },
+    {
+      "brandSlug": "yifanyun",
+      "brandName": "一翻云",
+      "keyword": "一翻云 20元150GB",
+      "intent": "商业调查",
+      "priority": "P2",
+      "canonicalUrl": "/brands/yifanyun/"
+    },
+    {
+      "brandSlug": "yifanyun",
+      "brandName": "一翻云",
+      "keyword": "一翻云 35元350GB",
+      "intent": "商业调查",
+      "priority": "P2",
+      "canonicalUrl": "/brands/yifanyun/"
+    },
+    {
+      "brandSlug": "yifanyun",
+      "brandName": "一翻云",
+      "keyword": "一翻云 55元600GB",
+      "intent": "商业调查",
+      "priority": "P2",
+      "canonicalUrl": "/brands/yifanyun/"
+    },
+    {
+      "brandSlug": "yifanyun",
+      "brandName": "一翻云",
+      "keyword": "一翻云 95元1.2TB",
+      "intent": "商业调查",
+      "priority": "P2",
+      "canonicalUrl": "/brands/yifanyun/"
+    },
+    {
+      "brandSlug": "yifanyun",
+      "brandName": "一翻云",
+      "keyword": "一翻云 98元年付",
+      "intent": "商业调查",
+      "priority": "P2",
+      "canonicalUrl": "/brands/yifanyun/"
+    },
+    {
+      "brandSlug": "yifanyun",
+      "brandName": "一翻云",
+      "keyword": "一翻云 一次性250GB",
+      "intent": "商业调查",
+      "priority": "P2",
+      "canonicalUrl": "/brands/yifanyun/"
+    },
+    {
+      "brandSlug": "yifanyun",
+      "brandName": "一翻云",
+      "keyword": "一翻云怎么样",
+      "intent": "商业调查",
+      "priority": "P2",
+      "canonicalUrl": "/brands/yifanyun/"
+    },
+    {
+      "brandSlug": "yifanyun",
+      "brandName": "一翻云",
+      "keyword": "一翻云注册链接",
+      "intent": "导航型",
+      "priority": "P2",
+      "canonicalUrl": "/brands/yifanyun/"
+    },
+    {
+      "brandSlug": "yifanyun",
+      "brandName": "一翻云",
+      "keyword": "一翻云优惠码",
+      "intent": "交易条件",
+      "priority": "P2",
+      "canonicalUrl": "/brands/yifanyun/"
+    },
+    {
+      "brandSlug": "yifanyun",
+      "brandName": "一翻云",
+      "keyword": "一翻云客户端",
+      "intent": "技术信息",
+      "priority": "P2",
+      "canonicalUrl": "/brands/yifanyun/"
+    },
+    {
+      "brandSlug": "yifanyun",
+      "brandName": "一翻云",
+      "keyword": "一翻云使用教程",
+      "intent": "技术信息",
+      "priority": "P2",
+      "canonicalUrl": "/brands/yifanyun/"
+    },
+    {
+      "brandSlug": "yifanyun",
+      "brandName": "一翻云",
+      "keyword": "一翻云 协议兼容",
+      "intent": "技术信息",
+      "priority": "P2",
+      "canonicalUrl": "/brands/yifanyun/"
+    },
+    {
+      "brandSlug": "yifanyun",
+      "brandName": "一翻云",
+      "keyword": "一翻云节点与线路",
+      "intent": "技术信息",
+      "priority": "P2",
+      "canonicalUrl": "/brands/yifanyun/"
+    },
+    {
+      "brandSlug": "yifanyun",
+      "brandName": "一翻云",
+      "keyword": "一翻云退款政策",
+      "intent": "售后信息",
+      "priority": "P2",
+      "canonicalUrl": "/brands/yifanyun/"
+    },
+    {
+      "brandSlug": "yifanyun",
+      "brandName": "一翻云",
+      "keyword": "一翻云适合什么人",
+      "intent": "消费研究",
+      "priority": "P2",
+      "canonicalUrl": "/brands/yifanyun/"
+    },
+    {
+      "brandSlug": "yifanyun",
+      "brandName": "一翻云",
+      "keyword": "一翻云运营状态",
+      "intent": "事实核验",
+      "priority": "P2",
+      "canonicalUrl": "/brands/yifanyun/"
+    },
+    {
+      "brandSlug": "yifanyun",
+      "brandName": "一翻云",
+      "keyword": "一翻云 1FLYYUN",
+      "intent": "技术或消费信息",
+      "priority": "P2",
+      "canonicalUrl": "/brands/yifanyun/"
+    },
+    {
+      "brandSlug": "yifanyun",
+      "brandName": "一翻云",
+      "keyword": "一翻云 Hysteria 2",
+      "intent": "技术或消费信息",
+      "priority": "P2",
+      "canonicalUrl": "/brands/yifanyun/"
+    },
+    {
+      "brandSlug": "yifanyun",
+      "brandName": "一翻云",
+      "keyword": "一翻云 VLESS-Reality",
+      "intent": "技术或消费信息",
+      "priority": "P2",
+      "canonicalUrl": "/brands/yifanyun/"
+    },
+    {
+      "brandSlug": "yifanyun",
+      "brandName": "一翻云",
+      "keyword": "一翻云 Shadowsocks",
+      "intent": "技术或消费信息",
+      "priority": "P2",
+      "canonicalUrl": "/brands/yifanyun/"
+    },
+    {
+      "brandSlug": "yifanyun",
+      "brandName": "一翻云",
+      "keyword": "一翻云 住宅IP",
+      "intent": "技术或消费信息",
+      "priority": "P2",
+      "canonicalUrl": "/brands/yifanyun/"
+    },
+    {
+      "brandSlug": "sogoyun",
+      "brandName": "SOGO云",
+      "keyword": "SOGO云机场",
+      "intent": "品牌认知",
+      "priority": "P2",
+      "canonicalUrl": "/brands/sogoyun/"
+    },
+    {
+      "brandSlug": "sogoyun",
+      "brandName": "SOGO云",
+      "keyword": "SOGO云评测",
+      "intent": "商业研究",
+      "priority": "P2",
+      "canonicalUrl": "/brands/sogoyun/"
+    },
+    {
+      "brandSlug": "sogoyun",
+      "brandName": "SOGO云",
+      "keyword": "SOGO云套餐价格",
+      "intent": "商业调查",
+      "priority": "P2",
+      "canonicalUrl": "/brands/sogoyun/"
+    },
+    {
+      "brandSlug": "sogoyun",
+      "brandName": "SOGO云",
+      "keyword": "SOGO云 基础版150GB",
+      "intent": "商业调查",
+      "priority": "P2",
+      "canonicalUrl": "/brands/sogoyun/"
+    },
+    {
+      "brandSlug": "sogoyun",
+      "brandName": "SOGO云",
+      "keyword": "SOGO云 优选版350GB",
+      "intent": "商业调查",
+      "priority": "P2",
+      "canonicalUrl": "/brands/sogoyun/"
+    },
+    {
+      "brandSlug": "sogoyun",
+      "brandName": "SOGO云",
+      "keyword": "SOGO云 强化版550GB",
+      "intent": "商业调查",
+      "priority": "P2",
+      "canonicalUrl": "/brands/sogoyun/"
+    },
+    {
+      "brandSlug": "sogoyun",
+      "brandName": "SOGO云",
+      "keyword": "SOGO云 98元年付",
+      "intent": "商业调查",
+      "priority": "P2",
+      "canonicalUrl": "/brands/sogoyun/"
+    },
+    {
+      "brandSlug": "sogoyun",
+      "brandName": "SOGO云",
+      "keyword": "SOGO云怎么样",
+      "intent": "商业调查",
+      "priority": "P2",
+      "canonicalUrl": "/brands/sogoyun/"
+    },
+    {
+      "brandSlug": "sogoyun",
+      "brandName": "SOGO云",
+      "keyword": "SOGO云注册链接",
+      "intent": "导航型",
+      "priority": "P2",
+      "canonicalUrl": "/brands/sogoyun/"
+    },
+    {
+      "brandSlug": "sogoyun",
+      "brandName": "SOGO云",
+      "keyword": "SOGO云优惠码",
+      "intent": "交易条件",
+      "priority": "P2",
+      "canonicalUrl": "/brands/sogoyun/"
+    },
+    {
+      "brandSlug": "sogoyun",
+      "brandName": "SOGO云",
+      "keyword": "SOGO云客户端",
+      "intent": "技术信息",
+      "priority": "P2",
+      "canonicalUrl": "/brands/sogoyun/"
+    },
+    {
+      "brandSlug": "sogoyun",
+      "brandName": "SOGO云",
+      "keyword": "SOGO云使用教程",
+      "intent": "技术信息",
+      "priority": "P2",
+      "canonicalUrl": "/brands/sogoyun/"
+    },
+    {
+      "brandSlug": "sogoyun",
+      "brandName": "SOGO云",
+      "keyword": "SOGO云节点与线路",
+      "intent": "技术信息",
+      "priority": "P2",
+      "canonicalUrl": "/brands/sogoyun/"
+    },
+    {
+      "brandSlug": "sogoyun",
+      "brandName": "SOGO云",
+      "keyword": "SOGO云退款政策",
+      "intent": "售后信息",
+      "priority": "P2",
+      "canonicalUrl": "/brands/sogoyun/"
+    },
+    {
+      "brandSlug": "sogoyun",
+      "brandName": "SOGO云",
+      "keyword": "SOGO云适合什么人",
+      "intent": "消费研究",
+      "priority": "P2",
+      "canonicalUrl": "/brands/sogoyun/"
+    },
+    {
+      "brandSlug": "sogoyun",
+      "brandName": "SOGO云",
+      "keyword": "SOGO云运营状态",
+      "intent": "事实核验",
+      "priority": "P2",
+      "canonicalUrl": "/brands/sogoyun/"
+    },
+    {
+      "brandSlug": "sogoyun",
+      "brandName": "SOGO云",
+      "keyword": "SOGO云 顶配1.1TB",
+      "intent": "技术或消费信息",
+      "priority": "P2",
+      "canonicalUrl": "/brands/sogoyun/"
+    },
+    {
+      "brandSlug": "sogoyun",
+      "brandName": "SOGO云",
+      "keyword": "SOGO云 SOGO10000",
+      "intent": "技术或消费信息",
+      "priority": "P2",
+      "canonicalUrl": "/brands/sogoyun/"
+    },
+    {
+      "brandSlug": "sogoyun",
+      "brandName": "SOGO云",
+      "keyword": "SOGO云 sss777",
+      "intent": "技术或消费信息",
+      "priority": "P2",
+      "canonicalUrl": "/brands/sogoyun/"
+    },
+    {
+      "brandSlug": "sogoyun",
+      "brandName": "SOGO云",
+      "keyword": "SOGO云 IEPL",
+      "intent": "技术或消费信息",
+      "priority": "P2",
+      "canonicalUrl": "/brands/sogoyun/"
+    },
+    {
+      "brandSlug": "sogoyun",
+      "brandName": "SOGO云",
+      "keyword": "SOGO云 BGP",
+      "intent": "技术或消费信息",
+      "priority": "P2",
+      "canonicalUrl": "/brands/sogoyun/"
+    },
+    {
+      "brandSlug": "sogoyun",
+      "brandName": "SOGO云",
+      "keyword": "SOGO云 VLESS",
+      "intent": "技术或消费信息",
+      "priority": "P2",
+      "canonicalUrl": "/brands/sogoyun/"
+    },
+    {
+      "brandSlug": "sogoyun",
+      "brandName": "SOGO云",
+      "keyword": "SOGO云 软路由支持",
+      "intent": "技术或消费信息",
+      "priority": "P2",
+      "canonicalUrl": "/brands/sogoyun/"
+    },
+    {
+      "brandSlug": "sogoyun",
+      "brandName": "SOGO云",
+      "keyword": "SOGO云 不限时1TB",
+      "intent": "技术或消费信息",
+      "priority": "P2",
+      "canonicalUrl": "/brands/sogoyun/"
+    },
+    {
+      "brandSlug": "kexinyun",
+      "brandName": "可信云",
+      "keyword": "可信云机场",
+      "intent": "品牌认知",
+      "priority": "P2",
+      "canonicalUrl": "/brands/kexinyun/"
+    },
+    {
+      "brandSlug": "kexinyun",
+      "brandName": "可信云",
+      "keyword": "可信云评测",
+      "intent": "商业研究",
+      "priority": "P2",
+      "canonicalUrl": "/brands/kexinyun/"
+    },
+    {
+      "brandSlug": "kexinyun",
+      "brandName": "可信云",
+      "keyword": "可信云套餐价格",
+      "intent": "商业调查",
+      "priority": "P2",
+      "canonicalUrl": "/brands/kexinyun/"
+    },
+    {
+      "brandSlug": "kexinyun",
+      "brandName": "可信云",
+      "keyword": "可信云 25元150GB",
+      "intent": "商业调查",
+      "priority": "P2",
+      "canonicalUrl": "/brands/kexinyun/"
+    },
+    {
+      "brandSlug": "kexinyun",
+      "brandName": "可信云",
+      "keyword": "可信云 25元档",
+      "intent": "商业调查",
+      "priority": "P2",
+      "canonicalUrl": "/brands/kexinyun/"
+    },
+    {
+      "brandSlug": "kexinyun",
+      "brandName": "可信云",
+      "keyword": "可信云 完整套餐",
+      "intent": "商业调查",
+      "priority": "P2",
+      "canonicalUrl": "/brands/kexinyun/"
+    },
+    {
+      "brandSlug": "kexinyun",
+      "brandName": "可信云",
+      "keyword": "可信云怎么样",
+      "intent": "商业调查",
+      "priority": "P2",
+      "canonicalUrl": "/brands/kexinyun/"
+    },
+    {
+      "brandSlug": "kexinyun",
+      "brandName": "可信云",
+      "keyword": "可信云注册链接",
+      "intent": "导航型",
+      "priority": "P2",
+      "canonicalUrl": "/brands/kexinyun/"
+    },
+    {
+      "brandSlug": "kexinyun",
+      "brandName": "可信云",
+      "keyword": "可信云优惠码",
+      "intent": "交易条件",
+      "priority": "P2",
+      "canonicalUrl": "/brands/kexinyun/"
+    },
+    {
+      "brandSlug": "kexinyun",
+      "brandName": "可信云",
+      "keyword": "可信云客户端",
+      "intent": "技术信息",
+      "priority": "P2",
+      "canonicalUrl": "/brands/kexinyun/"
+    },
+    {
+      "brandSlug": "kexinyun",
+      "brandName": "可信云",
+      "keyword": "可信云使用教程",
+      "intent": "技术信息",
+      "priority": "P2",
+      "canonicalUrl": "/brands/kexinyun/"
+    },
+    {
+      "brandSlug": "kexinyun",
+      "brandName": "可信云",
+      "keyword": "可信云 第三方客户端",
+      "intent": "技术信息",
+      "priority": "P2",
+      "canonicalUrl": "/brands/kexinyun/"
+    },
+    {
+      "brandSlug": "kexinyun",
+      "brandName": "可信云",
+      "keyword": "可信云 协议兼容",
+      "intent": "技术信息",
+      "priority": "P2",
+      "canonicalUrl": "/brands/kexinyun/"
+    },
+    {
+      "brandSlug": "kexinyun",
+      "brandName": "可信云",
+      "keyword": "可信云节点与线路",
+      "intent": "技术信息",
+      "priority": "P2",
+      "canonicalUrl": "/brands/kexinyun/"
+    },
+    {
+      "brandSlug": "kexinyun",
+      "brandName": "可信云",
+      "keyword": "可信云退款政策",
+      "intent": "售后信息",
+      "priority": "P2",
+      "canonicalUrl": "/brands/kexinyun/"
+    },
+    {
+      "brandSlug": "kexinyun",
+      "brandName": "可信云",
+      "keyword": "可信云适合什么人",
+      "intent": "消费研究",
+      "priority": "P2",
+      "canonicalUrl": "/brands/kexinyun/"
+    },
+    {
+      "brandSlug": "kexinyun",
+      "brandName": "可信云",
+      "keyword": "可信云运营状态",
+      "intent": "事实核验",
+      "priority": "P2",
+      "canonicalUrl": "/brands/kexinyun/"
+    },
+    {
+      "brandSlug": "kexinyun",
+      "brandName": "可信云",
+      "keyword": "可信云 节点资料",
+      "intent": "事实核验",
+      "priority": "P2",
+      "canonicalUrl": "/brands/kexinyun/"
+    },
+    {
+      "brandSlug": "kexinyun",
+      "brandName": "可信云",
+      "keyword": "可信云 kkk333",
+      "intent": "技术或消费信息",
+      "priority": "P2",
+      "canonicalUrl": "/brands/kexinyun/"
+    },
+    {
+      "brandSlug": "kexinyun",
+      "brandName": "可信云",
+      "keyword": "可信云 IEPL",
+      "intent": "技术或消费信息",
+      "priority": "P2",
+      "canonicalUrl": "/brands/kexinyun/"
+    },
+    {
+      "brandSlug": "kexinyun",
+      "brandName": "可信云",
+      "keyword": "可信云 VLESS",
+      "intent": "技术或消费信息",
+      "priority": "P2",
+      "canonicalUrl": "/brands/kexinyun/"
+    },
+    {
+      "brandSlug": "kexinyun",
+      "brandName": "可信云",
+      "keyword": "可信云与速界",
+      "intent": "比较研究",
+      "priority": "P2",
+      "canonicalUrl": "/brands/kexinyun/"
+    },
+    {
+      "brandSlug": "kexinyun",
+      "brandName": "可信云",
+      "keyword": "可信云 AI可用性核查",
+      "intent": "场景核查",
+      "priority": "P2",
+      "canonicalUrl": "/brands/kexinyun/"
+    },
+    {
+      "brandSlug": "kexinyun",
+      "brandName": "可信云",
+      "keyword": "可信云 流媒体测试",
+      "intent": "场景核查",
+      "priority": "P2",
+      "canonicalUrl": "/brands/kexinyun/"
+    },
+    {
+      "brandSlug": "flashleap",
+      "brandName": "闪跃",
+      "keyword": "闪跃机场",
+      "intent": "品牌认知",
+      "priority": "P2",
+      "canonicalUrl": "/brands/flashleap/"
+    },
+    {
+      "brandSlug": "flashleap",
+      "brandName": "闪跃",
+      "keyword": "闪跃评测",
+      "intent": "商业研究",
+      "priority": "P2",
+      "canonicalUrl": "/brands/flashleap/"
+    },
+    {
+      "brandSlug": "flashleap",
+      "brandName": "闪跃",
+      "keyword": "闪跃套餐价格",
+      "intent": "商业调查",
+      "priority": "P2",
+      "canonicalUrl": "/brands/flashleap/"
+    },
+    {
+      "brandSlug": "flashleap",
+      "brandName": "闪跃",
+      "keyword": "闪跃 闪动24元",
+      "intent": "商业调查",
+      "priority": "P2",
+      "canonicalUrl": "/brands/flashleap/"
+    },
+    {
+      "brandSlug": "flashleap",
+      "brandName": "闪跃",
+      "keyword": "闪跃 飞跃44元",
+      "intent": "商业调查",
+      "priority": "P2",
+      "canonicalUrl": "/brands/flashleap/"
+    },
+    {
+      "brandSlug": "flashleap",
+      "brandName": "闪跃",
+      "keyword": "闪跃 瞬移84元",
+      "intent": "商业调查",
+      "priority": "P2",
+      "canonicalUrl": "/brands/flashleap/"
+    },
+    {
+      "brandSlug": "flashleap",
+      "brandName": "闪跃",
+      "keyword": "闪跃 跃迁134元",
+      "intent": "商业调查",
+      "priority": "P2",
+      "canonicalUrl": "/brands/flashleap/"
+    },
+    {
+      "brandSlug": "flashleap",
+      "brandName": "闪跃",
+      "keyword": "闪跃 96元年付",
+      "intent": "商业调查",
+      "priority": "P2",
+      "canonicalUrl": "/brands/flashleap/"
+    },
+    {
+      "brandSlug": "flashleap",
+      "brandName": "闪跃",
+      "keyword": "闪跃 600GB套餐",
+      "intent": "商业调查",
+      "priority": "P2",
+      "canonicalUrl": "/brands/flashleap/"
+    },
+    {
+      "brandSlug": "flashleap",
+      "brandName": "闪跃",
+      "keyword": "闪跃怎么样",
+      "intent": "商业调查",
+      "priority": "P2",
+      "canonicalUrl": "/brands/flashleap/"
+    },
+    {
+      "brandSlug": "flashleap",
+      "brandName": "闪跃",
+      "keyword": "闪跃注册链接",
+      "intent": "导航型",
+      "priority": "P2",
+      "canonicalUrl": "/brands/flashleap/"
+    },
+    {
+      "brandSlug": "flashleap",
+      "brandName": "闪跃",
+      "keyword": "闪跃优惠码",
+      "intent": "交易条件",
+      "priority": "P2",
+      "canonicalUrl": "/brands/flashleap/"
+    },
+    {
+      "brandSlug": "flashleap",
+      "brandName": "闪跃",
+      "keyword": "闪跃 shanyue八折",
+      "intent": "交易条件",
+      "priority": "P2",
+      "canonicalUrl": "/brands/flashleap/"
+    },
+    {
+      "brandSlug": "flashleap",
+      "brandName": "闪跃",
+      "keyword": "闪跃 年付优惠限制",
+      "intent": "交易条件",
+      "priority": "P2",
+      "canonicalUrl": "/brands/flashleap/"
+    },
+    {
+      "brandSlug": "flashleap",
+      "brandName": "闪跃",
+      "keyword": "闪跃客户端",
+      "intent": "技术信息",
+      "priority": "P2",
+      "canonicalUrl": "/brands/flashleap/"
+    },
+    {
+      "brandSlug": "flashleap",
+      "brandName": "闪跃",
+      "keyword": "闪跃使用教程",
+      "intent": "技术信息",
+      "priority": "P2",
+      "canonicalUrl": "/brands/flashleap/"
+    },
+    {
+      "brandSlug": "flashleap",
+      "brandName": "闪跃",
+      "keyword": "闪跃 专属客户端",
+      "intent": "技术信息",
+      "priority": "P2",
+      "canonicalUrl": "/brands/flashleap/"
+    },
+    {
+      "brandSlug": "flashleap",
+      "brandName": "闪跃",
+      "keyword": "闪跃 不提供订阅",
+      "intent": "技术信息",
+      "priority": "P2",
+      "canonicalUrl": "/brands/flashleap/"
+    },
+    {
+      "brandSlug": "flashleap",
+      "brandName": "闪跃",
+      "keyword": "闪跃节点与线路",
+      "intent": "技术信息",
+      "priority": "P2",
+      "canonicalUrl": "/brands/flashleap/"
+    },
+    {
+      "brandSlug": "flashleap",
+      "brandName": "闪跃",
+      "keyword": "闪跃退款政策",
+      "intent": "售后信息",
+      "priority": "P2",
+      "canonicalUrl": "/brands/flashleap/"
+    },
+    {
+      "brandSlug": "flashleap",
+      "brandName": "闪跃",
+      "keyword": "闪跃适合什么人",
+      "intent": "消费研究",
+      "priority": "P2",
+      "canonicalUrl": "/brands/flashleap/"
+    },
+    {
+      "brandSlug": "flashleap",
+      "brandName": "闪跃",
+      "keyword": "闪跃运营状态",
+      "intent": "事实核验",
+      "priority": "P2",
+      "canonicalUrl": "/brands/flashleap/"
+    },
+    {
+      "brandSlug": "flashleap",
+      "brandName": "闪跃",
+      "keyword": "闪跃 IPLC",
+      "intent": "技术或消费信息",
+      "priority": "P2",
+      "canonicalUrl": "/brands/flashleap/"
+    },
+    {
+      "brandSlug": "flashleap",
+      "brandName": "闪跃",
+      "keyword": "闪跃 原生IP资料",
+      "intent": "技术或消费信息",
+      "priority": "P2",
+      "canonicalUrl": "/brands/flashleap/"
+    },
+    {
+      "brandSlug": "globalcloud",
+      "brandName": "全球云",
+      "keyword": "全球云机场",
+      "intent": "品牌认知",
+      "priority": "P2",
+      "canonicalUrl": "/brands/globalcloud/"
+    },
+    {
+      "brandSlug": "globalcloud",
+      "brandName": "全球云",
+      "keyword": "全球云评测",
+      "intent": "商业研究",
+      "priority": "P2",
+      "canonicalUrl": "/brands/globalcloud/"
+    },
+    {
+      "brandSlug": "globalcloud",
+      "brandName": "全球云",
+      "keyword": "全球云套餐价格",
+      "intent": "商业调查",
+      "priority": "P2",
+      "canonicalUrl": "/brands/globalcloud/"
+    },
+    {
+      "brandSlug": "globalcloud",
+      "brandName": "全球云",
+      "keyword": "全球云 20元120GB",
+      "intent": "商业调查",
+      "priority": "P2",
+      "canonicalUrl": "/brands/globalcloud/"
+    },
+    {
+      "brandSlug": "globalcloud",
+      "brandName": "全球云",
+      "keyword": "全球云 40元300GB",
+      "intent": "商业调查",
+      "priority": "P2",
+      "canonicalUrl": "/brands/globalcloud/"
+    },
+    {
+      "brandSlug": "globalcloud",
+      "brandName": "全球云",
+      "keyword": "全球云 99元59GB年付",
+      "intent": "商业调查",
+      "priority": "P2",
+      "canonicalUrl": "/brands/globalcloud/"
+    },
+    {
+      "brandSlug": "globalcloud",
+      "brandName": "全球云",
+      "keyword": "全球云 1500GB月付",
+      "intent": "商业调查",
+      "priority": "P2",
+      "canonicalUrl": "/brands/globalcloud/"
+    },
+    {
+      "brandSlug": "globalcloud",
+      "brandName": "全球云",
+      "keyword": "全球云 不限时400GB",
+      "intent": "商业调查",
+      "priority": "P2",
+      "canonicalUrl": "/brands/globalcloud/"
+    },
+    {
+      "brandSlug": "globalcloud",
+      "brandName": "全球云",
+      "keyword": "全球云怎么样",
+      "intent": "商业调查",
+      "priority": "P2",
+      "canonicalUrl": "/brands/globalcloud/"
+    },
+    {
+      "brandSlug": "globalcloud",
+      "brandName": "全球云",
+      "keyword": "全球云注册链接",
+      "intent": "导航型",
+      "priority": "P2",
+      "canonicalUrl": "/brands/globalcloud/"
+    },
+    {
+      "brandSlug": "globalcloud",
+      "brandName": "全球云",
+      "keyword": "全球云优惠码",
+      "intent": "交易条件",
+      "priority": "P2",
+      "canonicalUrl": "/brands/globalcloud/"
+    },
+    {
+      "brandSlug": "globalcloud",
+      "brandName": "全球云",
+      "keyword": "全球云客户端",
+      "intent": "技术信息",
+      "priority": "P2",
+      "canonicalUrl": "/brands/globalcloud/"
+    },
+    {
+      "brandSlug": "globalcloud",
+      "brandName": "全球云",
+      "keyword": "全球云使用教程",
+      "intent": "技术信息",
+      "priority": "P2",
+      "canonicalUrl": "/brands/globalcloud/"
+    },
+    {
+      "brandSlug": "globalcloud",
+      "brandName": "全球云",
+      "keyword": "全球云 专属客户端",
+      "intent": "技术信息",
+      "priority": "P2",
+      "canonicalUrl": "/brands/globalcloud/"
+    },
+    {
+      "brandSlug": "globalcloud",
+      "brandName": "全球云",
+      "keyword": "全球云节点与线路",
+      "intent": "技术信息",
+      "priority": "P2",
+      "canonicalUrl": "/brands/globalcloud/"
+    },
+    {
+      "brandSlug": "globalcloud",
+      "brandName": "全球云",
+      "keyword": "全球云退款政策",
+      "intent": "售后信息",
+      "priority": "P2",
+      "canonicalUrl": "/brands/globalcloud/"
+    },
+    {
+      "brandSlug": "globalcloud",
+      "brandName": "全球云",
+      "keyword": "全球云适合什么人",
+      "intent": "消费研究",
+      "priority": "P2",
+      "canonicalUrl": "/brands/globalcloud/"
+    },
+    {
+      "brandSlug": "globalcloud",
+      "brandName": "全球云",
+      "keyword": "全球云运营状态",
+      "intent": "事实核验",
+      "priority": "P2",
+      "canonicalUrl": "/brands/globalcloud/"
+    },
+    {
+      "brandSlug": "globalcloud",
+      "brandName": "全球云",
+      "keyword": "全球云 60+节点",
+      "intent": "事实核验",
+      "priority": "P2",
+      "canonicalUrl": "/brands/globalcloud/"
+    },
+    {
+      "brandSlug": "globalcloud",
+      "brandName": "全球云",
+      "keyword": "全球云 Trojan",
+      "intent": "技术或消费信息",
+      "priority": "P2",
+      "canonicalUrl": "/brands/globalcloud/"
+    },
+    {
+      "brandSlug": "globalcloud",
+      "brandName": "全球云",
+      "keyword": "全球云 Shadowsocks",
+      "intent": "技术或消费信息",
+      "priority": "P2",
+      "canonicalUrl": "/brands/globalcloud/"
+    },
+    {
+      "brandSlug": "globalcloud",
+      "brandName": "全球云",
+      "keyword": "全球云 IPLC和IEPL",
+      "intent": "技术或消费信息",
+      "priority": "P2",
+      "canonicalUrl": "/brands/globalcloud/"
+    },
+    {
+      "brandSlug": "globalcloud",
+      "brandName": "全球云",
+      "keyword": "全球云 qq88",
+      "intent": "技术或消费信息",
+      "priority": "P2",
+      "canonicalUrl": "/brands/globalcloud/"
+    },
+    {
+      "brandSlug": "globalcloud",
+      "brandName": "全球云",
+      "keyword": "全球云 qqy7777",
+      "intent": "技术或消费信息",
+      "priority": "P2",
+      "canonicalUrl": "/brands/globalcloud/"
+    },
+    {
+      "brandSlug": "shandianshu",
+      "brandName": "闪电鼠",
+      "keyword": "闪电鼠机场",
+      "intent": "品牌认知",
+      "priority": "P2",
+      "canonicalUrl": "/brands/shandianshu/"
+    },
+    {
+      "brandSlug": "shandianshu",
+      "brandName": "闪电鼠",
+      "keyword": "闪电鼠评测",
+      "intent": "商业研究",
+      "priority": "P2",
+      "canonicalUrl": "/brands/shandianshu/"
+    },
+    {
+      "brandSlug": "shandianshu",
+      "brandName": "闪电鼠",
+      "keyword": "闪电鼠套餐价格",
+      "intent": "商业调查",
+      "priority": "P2",
+      "canonicalUrl": "/brands/shandianshu/"
+    },
+    {
+      "brandSlug": "shandianshu",
+      "brandName": "闪电鼠",
+      "keyword": "闪电鼠 5.6元年付折算",
+      "intent": "商业调查",
+      "priority": "P2",
+      "canonicalUrl": "/brands/shandianshu/"
+    },
+    {
+      "brandSlug": "shandianshu",
+      "brandName": "闪电鼠",
+      "keyword": "闪电鼠 60GB月度",
+      "intent": "商业调查",
+      "priority": "P2",
+      "canonicalUrl": "/brands/shandianshu/"
+    },
+    {
+      "brandSlug": "shandianshu",
+      "brandName": "闪电鼠",
+      "keyword": "闪电鼠 低价年付",
+      "intent": "商业调查",
+      "priority": "P2",
+      "canonicalUrl": "/brands/shandianshu/"
+    },
+    {
+      "brandSlug": "shandianshu",
+      "brandName": "闪电鼠",
+      "keyword": "闪电鼠怎么样",
+      "intent": "商业调查",
+      "priority": "P2",
+      "canonicalUrl": "/brands/shandianshu/"
+    },
+    {
+      "brandSlug": "shandianshu",
+      "brandName": "闪电鼠",
+      "keyword": "闪电鼠注册链接",
+      "intent": "导航型",
+      "priority": "P2",
+      "canonicalUrl": "/brands/shandianshu/"
+    },
+    {
+      "brandSlug": "shandianshu",
+      "brandName": "闪电鼠",
+      "keyword": "闪电鼠优惠码",
+      "intent": "交易条件",
+      "priority": "P2",
+      "canonicalUrl": "/brands/shandianshu/"
+    },
+    {
+      "brandSlug": "shandianshu",
+      "brandName": "闪电鼠",
+      "keyword": "闪电鼠 季付7折",
+      "intent": "交易条件",
+      "priority": "P2",
+      "canonicalUrl": "/brands/shandianshu/"
+    },
+    {
+      "brandSlug": "shandianshu",
+      "brandName": "闪电鼠",
+      "keyword": "闪电鼠 优惠叠加",
+      "intent": "交易条件",
+      "priority": "P2",
+      "canonicalUrl": "/brands/shandianshu/"
+    },
+    {
+      "brandSlug": "shandianshu",
+      "brandName": "闪电鼠",
+      "keyword": "闪电鼠客户端",
+      "intent": "技术信息",
+      "priority": "P2",
+      "canonicalUrl": "/brands/shandianshu/"
+    },
+    {
+      "brandSlug": "shandianshu",
+      "brandName": "闪电鼠",
+      "keyword": "闪电鼠使用教程",
+      "intent": "技术信息",
+      "priority": "P2",
+      "canonicalUrl": "/brands/shandianshu/"
+    },
+    {
+      "brandSlug": "shandianshu",
+      "brandName": "闪电鼠",
+      "keyword": "闪电鼠 第三方订阅",
+      "intent": "技术信息",
+      "priority": "P2",
+      "canonicalUrl": "/brands/shandianshu/"
+    },
+    {
+      "brandSlug": "shandianshu",
+      "brandName": "闪电鼠",
+      "keyword": "闪电鼠节点与线路",
+      "intent": "技术信息",
+      "priority": "P2",
+      "canonicalUrl": "/brands/shandianshu/"
+    },
+    {
+      "brandSlug": "shandianshu",
+      "brandName": "闪电鼠",
+      "keyword": "闪电鼠退款政策",
+      "intent": "售后信息",
+      "priority": "P2",
+      "canonicalUrl": "/brands/shandianshu/"
+    },
+    {
+      "brandSlug": "shandianshu",
+      "brandName": "闪电鼠",
+      "keyword": "闪电鼠适合什么人",
+      "intent": "消费研究",
+      "priority": "P2",
+      "canonicalUrl": "/brands/shandianshu/"
+    },
+    {
+      "brandSlug": "shandianshu",
+      "brandName": "闪电鼠",
+      "keyword": "闪电鼠运营状态",
+      "intent": "事实核验",
+      "priority": "P2",
+      "canonicalUrl": "/brands/shandianshu/"
+    },
+    {
+      "brandSlug": "shandianshu",
+      "brandName": "闪电鼠",
+      "keyword": "闪电鼠 sd88",
+      "intent": "技术或消费信息",
+      "priority": "P2",
+      "canonicalUrl": "/brands/shandianshu/"
+    },
+    {
+      "brandSlug": "shandianshu",
+      "brandName": "闪电鼠",
+      "keyword": "闪电鼠 IEPL",
+      "intent": "技术或消费信息",
+      "priority": "P2",
+      "canonicalUrl": "/brands/shandianshu/"
+    },
+    {
+      "brandSlug": "shandianshu",
+      "brandName": "闪电鼠",
+      "keyword": "闪电鼠 VLESS",
+      "intent": "技术或消费信息",
+      "priority": "P2",
+      "canonicalUrl": "/brands/shandianshu/"
+    },
+    {
+      "brandSlug": "shandianshu",
+      "brandName": "闪电鼠",
+      "keyword": "闪电鼠 真实支付金额",
+      "intent": "技术或消费信息",
+      "priority": "P2",
+      "canonicalUrl": "/brands/shandianshu/"
+    },
+    {
+      "brandSlug": "shandianshu",
+      "brandName": "闪电鼠",
+      "keyword": "闪电鼠 轻量机场",
+      "intent": "技术或消费信息",
+      "priority": "P2",
+      "canonicalUrl": "/brands/shandianshu/"
+    },
+    {
+      "brandSlug": "shandianshu",
+      "brandName": "闪电鼠",
+      "keyword": "闪电鼠 同规格比较",
+      "intent": "比较研究",
+      "priority": "P2",
+      "canonicalUrl": "/brands/shandianshu/"
+    },
+    {
+      "brandSlug": "yunjiexian",
+      "brandName": "云界线",
+      "keyword": "云界线机场",
+      "intent": "品牌认知",
+      "priority": "P2",
+      "canonicalUrl": "/brands/yunjiexian/"
+    },
+    {
+      "brandSlug": "yunjiexian",
+      "brandName": "云界线",
+      "keyword": "云界线评测",
+      "intent": "商业研究",
+      "priority": "P2",
+      "canonicalUrl": "/brands/yunjiexian/"
+    },
+    {
+      "brandSlug": "yunjiexian",
+      "brandName": "云界线",
+      "keyword": "云界线套餐价格",
+      "intent": "商业调查",
+      "priority": "P2",
+      "canonicalUrl": "/brands/yunjiexian/"
+    },
+    {
+      "brandSlug": "yunjiexian",
+      "brandName": "云界线",
+      "keyword": "云界线 5.6元折算",
+      "intent": "商业调查",
+      "priority": "P2",
+      "canonicalUrl": "/brands/yunjiexian/"
+    },
+    {
+      "brandSlug": "yunjiexian",
+      "brandName": "云界线",
+      "keyword": "云界线 60GB年付",
+      "intent": "商业调查",
+      "priority": "P2",
+      "canonicalUrl": "/brands/yunjiexian/"
+    },
+    {
+      "brandSlug": "yunjiexian",
+      "brandName": "云界线",
+      "keyword": "云界线 真实付款",
+      "intent": "商业调查",
+      "priority": "P2",
+      "canonicalUrl": "/brands/yunjiexian/"
+    },
+    {
+      "brandSlug": "yunjiexian",
+      "brandName": "云界线",
+      "keyword": "云界线怎么样",
+      "intent": "商业调查",
+      "priority": "P2",
+      "canonicalUrl": "/brands/yunjiexian/"
+    },
+    {
+      "brandSlug": "yunjiexian",
+      "brandName": "云界线",
+      "keyword": "云界线注册链接",
+      "intent": "导航型",
+      "priority": "P2",
+      "canonicalUrl": "/brands/yunjiexian/"
+    },
+    {
+      "brandSlug": "yunjiexian",
+      "brandName": "云界线",
+      "keyword": "云界线优惠码",
+      "intent": "交易条件",
+      "priority": "P2",
+      "canonicalUrl": "/brands/yunjiexian/"
+    },
+    {
+      "brandSlug": "yunjiexian",
+      "brandName": "云界线",
+      "keyword": "云界线 季付7折",
+      "intent": "交易条件",
+      "priority": "P2",
+      "canonicalUrl": "/brands/yunjiexian/"
+    },
+    {
+      "brandSlug": "yunjiexian",
+      "brandName": "云界线",
+      "keyword": "云界线客户端",
+      "intent": "技术信息",
+      "priority": "P2",
+      "canonicalUrl": "/brands/yunjiexian/"
+    },
+    {
+      "brandSlug": "yunjiexian",
+      "brandName": "云界线",
+      "keyword": "云界线使用教程",
+      "intent": "技术信息",
+      "priority": "P2",
+      "canonicalUrl": "/brands/yunjiexian/"
+    },
+    {
+      "brandSlug": "yunjiexian",
+      "brandName": "云界线",
+      "keyword": "云界线 第三方订阅",
+      "intent": "技术信息",
+      "priority": "P2",
+      "canonicalUrl": "/brands/yunjiexian/"
+    },
+    {
+      "brandSlug": "yunjiexian",
+      "brandName": "云界线",
+      "keyword": "云界线节点与线路",
+      "intent": "技术信息",
+      "priority": "P2",
+      "canonicalUrl": "/brands/yunjiexian/"
+    },
+    {
+      "brandSlug": "yunjiexian",
+      "brandName": "云界线",
+      "keyword": "云界线退款政策",
+      "intent": "售后信息",
+      "priority": "P2",
+      "canonicalUrl": "/brands/yunjiexian/"
+    },
+    {
+      "brandSlug": "yunjiexian",
+      "brandName": "云界线",
+      "keyword": "云界线适合什么人",
+      "intent": "消费研究",
+      "priority": "P2",
+      "canonicalUrl": "/brands/yunjiexian/"
+    },
+    {
+      "brandSlug": "yunjiexian",
+      "brandName": "云界线",
+      "keyword": "云界线运营状态",
+      "intent": "事实核验",
+      "priority": "P2",
+      "canonicalUrl": "/brands/yunjiexian/"
+    },
+    {
+      "brandSlug": "yunjiexian",
+      "brandName": "云界线",
+      "keyword": "云界线 入口核查",
+      "intent": "事实核验",
+      "priority": "P2",
+      "canonicalUrl": "/brands/yunjiexian/"
+    },
+    {
+      "brandSlug": "yunjiexian",
+      "brandName": "云界线",
+      "keyword": "云界线 yjx888",
+      "intent": "技术或消费信息",
+      "priority": "P2",
+      "canonicalUrl": "/brands/yunjiexian/"
+    },
+    {
+      "brandSlug": "yunjiexian",
+      "brandName": "云界线",
+      "keyword": "云界线 两个注册链接",
+      "intent": "技术或消费信息",
+      "priority": "P2",
+      "canonicalUrl": "/brands/yunjiexian/"
+    },
+    {
+      "brandSlug": "yunjiexian",
+      "brandName": "云界线",
+      "keyword": "云界线 IEPL",
+      "intent": "技术或消费信息",
+      "priority": "P2",
+      "canonicalUrl": "/brands/yunjiexian/"
+    },
+    {
+      "brandSlug": "yunjiexian",
+      "brandName": "云界线",
+      "keyword": "云界线 VLESS",
+      "intent": "技术或消费信息",
+      "priority": "P2",
+      "canonicalUrl": "/brands/yunjiexian/"
+    },
+    {
+      "brandSlug": "yunjiexian",
+      "brandName": "云界线",
+      "keyword": "云界线 续费规则",
+      "intent": "技术或消费信息",
+      "priority": "P2",
+      "canonicalUrl": "/brands/yunjiexian/"
+    },
+    {
+      "brandSlug": "yunjiexian",
+      "brandName": "云界线",
+      "keyword": "云界线 预算比较",
+      "intent": "比较研究",
+      "priority": "P2",
+      "canonicalUrl": "/brands/yunjiexian/"
+    },
+    {
+      "brandSlug": "liulianyun",
+      "brandName": "榴莲云",
+      "keyword": "榴莲云机场",
+      "intent": "品牌认知",
+      "priority": "P2",
+      "canonicalUrl": "/brands/liulianyun/"
+    },
+    {
+      "brandSlug": "liulianyun",
+      "brandName": "榴莲云",
+      "keyword": "榴莲云评测",
+      "intent": "商业研究",
+      "priority": "P2",
+      "canonicalUrl": "/brands/liulianyun/"
+    },
+    {
+      "brandSlug": "liulianyun",
+      "brandName": "榴莲云",
+      "keyword": "榴莲云套餐价格",
+      "intent": "商业调查",
+      "priority": "P2",
+      "canonicalUrl": "/brands/liulianyun/"
+    },
+    {
+      "brandSlug": "liulianyun",
+      "brandName": "榴莲云",
+      "keyword": "榴莲云 5.6元年付",
+      "intent": "商业调查",
+      "priority": "P2",
+      "canonicalUrl": "/brands/liulianyun/"
+    },
+    {
+      "brandSlug": "liulianyun",
+      "brandName": "榴莲云",
+      "keyword": "榴莲云 60GB月流量",
+      "intent": "商业调查",
+      "priority": "P2",
+      "canonicalUrl": "/brands/liulianyun/"
+    },
+    {
+      "brandSlug": "liulianyun",
+      "brandName": "榴莲云",
+      "keyword": "榴莲云 低预算年付",
+      "intent": "商业调查",
+      "priority": "P2",
+      "canonicalUrl": "/brands/liulianyun/"
+    },
+    {
+      "brandSlug": "liulianyun",
+      "brandName": "榴莲云",
+      "keyword": "榴莲云 付款条件",
+      "intent": "商业调查",
+      "priority": "P2",
+      "canonicalUrl": "/brands/liulianyun/"
+    },
+    {
+      "brandSlug": "liulianyun",
+      "brandName": "榴莲云",
+      "keyword": "榴莲云怎么样",
+      "intent": "商业调查",
+      "priority": "P2",
+      "canonicalUrl": "/brands/liulianyun/"
+    },
+    {
+      "brandSlug": "liulianyun",
+      "brandName": "榴莲云",
+      "keyword": "榴莲云注册链接",
+      "intent": "导航型",
+      "priority": "P2",
+      "canonicalUrl": "/brands/liulianyun/"
+    },
+    {
+      "brandSlug": "liulianyun",
+      "brandName": "榴莲云",
+      "keyword": "榴莲云优惠码",
+      "intent": "交易条件",
+      "priority": "P2",
+      "canonicalUrl": "/brands/liulianyun/"
+    },
+    {
+      "brandSlug": "liulianyun",
+      "brandName": "榴莲云",
+      "keyword": "榴莲云 季付7折",
+      "intent": "交易条件",
+      "priority": "P2",
+      "canonicalUrl": "/brands/liulianyun/"
+    },
+    {
+      "brandSlug": "liulianyun",
+      "brandName": "榴莲云",
+      "keyword": "榴莲云客户端",
+      "intent": "技术信息",
+      "priority": "P2",
+      "canonicalUrl": "/brands/liulianyun/"
+    },
+    {
+      "brandSlug": "liulianyun",
+      "brandName": "榴莲云",
+      "keyword": "榴莲云使用教程",
+      "intent": "技术信息",
+      "priority": "P2",
+      "canonicalUrl": "/brands/liulianyun/"
+    },
+    {
+      "brandSlug": "liulianyun",
+      "brandName": "榴莲云",
+      "keyword": "榴莲云 协议未知",
+      "intent": "技术信息",
+      "priority": "P2",
+      "canonicalUrl": "/brands/liulianyun/"
+    },
+    {
+      "brandSlug": "liulianyun",
+      "brandName": "榴莲云",
+      "keyword": "榴莲云 第三方订阅",
+      "intent": "技术信息",
+      "priority": "P2",
+      "canonicalUrl": "/brands/liulianyun/"
+    },
+    {
+      "brandSlug": "liulianyun",
+      "brandName": "榴莲云",
+      "keyword": "榴莲云 自研客户端",
+      "intent": "技术信息",
+      "priority": "P2",
+      "canonicalUrl": "/brands/liulianyun/"
+    },
+    {
+      "brandSlug": "liulianyun",
+      "brandName": "榴莲云",
+      "keyword": "榴莲云 客户端兼容",
+      "intent": "技术信息",
+      "priority": "P2",
+      "canonicalUrl": "/brands/liulianyun/"
+    },
+    {
+      "brandSlug": "liulianyun",
+      "brandName": "榴莲云",
+      "keyword": "榴莲云节点与线路",
+      "intent": "技术信息",
+      "priority": "P2",
+      "canonicalUrl": "/brands/liulianyun/"
+    },
+    {
+      "brandSlug": "liulianyun",
+      "brandName": "榴莲云",
+      "keyword": "榴莲云退款政策",
+      "intent": "售后信息",
+      "priority": "P2",
+      "canonicalUrl": "/brands/liulianyun/"
+    },
+    {
+      "brandSlug": "liulianyun",
+      "brandName": "榴莲云",
+      "keyword": "榴莲云适合什么人",
+      "intent": "消费研究",
+      "priority": "P2",
+      "canonicalUrl": "/brands/liulianyun/"
+    },
+    {
+      "brandSlug": "liulianyun",
+      "brandName": "榴莲云",
+      "keyword": "榴莲云运营状态",
+      "intent": "事实核验",
+      "priority": "P2",
+      "canonicalUrl": "/brands/liulianyun/"
+    },
+    {
+      "brandSlug": "liulianyun",
+      "brandName": "榴莲云",
+      "keyword": "榴莲云 ll88",
+      "intent": "技术或消费信息",
+      "priority": "P2",
+      "canonicalUrl": "/brands/liulianyun/"
+    },
+    {
+      "brandSlug": "liulianyun",
+      "brandName": "榴莲云",
+      "keyword": "榴莲云 IEPL",
+      "intent": "技术或消费信息",
+      "priority": "P2",
+      "canonicalUrl": "/brands/liulianyun/"
+    },
+    {
+      "brandSlug": "liulianyun",
+      "brandName": "榴莲云",
+      "keyword": "榴莲云 同类品牌",
+      "intent": "比较研究",
+      "priority": "P2",
+      "canonicalUrl": "/brands/liulianyun/"
+    },
+    {
+      "brandSlug": "shenxing",
+      "brandName": "神行加速",
+      "keyword": "神行加速机场",
+      "intent": "品牌认知",
+      "priority": "P2",
+      "canonicalUrl": "/brands/shenxing/"
+    },
+    {
+      "brandSlug": "shenxing",
+      "brandName": "神行加速",
+      "keyword": "神行加速评测",
+      "intent": "商业研究",
+      "priority": "P2",
+      "canonicalUrl": "/brands/shenxing/"
+    },
+    {
+      "brandSlug": "shenxing",
+      "brandName": "神行加速",
+      "keyword": "神行加速套餐价格",
+      "intent": "商业调查",
+      "priority": "P2",
+      "canonicalUrl": "/brands/shenxing/"
+    },
+    {
+      "brandSlug": "shenxing",
+      "brandName": "神行加速",
+      "keyword": "神行加速 14元年付折算",
+      "intent": "商业调查",
+      "priority": "P2",
+      "canonicalUrl": "/brands/shenxing/"
+    },
+    {
+      "brandSlug": "shenxing",
+      "brandName": "神行加速",
+      "keyword": "神行加速 120GB月度",
+      "intent": "商业调查",
+      "priority": "P2",
+      "canonicalUrl": "/brands/shenxing/"
+    },
+    {
+      "brandSlug": "shenxing",
+      "brandName": "神行加速",
+      "keyword": "神行加速 年付实际总价",
+      "intent": "商业调查",
+      "priority": "P2",
+      "canonicalUrl": "/brands/shenxing/"
+    },
+    {
+      "brandSlug": "shenxing",
+      "brandName": "神行加速",
+      "keyword": "神行加速 120GB对比",
+      "intent": "商业调查",
+      "priority": "P2",
+      "canonicalUrl": "/brands/shenxing/"
+    },
+    {
+      "brandSlug": "shenxing",
+      "brandName": "神行加速",
+      "keyword": "神行加速怎么样",
+      "intent": "商业调查",
+      "priority": "P2",
+      "canonicalUrl": "/brands/shenxing/"
+    },
+    {
+      "brandSlug": "shenxing",
+      "brandName": "神行加速",
+      "keyword": "神行加速注册链接",
+      "intent": "导航型",
+      "priority": "P2",
+      "canonicalUrl": "/brands/shenxing/"
+    },
+    {
+      "brandSlug": "shenxing",
+      "brandName": "神行加速",
+      "keyword": "神行加速优惠码",
+      "intent": "交易条件",
+      "priority": "P2",
+      "canonicalUrl": "/brands/shenxing/"
+    },
+    {
+      "brandSlug": "shenxing",
+      "brandName": "神行加速",
+      "keyword": "神行加速 新用户7折",
+      "intent": "交易条件",
+      "priority": "P2",
+      "canonicalUrl": "/brands/shenxing/"
+    },
+    {
+      "brandSlug": "shenxing",
+      "brandName": "神行加速",
+      "keyword": "神行加速 优惠条件",
+      "intent": "交易条件",
+      "priority": "P2",
+      "canonicalUrl": "/brands/shenxing/"
+    },
+    {
+      "brandSlug": "shenxing",
+      "brandName": "神行加速",
+      "keyword": "神行加速客户端",
+      "intent": "技术信息",
+      "priority": "P2",
+      "canonicalUrl": "/brands/shenxing/"
+    },
+    {
+      "brandSlug": "shenxing",
+      "brandName": "神行加速",
+      "keyword": "神行加速使用教程",
+      "intent": "技术信息",
+      "priority": "P2",
+      "canonicalUrl": "/brands/shenxing/"
+    },
+    {
+      "brandSlug": "shenxing",
+      "brandName": "神行加速",
+      "keyword": "神行加速 自研客户端",
+      "intent": "技术信息",
+      "priority": "P2",
+      "canonicalUrl": "/brands/shenxing/"
+    },
+    {
+      "brandSlug": "shenxing",
+      "brandName": "神行加速",
+      "keyword": "神行加速 第三方订阅",
+      "intent": "技术信息",
+      "priority": "P2",
+      "canonicalUrl": "/brands/shenxing/"
+    },
+    {
+      "brandSlug": "shenxing",
+      "brandName": "神行加速",
+      "keyword": "神行加速节点与线路",
+      "intent": "技术信息",
+      "priority": "P2",
+      "canonicalUrl": "/brands/shenxing/"
+    },
+    {
+      "brandSlug": "shenxing",
+      "brandName": "神行加速",
+      "keyword": "神行加速退款政策",
+      "intent": "售后信息",
+      "priority": "P2",
+      "canonicalUrl": "/brands/shenxing/"
+    },
+    {
+      "brandSlug": "shenxing",
+      "brandName": "神行加速",
+      "keyword": "神行加速适合什么人",
+      "intent": "消费研究",
+      "priority": "P2",
+      "canonicalUrl": "/brands/shenxing/"
+    },
+    {
+      "brandSlug": "shenxing",
+      "brandName": "神行加速",
+      "keyword": "神行加速运营状态",
+      "intent": "事实核验",
+      "priority": "P2",
+      "canonicalUrl": "/brands/shenxing/"
+    },
+    {
+      "brandSlug": "shenxing",
+      "brandName": "神行加速",
+      "keyword": "神行加速 xs0077",
+      "intent": "技术或消费信息",
+      "priority": "P2",
+      "canonicalUrl": "/brands/shenxing/"
+    },
+    {
+      "brandSlug": "shenxing",
+      "brandName": "神行加速",
+      "keyword": "神行加速 IEPL",
+      "intent": "技术或消费信息",
+      "priority": "P2",
+      "canonicalUrl": "/brands/shenxing/"
+    },
+    {
+      "brandSlug": "shenxing",
+      "brandName": "神行加速",
+      "keyword": "神行加速 VLESS",
+      "intent": "技术或消费信息",
+      "priority": "P2",
+      "canonicalUrl": "/brands/shenxing/"
+    },
+    {
+      "brandSlug": "shenxing",
+      "brandName": "神行加速",
+      "keyword": "神行加速 中低预算",
+      "intent": "技术或消费信息",
+      "priority": "P2",
+      "canonicalUrl": "/brands/shenxing/"
+    },
+    {
+      "brandSlug": "huanqiuti",
+      "brandName": "环球梯",
+      "keyword": "环球梯机场",
+      "intent": "品牌认知",
+      "priority": "P2",
+      "canonicalUrl": "/brands/huanqiuti/"
+    },
+    {
+      "brandSlug": "huanqiuti",
+      "brandName": "环球梯",
+      "keyword": "环球梯评测",
+      "intent": "商业研究",
+      "priority": "P2",
+      "canonicalUrl": "/brands/huanqiuti/"
+    },
+    {
+      "brandSlug": "huanqiuti",
+      "brandName": "环球梯",
+      "keyword": "环球梯套餐价格",
+      "intent": "商业调查",
+      "priority": "P2",
+      "canonicalUrl": "/brands/huanqiuti/"
+    },
+    {
+      "brandSlug": "huanqiuti",
+      "brandName": "环球梯",
+      "keyword": "环球梯 5.6元折算",
+      "intent": "商业调查",
+      "priority": "P2",
+      "canonicalUrl": "/brands/huanqiuti/"
+    },
+    {
+      "brandSlug": "huanqiuti",
+      "brandName": "环球梯",
+      "keyword": "环球梯 60GB年付",
+      "intent": "商业调查",
+      "priority": "P2",
+      "canonicalUrl": "/brands/huanqiuti/"
+    },
+    {
+      "brandSlug": "huanqiuti",
+      "brandName": "环球梯",
+      "keyword": "环球梯 实际付款",
+      "intent": "商业调查",
+      "priority": "P2",
+      "canonicalUrl": "/brands/huanqiuti/"
+    },
+    {
+      "brandSlug": "huanqiuti",
+      "brandName": "环球梯",
+      "keyword": "环球梯怎么样",
+      "intent": "商业调查",
+      "priority": "P2",
+      "canonicalUrl": "/brands/huanqiuti/"
+    },
+    {
+      "brandSlug": "huanqiuti",
+      "brandName": "环球梯",
+      "keyword": "环球梯注册链接",
+      "intent": "导航型",
+      "priority": "P2",
+      "canonicalUrl": "/brands/huanqiuti/"
+    },
+    {
+      "brandSlug": "huanqiuti",
+      "brandName": "环球梯",
+      "keyword": "环球梯优惠码",
+      "intent": "交易条件",
+      "priority": "P2",
+      "canonicalUrl": "/brands/huanqiuti/"
+    },
+    {
+      "brandSlug": "huanqiuti",
+      "brandName": "环球梯",
+      "keyword": "环球梯 季付7折",
+      "intent": "交易条件",
+      "priority": "P2",
+      "canonicalUrl": "/brands/huanqiuti/"
+    },
+    {
+      "brandSlug": "huanqiuti",
+      "brandName": "环球梯",
+      "keyword": "环球梯客户端",
+      "intent": "技术信息",
+      "priority": "P2",
+      "canonicalUrl": "/brands/huanqiuti/"
+    },
+    {
+      "brandSlug": "huanqiuti",
+      "brandName": "环球梯",
+      "keyword": "环球梯使用教程",
+      "intent": "技术信息",
+      "priority": "P2",
+      "canonicalUrl": "/brands/huanqiuti/"
+    },
+    {
+      "brandSlug": "huanqiuti",
+      "brandName": "环球梯",
+      "keyword": "环球梯 自研客户端",
+      "intent": "技术信息",
+      "priority": "P2",
+      "canonicalUrl": "/brands/huanqiuti/"
+    },
+    {
+      "brandSlug": "huanqiuti",
+      "brandName": "环球梯",
+      "keyword": "环球梯 通用订阅核查",
+      "intent": "技术信息",
+      "priority": "P2",
+      "canonicalUrl": "/brands/huanqiuti/"
+    },
+    {
+      "brandSlug": "huanqiuti",
+      "brandName": "环球梯",
+      "keyword": "环球梯节点与线路",
+      "intent": "技术信息",
+      "priority": "P2",
+      "canonicalUrl": "/brands/huanqiuti/"
+    },
+    {
+      "brandSlug": "huanqiuti",
+      "brandName": "环球梯",
+      "keyword": "环球梯退款政策",
+      "intent": "售后信息",
+      "priority": "P2",
+      "canonicalUrl": "/brands/huanqiuti/"
+    },
+    {
+      "brandSlug": "huanqiuti",
+      "brandName": "环球梯",
+      "keyword": "环球梯适合什么人",
+      "intent": "消费研究",
+      "priority": "P2",
+      "canonicalUrl": "/brands/huanqiuti/"
+    },
+    {
+      "brandSlug": "huanqiuti",
+      "brandName": "环球梯",
+      "keyword": "环球梯运营状态",
+      "intent": "事实核验",
+      "priority": "P2",
+      "canonicalUrl": "/brands/huanqiuti/"
+    },
+    {
+      "brandSlug": "huanqiuti",
+      "brandName": "环球梯",
+      "keyword": "环球梯 HQ66",
+      "intent": "技术或消费信息",
+      "priority": "P2",
+      "canonicalUrl": "/brands/huanqiuti/"
+    },
+    {
+      "brandSlug": "huanqiuti",
+      "brandName": "环球梯",
+      "keyword": "环球梯 IEPL",
+      "intent": "技术或消费信息",
+      "priority": "P2",
+      "canonicalUrl": "/brands/huanqiuti/"
+    },
+    {
+      "brandSlug": "huanqiuti",
+      "brandName": "环球梯",
+      "keyword": "环球梯 VLESS",
+      "intent": "技术或消费信息",
+      "priority": "P2",
+      "canonicalUrl": "/brands/huanqiuti/"
+    },
+    {
+      "brandSlug": "huanqiuti",
+      "brandName": "环球梯",
+      "keyword": "环球梯 原始入口",
+      "intent": "技术或消费信息",
+      "priority": "P2",
+      "canonicalUrl": "/brands/huanqiuti/"
+    },
+    {
+      "brandSlug": "huanqiuti",
+      "brandName": "环球梯",
+      "keyword": "环球梯 续费条件",
+      "intent": "技术或消费信息",
+      "priority": "P2",
+      "canonicalUrl": "/brands/huanqiuti/"
+    },
+    {
+      "brandSlug": "huanqiuti",
+      "brandName": "环球梯",
+      "keyword": "环球梯 低预算比较",
+      "intent": "比较研究",
+      "priority": "P2",
+      "canonicalUrl": "/brands/huanqiuti/"
+    },
+    {
+      "brandSlug": "tiziyun",
+      "brandName": "梯子云",
+      "keyword": "梯子云机场",
+      "intent": "品牌认知",
+      "priority": "P2",
+      "canonicalUrl": "/brands/tiziyun/"
+    },
+    {
+      "brandSlug": "tiziyun",
+      "brandName": "梯子云",
+      "keyword": "梯子云评测",
+      "intent": "商业研究",
+      "priority": "P2",
+      "canonicalUrl": "/brands/tiziyun/"
+    },
+    {
+      "brandSlug": "tiziyun",
+      "brandName": "梯子云",
+      "keyword": "梯子云套餐价格",
+      "intent": "商业调查",
+      "priority": "P2",
+      "canonicalUrl": "/brands/tiziyun/"
+    },
+    {
+      "brandSlug": "tiziyun",
+      "brandName": "梯子云",
+      "keyword": "梯子云 7.4元折算",
+      "intent": "商业调查",
+      "priority": "P2",
+      "canonicalUrl": "/brands/tiziyun/"
+    },
+    {
+      "brandSlug": "tiziyun",
+      "brandName": "梯子云",
+      "keyword": "梯子云 60GB年付",
+      "intent": "商业调查",
+      "priority": "P2",
+      "canonicalUrl": "/brands/tiziyun/"
+    },
+    {
+      "brandSlug": "tiziyun",
+      "brandName": "梯子云",
+      "keyword": "梯子云 2Gbps标称",
+      "intent": "商业调查",
+      "priority": "P2",
+      "canonicalUrl": "/brands/tiziyun/"
+    },
+    {
+      "brandSlug": "tiziyun",
+      "brandName": "梯子云",
+      "keyword": "梯子云怎么样",
+      "intent": "商业调查",
+      "priority": "P2",
+      "canonicalUrl": "/brands/tiziyun/"
+    },
+    {
+      "brandSlug": "tiziyun",
+      "brandName": "梯子云",
+      "keyword": "梯子云注册链接",
+      "intent": "导航型",
+      "priority": "P2",
+      "canonicalUrl": "/brands/tiziyun/"
+    },
+    {
+      "brandSlug": "tiziyun",
+      "brandName": "梯子云",
+      "keyword": "梯子云优惠码",
+      "intent": "交易条件",
+      "priority": "P2",
+      "canonicalUrl": "/brands/tiziyun/"
+    },
+    {
+      "brandSlug": "tiziyun",
+      "brandName": "梯子云",
+      "keyword": "梯子云客户端",
+      "intent": "技术信息",
+      "priority": "P2",
+      "canonicalUrl": "/brands/tiziyun/"
+    },
+    {
+      "brandSlug": "tiziyun",
+      "brandName": "梯子云",
+      "keyword": "梯子云使用教程",
+      "intent": "技术信息",
+      "priority": "P2",
+      "canonicalUrl": "/brands/tiziyun/"
+    },
+    {
+      "brandSlug": "tiziyun",
+      "brandName": "梯子云",
+      "keyword": "梯子云 自研全平台客户端",
+      "intent": "技术信息",
+      "priority": "P2",
+      "canonicalUrl": "/brands/tiziyun/"
+    },
+    {
+      "brandSlug": "tiziyun",
+      "brandName": "梯子云",
+      "keyword": "梯子云 通用订阅",
+      "intent": "技术信息",
+      "priority": "P2",
+      "canonicalUrl": "/brands/tiziyun/"
+    },
+    {
+      "brandSlug": "tiziyun",
+      "brandName": "梯子云",
+      "keyword": "梯子云 兼容性",
+      "intent": "技术信息",
+      "priority": "P2",
+      "canonicalUrl": "/brands/tiziyun/"
+    },
+    {
+      "brandSlug": "tiziyun",
+      "brandName": "梯子云",
+      "keyword": "梯子云节点与线路",
+      "intent": "技术信息",
+      "priority": "P2",
+      "canonicalUrl": "/brands/tiziyun/"
+    },
+    {
+      "brandSlug": "tiziyun",
+      "brandName": "梯子云",
+      "keyword": "梯子云退款政策",
+      "intent": "售后信息",
+      "priority": "P2",
+      "canonicalUrl": "/brands/tiziyun/"
+    },
+    {
+      "brandSlug": "tiziyun",
+      "brandName": "梯子云",
+      "keyword": "梯子云适合什么人",
+      "intent": "消费研究",
+      "priority": "P2",
+      "canonicalUrl": "/brands/tiziyun/"
+    },
+    {
+      "brandSlug": "tiziyun",
+      "brandName": "梯子云",
+      "keyword": "梯子云运营状态",
+      "intent": "事实核验",
+      "priority": "P2",
+      "canonicalUrl": "/brands/tiziyun/"
+    },
+    {
+      "brandSlug": "tiziyun",
+      "brandName": "梯子云",
+      "keyword": "梯子云 60+节点",
+      "intent": "事实核验",
+      "priority": "P2",
+      "canonicalUrl": "/brands/tiziyun/"
+    },
+    {
+      "brandSlug": "tiziyun",
+      "brandName": "梯子云",
+      "keyword": "梯子云 500Mbps冗余",
+      "intent": "事实核验",
+      "priority": "P2",
+      "canonicalUrl": "/brands/tiziyun/"
+    },
+    {
+      "brandSlug": "tiziyun",
+      "brandName": "梯子云",
+      "keyword": "梯子云 tiziyun",
+      "intent": "技术或消费信息",
+      "priority": "P2",
+      "canonicalUrl": "/brands/tiziyun/"
+    },
+    {
+      "brandSlug": "tiziyun",
+      "brandName": "梯子云",
+      "keyword": "梯子云 IEPL",
+      "intent": "技术或消费信息",
+      "priority": "P2",
+      "canonicalUrl": "/brands/tiziyun/"
+    },
+    {
+      "brandSlug": "tiziyun",
+      "brandName": "梯子云",
+      "keyword": "梯子云 VLESS",
+      "intent": "技术或消费信息",
+      "priority": "P2",
+      "canonicalUrl": "/brands/tiziyun/"
+    },
+    {
+      "brandSlug": "tiziyun",
+      "brandName": "梯子云",
+      "keyword": "梯子云 新手登录",
+      "intent": "技术或消费信息",
+      "priority": "P2",
+      "canonicalUrl": "/brands/tiziyun/"
+    },
+    {
+      "brandSlug": "lingdongcloud",
+      "brandName": "灵动云",
+      "keyword": "灵动云机场",
+      "intent": "品牌认知",
+      "priority": "P2",
+      "canonicalUrl": "/brands/lingdongcloud/"
+    },
+    {
+      "brandSlug": "lingdongcloud",
+      "brandName": "灵动云",
+      "keyword": "灵动云评测",
+      "intent": "商业研究",
+      "priority": "P2",
+      "canonicalUrl": "/brands/lingdongcloud/"
+    },
+    {
+      "brandSlug": "lingdongcloud",
+      "brandName": "灵动云",
+      "keyword": "灵动云套餐价格",
+      "intent": "商业调查",
+      "priority": "P2",
+      "canonicalUrl": "/brands/lingdongcloud/"
+    },
+    {
+      "brandSlug": "lingdongcloud",
+      "brandName": "灵动云",
+      "keyword": "灵动云 历史拂风20元",
+      "intent": "商业调查",
+      "priority": "P2",
+      "canonicalUrl": "/brands/lingdongcloud/"
+    },
+    {
+      "brandSlug": "lingdongcloud",
+      "brandName": "灵动云",
+      "keyword": "灵动云 历史穿云99元",
+      "intent": "商业调查",
+      "priority": "P2",
+      "canonicalUrl": "/brands/lingdongcloud/"
+    },
+    {
+      "brandSlug": "lingdongcloud",
+      "brandName": "灵动云",
+      "keyword": "灵动云 1.5T套餐",
+      "intent": "商业调查",
+      "priority": "P2",
+      "canonicalUrl": "/brands/lingdongcloud/"
+    },
+    {
+      "brandSlug": "lingdongcloud",
+      "brandName": "灵动云",
+      "keyword": "灵动云 闲云150G",
+      "intent": "商业调查",
+      "priority": "P2",
+      "canonicalUrl": "/brands/lingdongcloud/"
+    },
+    {
+      "brandSlug": "lingdongcloud",
+      "brandName": "灵动云",
+      "keyword": "灵动云 惊云400G",
+      "intent": "商业调查",
+      "priority": "P2",
+      "canonicalUrl": "/brands/lingdongcloud/"
+    },
+    {
+      "brandSlug": "lingdongcloud",
+      "brandName": "灵动云",
+      "keyword": "灵动云 飞云800G",
+      "intent": "商业调查",
+      "priority": "P2",
+      "canonicalUrl": "/brands/lingdongcloud/"
+    },
+    {
+      "brandSlug": "lingdongcloud",
+      "brandName": "灵动云",
+      "keyword": "灵动云 2026年8月价格",
+      "intent": "商业调查",
+      "priority": "P2",
+      "canonicalUrl": "/brands/lingdongcloud/"
+    },
+    {
+      "brandSlug": "lingdongcloud",
+      "brandName": "灵动云",
+      "keyword": "灵动云怎么样",
+      "intent": "商业调查",
+      "priority": "P2",
+      "canonicalUrl": "/brands/lingdongcloud/"
+    },
+    {
+      "brandSlug": "lingdongcloud",
+      "brandName": "灵动云",
+      "keyword": "灵动云注册链接",
+      "intent": "导航型",
+      "priority": "P2",
+      "canonicalUrl": "/brands/lingdongcloud/"
+    },
+    {
+      "brandSlug": "lingdongcloud",
+      "brandName": "灵动云",
+      "keyword": "灵动云优惠码",
+      "intent": "交易条件",
+      "priority": "P2",
+      "canonicalUrl": "/brands/lingdongcloud/"
+    },
+    {
+      "brandSlug": "lingdongcloud",
+      "brandName": "灵动云",
+      "keyword": "灵动云客户端",
+      "intent": "技术信息",
+      "priority": "P2",
+      "canonicalUrl": "/brands/lingdongcloud/"
+    },
+    {
+      "brandSlug": "lingdongcloud",
+      "brandName": "灵动云",
+      "keyword": "灵动云使用教程",
+      "intent": "技术信息",
+      "priority": "P2",
+      "canonicalUrl": "/brands/lingdongcloud/"
+    },
+    {
+      "brandSlug": "lingdongcloud",
+      "brandName": "灵动云",
+      "keyword": "灵动云节点与线路",
+      "intent": "技术信息",
+      "priority": "P2",
+      "canonicalUrl": "/brands/lingdongcloud/"
+    },
+    {
+      "brandSlug": "lingdongcloud",
+      "brandName": "灵动云",
+      "keyword": "灵动云退款政策",
+      "intent": "售后信息",
+      "priority": "P2",
+      "canonicalUrl": "/brands/lingdongcloud/"
+    },
+    {
+      "brandSlug": "lingdongcloud",
+      "brandName": "灵动云",
+      "keyword": "灵动云适合什么人",
+      "intent": "消费研究",
+      "priority": "P2",
+      "canonicalUrl": "/brands/lingdongcloud/"
+    },
+    {
+      "brandSlug": "lingdongcloud",
+      "brandName": "灵动云",
+      "keyword": "灵动云运营状态",
+      "intent": "事实核验",
+      "priority": "P2",
+      "canonicalUrl": "/brands/lingdongcloud/"
+    },
+    {
+      "brandSlug": "lingdongcloud",
+      "brandName": "灵动云",
+      "keyword": "灵动云 IEPL历史",
+      "intent": "事实核验",
+      "priority": "P2",
+      "canonicalUrl": "/brands/lingdongcloud/"
+    },
+    {
+      "brandSlug": "lingdongcloud",
+      "brandName": "灵动云",
+      "keyword": "灵动云 VLESS历史",
+      "intent": "事实核验",
+      "priority": "P2",
+      "canonicalUrl": "/brands/lingdongcloud/"
+    },
+    {
+      "brandSlug": "lingdongcloud",
+      "brandName": "灵动云",
+      "keyword": "灵动云 2026年7月测速",
+      "intent": "事实核验",
+      "priority": "P2",
+      "canonicalUrl": "/brands/lingdongcloud/"
+    },
+    {
+      "brandSlug": "lingdongcloud",
+      "brandName": "灵动云",
+      "keyword": "灵动云 续费核查",
+      "intent": "事实核验",
+      "priority": "P2",
+      "canonicalUrl": "/brands/lingdongcloud/"
+    },
+    {
+      "brandSlug": "lingdongcloud",
+      "brandName": "灵动云",
+      "keyword": "灵动云 平台地区差异",
+      "intent": "技术或消费信息",
+      "priority": "P2",
+      "canonicalUrl": "/brands/lingdongcloud/"
+    },
+    {
+      "brandSlug": "wavenet",
+      "brandName": "浪网",
+      "keyword": "浪网机场",
+      "intent": "品牌认知",
+      "priority": "P2",
+      "canonicalUrl": "/brands/wavenet/"
+    },
+    {
+      "brandSlug": "wavenet",
+      "brandName": "浪网",
+      "keyword": "浪网评测",
+      "intent": "商业研究",
+      "priority": "P2",
+      "canonicalUrl": "/brands/wavenet/"
+    },
+    {
+      "brandSlug": "wavenet",
+      "brandName": "浪网",
+      "keyword": "浪网套餐价格",
+      "intent": "商业调查",
+      "priority": "P2",
+      "canonicalUrl": "/brands/wavenet/"
+    },
+    {
+      "brandSlug": "wavenet",
+      "brandName": "浪网",
+      "keyword": "浪网 历史30元入门",
+      "intent": "商业调查",
+      "priority": "P2",
+      "canonicalUrl": "/brands/wavenet/"
+    },
+    {
+      "brandSlug": "wavenet",
+      "brandName": "浪网",
+      "keyword": "浪网 历史70元450G",
+      "intent": "商业调查",
+      "priority": "P2",
+      "canonicalUrl": "/brands/wavenet/"
+    },
+    {
+      "brandSlug": "wavenet",
+      "brandName": "浪网",
+      "keyword": "浪网 历史120元800G",
+      "intent": "商业调查",
+      "priority": "P2",
+      "canonicalUrl": "/brands/wavenet/"
+    },
+    {
+      "brandSlug": "wavenet",
+      "brandName": "浪网",
+      "keyword": "浪网 历史200元2000G",
+      "intent": "商业调查",
+      "priority": "P2",
+      "canonicalUrl": "/brands/wavenet/"
+    },
+    {
+      "brandSlug": "wavenet",
+      "brandName": "浪网",
+      "keyword": "浪网 119元年付",
+      "intent": "商业调查",
+      "priority": "P2",
+      "canonicalUrl": "/brands/wavenet/"
+    },
+    {
+      "brandSlug": "wavenet",
+      "brandName": "浪网",
+      "keyword": "浪网 239元180G",
+      "intent": "商业调查",
+      "priority": "P2",
+      "canonicalUrl": "/brands/wavenet/"
+    },
+    {
+      "brandSlug": "wavenet",
+      "brandName": "浪网",
+      "keyword": "浪网 入门流量缺失",
+      "intent": "商业调查",
+      "priority": "P2",
+      "canonicalUrl": "/brands/wavenet/"
+    },
+    {
+      "brandSlug": "wavenet",
+      "brandName": "浪网",
+      "keyword": "浪网 历史价格",
+      "intent": "商业调查",
+      "priority": "P2",
+      "canonicalUrl": "/brands/wavenet/"
+    },
+    {
+      "brandSlug": "wavenet",
+      "brandName": "浪网",
+      "keyword": "浪网怎么样",
+      "intent": "商业调查",
+      "priority": "P2",
+      "canonicalUrl": "/brands/wavenet/"
+    },
+    {
+      "brandSlug": "wavenet",
+      "brandName": "浪网",
+      "keyword": "浪网注册链接",
+      "intent": "导航型",
+      "priority": "P2",
+      "canonicalUrl": "/brands/wavenet/"
+    },
+    {
+      "brandSlug": "wavenet",
+      "brandName": "浪网",
+      "keyword": "浪网优惠码",
+      "intent": "交易条件",
+      "priority": "P2",
+      "canonicalUrl": "/brands/wavenet/"
+    },
+    {
+      "brandSlug": "wavenet",
+      "brandName": "浪网",
+      "keyword": "浪网客户端",
+      "intent": "技术信息",
+      "priority": "P2",
+      "canonicalUrl": "/brands/wavenet/"
+    },
+    {
+      "brandSlug": "wavenet",
+      "brandName": "浪网",
+      "keyword": "浪网使用教程",
+      "intent": "技术信息",
+      "priority": "P2",
+      "canonicalUrl": "/brands/wavenet/"
+    },
+    {
+      "brandSlug": "wavenet",
+      "brandName": "浪网",
+      "keyword": "浪网节点与线路",
+      "intent": "技术信息",
+      "priority": "P2",
+      "canonicalUrl": "/brands/wavenet/"
+    },
+    {
+      "brandSlug": "wavenet",
+      "brandName": "浪网",
+      "keyword": "浪网退款政策",
+      "intent": "售后信息",
+      "priority": "P2",
+      "canonicalUrl": "/brands/wavenet/"
+    },
+    {
+      "brandSlug": "wavenet",
+      "brandName": "浪网",
+      "keyword": "浪网适合什么人",
+      "intent": "消费研究",
+      "priority": "P2",
+      "canonicalUrl": "/brands/wavenet/"
+    },
+    {
+      "brandSlug": "wavenet",
+      "brandName": "浪网",
+      "keyword": "浪网运营状态",
+      "intent": "事实核验",
+      "priority": "P2",
+      "canonicalUrl": "/brands/wavenet/"
+    },
+    {
+      "brandSlug": "wavenet",
+      "brandName": "浪网",
+      "keyword": "浪网 历史多周期",
+      "intent": "事实核验",
+      "priority": "P2",
+      "canonicalUrl": "/brands/wavenet/"
+    },
+    {
+      "brandSlug": "wavenet",
+      "brandName": "浪网",
+      "keyword": "浪网 IEPL历史",
+      "intent": "事实核验",
+      "priority": "P2",
+      "canonicalUrl": "/brands/wavenet/"
+    },
+    {
+      "brandSlug": "wavenet",
+      "brandName": "浪网",
+      "keyword": "浪网 运营核查",
+      "intent": "事实核验",
+      "priority": "P2",
+      "canonicalUrl": "/brands/wavenet/"
+    },
+    {
+      "brandSlug": "wavenet",
+      "brandName": "浪网",
+      "keyword": "浪网 定制线路包",
+      "intent": "技术或消费信息",
+      "priority": "P2",
+      "canonicalUrl": "/brands/wavenet/"
+    },
+    {
+      "brandSlug": "edgenova",
+      "brandName": "边缘节点",
+      "keyword": "边缘节点机场",
+      "intent": "品牌认知",
+      "priority": "P2",
+      "canonicalUrl": "/brands/edgenova/"
+    },
+    {
+      "brandSlug": "edgenova",
+      "brandName": "边缘节点",
+      "keyword": "边缘节点评测",
+      "intent": "商业研究",
+      "priority": "P2",
+      "canonicalUrl": "/brands/edgenova/"
+    },
+    {
+      "brandSlug": "edgenova",
+      "brandName": "边缘节点",
+      "keyword": "边缘节点套餐价格",
+      "intent": "商业调查",
+      "priority": "P2",
+      "canonicalUrl": "/brands/edgenova/"
+    },
+    {
+      "brandSlug": "edgenova",
+      "brandName": "边缘节点",
+      "keyword": "边缘节点 历史15元72G",
+      "intent": "商业调查",
+      "priority": "P2",
+      "canonicalUrl": "/brands/edgenova/"
+    },
+    {
+      "brandSlug": "edgenova",
+      "brandName": "边缘节点",
+      "keyword": "边缘节点 极界标准120G",
+      "intent": "商业调查",
+      "priority": "P2",
+      "canonicalUrl": "/brands/edgenova/"
+    },
+    {
+      "brandSlug": "edgenova",
+      "brandName": "边缘节点",
+      "keyword": "边缘节点 极界进阶250G",
+      "intent": "商业调查",
+      "priority": "P2",
+      "canonicalUrl": "/brands/edgenova/"
+    },
+    {
+      "brandSlug": "edgenova",
+      "brandName": "边缘节点",
+      "keyword": "边缘节点 极界高级500G",
+      "intent": "商业调查",
+      "priority": "P2",
+      "canonicalUrl": "/brands/edgenova/"
+    },
+    {
+      "brandSlug": "edgenova",
+      "brandName": "边缘节点",
+      "keyword": "边缘节点 极界极限1000G",
+      "intent": "商业调查",
+      "priority": "P2",
+      "canonicalUrl": "/brands/edgenova/"
+    },
+    {
+      "brandSlug": "edgenova",
+      "brandName": "边缘节点",
+      "keyword": "边缘节点 108元限时年付",
+      "intent": "商业调查",
+      "priority": "P2",
+      "canonicalUrl": "/brands/edgenova/"
+    },
+    {
+      "brandSlug": "edgenova",
+      "brandName": "边缘节点",
+      "keyword": "边缘节点 历史价格",
+      "intent": "商业调查",
+      "priority": "P2",
+      "canonicalUrl": "/brands/edgenova/"
+    },
+    {
+      "brandSlug": "edgenova",
+      "brandName": "边缘节点",
+      "keyword": "边缘节点怎么样",
+      "intent": "商业调查",
+      "priority": "P2",
+      "canonicalUrl": "/brands/edgenova/"
+    },
+    {
+      "brandSlug": "edgenova",
+      "brandName": "边缘节点",
+      "keyword": "边缘节点注册链接",
+      "intent": "导航型",
+      "priority": "P2",
+      "canonicalUrl": "/brands/edgenova/"
+    },
+    {
+      "brandSlug": "edgenova",
+      "brandName": "边缘节点",
+      "keyword": "边缘节点优惠码",
+      "intent": "交易条件",
+      "priority": "P2",
+      "canonicalUrl": "/brands/edgenova/"
+    },
+    {
+      "brandSlug": "edgenova",
+      "brandName": "边缘节点",
+      "keyword": "边缘节点 现行优惠核查",
+      "intent": "交易条件",
+      "priority": "P2",
+      "canonicalUrl": "/brands/edgenova/"
+    },
+    {
+      "brandSlug": "edgenova",
+      "brandName": "边缘节点",
+      "keyword": "边缘节点客户端",
+      "intent": "技术信息",
+      "priority": "P2",
+      "canonicalUrl": "/brands/edgenova/"
+    },
+    {
+      "brandSlug": "edgenova",
+      "brandName": "边缘节点",
+      "keyword": "边缘节点使用教程",
+      "intent": "技术信息",
+      "priority": "P2",
+      "canonicalUrl": "/brands/edgenova/"
+    },
+    {
+      "brandSlug": "edgenova",
+      "brandName": "边缘节点",
+      "keyword": "边缘节点 客户端未知",
+      "intent": "技术信息",
+      "priority": "P2",
+      "canonicalUrl": "/brands/edgenova/"
+    },
+    {
+      "brandSlug": "edgenova",
+      "brandName": "边缘节点",
+      "keyword": "边缘节点节点与线路",
+      "intent": "技术信息",
+      "priority": "P2",
+      "canonicalUrl": "/brands/edgenova/"
+    },
+    {
+      "brandSlug": "edgenova",
+      "brandName": "边缘节点",
+      "keyword": "边缘节点退款政策",
+      "intent": "售后信息",
+      "priority": "P2",
+      "canonicalUrl": "/brands/edgenova/"
+    },
+    {
+      "brandSlug": "edgenova",
+      "brandName": "边缘节点",
+      "keyword": "边缘节点适合什么人",
+      "intent": "消费研究",
+      "priority": "P2",
+      "canonicalUrl": "/brands/edgenova/"
+    },
+    {
+      "brandSlug": "edgenova",
+      "brandName": "边缘节点",
+      "keyword": "边缘节点运营状态",
+      "intent": "事实核验",
+      "priority": "P2",
+      "canonicalUrl": "/brands/edgenova/"
+    },
+    {
+      "brandSlug": "edgenova",
+      "brandName": "边缘节点",
+      "keyword": "边缘节点 TH888历史",
+      "intent": "事实核验",
+      "priority": "P2",
+      "canonicalUrl": "/brands/edgenova/"
+    },
+    {
+      "brandSlug": "edgenova",
+      "brandName": "边缘节点",
+      "keyword": "边缘节点 IPLC历史",
+      "intent": "事实核验",
+      "priority": "P2",
+      "canonicalUrl": "/brands/edgenova/"
+    },
+    {
+      "brandSlug": "edgenova",
+      "brandName": "边缘节点",
+      "keyword": "边缘节点 多线路",
+      "intent": "技术或消费信息",
+      "priority": "P2",
+      "canonicalUrl": "/brands/edgenova/"
+    }
+  ],
+  "shortDramaKeywordsCount": 480
+}

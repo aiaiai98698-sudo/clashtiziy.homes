@@ -1,0 +1,39 @@
+{
+  "name": "clashtiziy-homes",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "clash梯子云 (CLASH TIZIY) — 独立中文 Clash 订阅选购、机场套餐研究与消费决策平台",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "dev": "vitepress dev docs",
+    "build": "npm run validate && tsx scripts/build-ui-data.ts && vitepress build docs",
+    "build:noindex": "INDEXABLE=false npm run build",
+    "preview": "vitepress preview docs --port 4173",
+    "ingest": "tsx scripts/ingest-sources.ts",
+    "assets:evidence": "tsx scripts/process-media.ts",
+    "generate:content": "tsx scripts/generate-content.ts",
+    "sync:ledger": "tsx scripts/sync-ledger.ts",
+    "validate": "tsx scripts/validate-data.ts",
+    "postbuild": "tsx scripts/postbuild.ts",
+    "indexnow": "tsx scripts/indexnow.ts --dry-run",
+    "audit:seo": "tsx scripts/audit-seo.ts",
+    "audit:similarity": "tsx scripts/audit-similarity.ts",
+    "audit:prelaunch": "tsx scripts/audit-prelaunch.ts",
+    "audit": "npm run validate && npm run audit:seo && npm run audit:similarity && npm run audit:prelaunch",
+    "test": "tsx tests/calculator.test.ts"
+  },
+  "dependencies": {
+    "vue": "^3.5.13",
+    "zod": "^3.24.2"
+  },
+  "devDependencies": {
+    "pagefind": "^1.3.0",
+    "sharp": "^0.33.5",
+    "tsx": "^4.19.3",
+    "typescript": "^5.8.2",
+    "vitepress": "^1.6.3"
+  }
+}

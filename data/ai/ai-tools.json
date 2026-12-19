@@ -1,0 +1,685 @@
+[
+  {
+    "toolId": "ai-chatgpt",
+    "slug": "chatgpt",
+    "name": "ChatGPT",
+    "category": "对话助手",
+    "provider": "OpenAI",
+    "officialUrl": "https://chatgpt.com/",
+    "statusText": "有官方资料支持；实际账户及功能未测试",
+    "summary": "通用对话、写作、文件分析及多模态任务平台；实际功能依套餐、模型和入口而异。 本指南整理入口、实际使用条件、研究方法、费用核对及常见问题。",
+    "useCases": "对话助手",
+    "limitations": "具体套餐额度、地区资格与商用条款以官方入口为准。",
+    "sourceUrls": [
+      "https://chatgpt.com/pricing/",
+      "https://help.openai.com/en/articles/7947663-chatgpt-and-openai-api-supported-countries-and-territories"
+    ],
+    "sourceLine": 29
+  },
+  {
+    "toolId": "ai-claude",
+    "slug": "claude",
+    "name": "Claude",
+    "category": "对话助手",
+    "provider": "Anthropic",
+    "officialUrl": "https://claude.ai/",
+    "statusText": "有官方资料支持；实际账户及功能未测试",
+    "summary": "面向文本推理、文档理解、写作和知识工作的助手，与Claude Code及API分别管理。 本指南整理入口、实际使用条件、研究方法、费用核对及常见问题。",
+    "useCases": "对话助手",
+    "limitations": "具体套餐额度、地区资格与商用条款以官方入口为准。",
+    "sourceUrls": [
+      "https://www.anthropic.com/legal/supported-regions"
+    ],
+    "sourceLine": 70
+  },
+  {
+    "toolId": "ai-gemini",
+    "slug": "gemini",
+    "name": "Gemini",
+    "category": "对话助手",
+    "provider": "Google",
+    "officialUrl": "https://gemini.google.com/",
+    "statusText": "有官方资料支持；实际账户及功能未测试",
+    "summary": "Google的通用AI助手；与Gemini模型、AI Studio及Workspace集成产品属于不同入口。 本指南整理入口、实际使用条件、研究方法、费用核对及常见问题。",
+    "useCases": "对话助手",
+    "limitations": "具体套餐额度、地区资格与商用条款以官方入口为准。",
+    "sourceUrls": [
+      "https://deepmind.google/models/gemini/",
+      "https://support.google.com/gemini/answer/13575153",
+      "https://support.google.com/gemini/answer/14579026"
+    ],
+    "sourceLine": 111
+  },
+  {
+    "toolId": "ai-grok",
+    "slug": "grok",
+    "name": "Grok",
+    "category": "对话助手",
+    "provider": "xAI（品牌与主体变化待核验）",
+    "officialUrl": "https://grok.com/",
+    "statusText": "研究候选；正式发布前核验官方入口及现行功能",
+    "summary": "通用问答与信息分析助手；与X平台的入口、权限应分别研究。 本指南整理入口、实际使用条件、研究方法、费用核对及常见问题。",
+    "useCases": "对话助手",
+    "limitations": "具体套餐额度、地区资格与商用条款以官方入口为准。",
+    "sourceUrls": [],
+    "sourceLine": 152
+  },
+  {
+    "toolId": "ai-deepseek",
+    "slug": "deepseek",
+    "name": "DeepSeek",
+    "category": "对话助手",
+    "provider": "深度求索",
+    "officialUrl": "https://chat.deepseek.com/",
+    "statusText": "有官方资料支持；实际账户及功能未测试",
+    "summary": "提供对话、推理及编程相关能力，另有开发者API。 本指南整理入口、实际使用条件、研究方法、费用核对及常见问题。",
+    "useCases": "对话助手",
+    "limitations": "具体套餐额度、地区资格与商用条款以官方入口为准。",
+    "sourceUrls": [
+      "https://api-docs.deepseek.com/guides/build_a_chatbot/"
+    ],
+    "sourceLine": 193
+  },
+  {
+    "toolId": "ai-kimi",
+    "slug": "kimi",
+    "name": "Kimi",
+    "category": "对话助手",
+    "provider": "月之暗面",
+    "officialUrl": "https://www.kimi.com/",
+    "statusText": "研究候选；正式发布前核验官方入口及现行功能",
+    "summary": "中文知识工作助手，重点研究长文档、资料整理及复杂任务的适用性。 本指南整理入口、实际使用条件、研究方法、费用核对及常见问题。",
+    "useCases": "对话助手",
+    "limitations": "具体套餐额度、地区资格与商用条款以官方入口为准。",
+    "sourceUrls": [],
+    "sourceLine": 234
+  },
+  {
+    "toolId": "ai-qwen",
+    "slug": "qwen",
+    "name": "千问（Qwen）",
+    "category": "对话助手",
+    "provider": "阿里巴巴",
+    "officialUrl": "https://www.qianwen.com/",
+    "statusText": "研究候选；正式发布前核验官方入口及现行功能",
+    "summary": "中文通用AI助手；Qwen模型家族、国际对话入口与云端开发平台分别管理。 本指南整理入口、实际使用条件、研究方法、费用核对及常见问题。",
+    "useCases": "对话助手",
+    "limitations": "具体套餐额度、地区资格与商用条款以官方入口为准。",
+    "sourceUrls": [
+      "https://chat.qwen.ai/"
+    ],
+    "sourceLine": 275
+  },
+  {
+    "toolId": "ai-doubao",
+    "slug": "doubao",
+    "name": "豆包",
+    "category": "对话助手",
+    "provider": "字节跳动",
+    "officialUrl": "https://www.doubao.com/",
+    "statusText": "研究候选；正式发布前核验官方入口及现行功能",
+    "summary": "面向中文对话、内容创作和多模态应用；开发者服务须单独研究。 本指南整理入口、实际使用条件、研究方法、费用核对及常见问题。",
+    "useCases": "对话助手",
+    "limitations": "具体套餐额度、地区资格与商用条款以官方入口为准。",
+    "sourceUrls": [],
+    "sourceLine": 316
+  },
+  {
+    "toolId": "ai-yuanbao",
+    "slug": "yuanbao",
+    "name": "腾讯元宝",
+    "category": "对话助手",
+    "provider": "腾讯",
+    "officialUrl": "https://yuanbao.tencent.com/",
+    "statusText": "研究候选；正式发布前核验官方入口及现行功能",
+    "summary": "中文AI助手，适合研究日常问答、文档及腾讯生态相关入口。 本指南整理入口、实际使用条件、研究方法、费用核对及常见问题。",
+    "useCases": "对话助手",
+    "limitations": "具体套餐额度、地区资格与商用条款以官方入口为准。",
+    "sourceUrls": [],
+    "sourceLine": 357
+  },
+  {
+    "toolId": "ai-microsoft-copilot",
+    "slug": "microsoft-copilot",
+    "name": "Microsoft Copilot",
+    "category": "办公翻译",
+    "provider": "Microsoft",
+    "officialUrl": "https://copilot.microsoft.com/",
+    "statusText": "研究候选；正式发布前核验官方入口及现行功能",
+    "summary": "微软AI助手；消费版、Microsoft 365 Copilot与GitHub Copilot为不同产品。 本指南整理入口、实际使用条件、研究方法、费用核对及常见问题。",
+    "useCases": "办公翻译",
+    "limitations": "具体套餐额度、地区资格与商用条款以官方入口为准。",
+    "sourceUrls": [],
+    "sourceLine": 398
+  },
+  {
+    "toolId": "ai-codex",
+    "slug": "codex",
+    "name": "OpenAI Codex",
+    "category": "编程开发",
+    "provider": "OpenAI",
+    "officialUrl": "https://github.com/openai/codex",
+    "statusText": "有官方资料支持；实际账户及功能未测试",
+    "summary": "编码代理；支持终端工作流，其他产品形态和权限按官方说明核对。 本指南整理入口、实际使用条件、研究方法、费用核对及常见问题。",
+    "useCases": "编程开发",
+    "limitations": "具体套餐额度、地区资格与商用条款以官方入口为准。",
+    "sourceUrls": [
+      "https://github.com/openai/codex",
+      "https://help.openai.com/en/articles/20001275-chatgpt-work-and-codex",
+      "https://learn.chatgpt.com/docs/pricing"
+    ],
+    "sourceLine": 439
+  },
+  {
+    "toolId": "ai-antigravity",
+    "slug": "antigravity",
+    "name": "Google Antigravity",
+    "category": "编程开发",
+    "provider": "Google",
+    "officialUrl": "https://antigravity.google/",
+    "statusText": "有官方资料支持；实际账户及功能未测试",
+    "summary": "面向代理式软件开发的产品体系，包含应用、CLI及IDE扩展等形态。 本指南整理入口、实际使用条件、研究方法、费用核对及常见问题。",
+    "useCases": "编程开发",
+    "limitations": "具体套餐额度、地区资格与商用条款以官方入口为准。",
+    "sourceUrls": [
+      "https://antigravity.google/docs/overview/",
+      "https://antigravity.google/pricing",
+      "https://antigravity.google/docs/models/"
+    ],
+    "sourceLine": 480
+  },
+  {
+    "toolId": "ai-claude-code",
+    "slug": "claude-code",
+    "name": "Claude Code",
+    "category": "编程开发",
+    "provider": "Anthropic",
+    "officialUrl": "https://code.claude.com/docs/en/overview",
+    "statusText": "有官方资料支持；实际账户及功能未测试",
+    "summary": "面向代码仓库的开发代理，终端及编辑器等入口按文档使用。 本指南整理入口、实际使用条件、研究方法、费用核对及常见问题。",
+    "useCases": "编程开发",
+    "limitations": "具体套餐额度、地区资格与商用条款以官方入口为准。",
+    "sourceUrls": [
+      "https://code.claude.com/docs/en/overview",
+      "https://www.anthropic.com/legal/supported-regions"
+    ],
+    "sourceLine": 521
+  },
+  {
+    "toolId": "ai-cursor",
+    "slug": "cursor",
+    "name": "Cursor",
+    "category": "编程开发",
+    "provider": "Cursor / Anysphere（主体待核验）",
+    "officialUrl": "https://cursor.com/",
+    "statusText": "有官方资料支持；实际账户及功能未测试",
+    "summary": "AI代码编辑与代理工作环境，可研究项目上下文、代码修改及任务协作。 本指南整理入口、实际使用条件、研究方法、费用核对及常见问题。",
+    "useCases": "编程开发",
+    "limitations": "具体套餐额度、地区资格与商用条款以官方入口为准。",
+    "sourceUrls": [
+      "https://cursor.com/pricing"
+    ],
+    "sourceLine": 562
+  },
+  {
+    "toolId": "ai-github-copilot",
+    "slug": "github-copilot",
+    "name": "GitHub Copilot",
+    "category": "编程开发",
+    "provider": "GitHub",
+    "officialUrl": "https://github.com/features/copilot",
+    "statusText": "有官方资料支持；实际账户及功能未测试",
+    "summary": "与GitHub及开发环境关联的编码助手，支持补全、聊天和代理等产品能力。 本指南整理入口、实际使用条件、研究方法、费用核对及常见问题。",
+    "useCases": "编程开发",
+    "limitations": "具体套餐额度、地区资格与商用条款以官方入口为准。",
+    "sourceUrls": [
+      "https://github.com/features/copilot"
+    ],
+    "sourceLine": 603
+  },
+  {
+    "toolId": "ai-devin-desktop",
+    "slug": "devin-desktop",
+    "name": "Devin Desktop（原Windsurf）",
+    "category": "编程开发",
+    "provider": "Cognition",
+    "officialUrl": "https://devin.ai/desktop",
+    "statusText": "有官方资料支持；实际账户及功能未测试",
+    "summary": "原Windsurf改名后的桌面开发产品，旧教程需标记版本。 本指南整理入口、实际使用条件、研究方法、费用核对及常见问题。",
+    "useCases": "编程开发",
+    "limitations": "具体套餐额度、地区资格与商用条款以官方入口为准。",
+    "sourceUrls": [
+      "https://devin.ai/desktop"
+    ],
+    "sourceLine": 644
+  },
+  {
+    "toolId": "ai-google-ai-studio",
+    "slug": "google-ai-studio",
+    "name": "Google AI Studio",
+    "category": "编程开发",
+    "provider": "Google",
+    "officialUrl": "https://aistudio.google.com/",
+    "statusText": "有官方资料支持；实际账户及功能未测试",
+    "summary": "Gemini API的开发与提示实验入口；用于原型、模型试验及API开发。 本指南整理入口、实际使用条件、研究方法、费用核对及常见问题。",
+    "useCases": "编程开发",
+    "limitations": "具体套餐额度、地区资格与商用条款以官方入口为准。",
+    "sourceUrls": [
+      "https://aistudio.google.com/welcome",
+      "https://ai.google/build/"
+    ],
+    "sourceLine": 685
+  },
+  {
+    "toolId": "ai-perplexity",
+    "slug": "perplexity",
+    "name": "Perplexity",
+    "category": "搜索研究",
+    "provider": "Perplexity",
+    "officialUrl": "https://www.perplexity.ai/",
+    "statusText": "有官方资料支持；实际账户及功能未测试",
+    "summary": "以检索与来源引用为主要特色的AI搜索平台。 本指南整理入口、实际使用条件、研究方法、费用核对及常见问题。",
+    "useCases": "搜索研究",
+    "limitations": "具体套餐额度、地区资格与商用条款以官方入口为准。",
+    "sourceUrls": [
+      "https://www.perplexity.ai/zh/hub/products/search"
+    ],
+    "sourceLine": 726
+  },
+  {
+    "toolId": "ai-notebooklm",
+    "slug": "notebooklm",
+    "name": "Gemini Notebook（原NotebookLM）",
+    "category": "搜索研究",
+    "provider": "Google",
+    "officialUrl": "https://workspace.google.com/products/gemini-notebook/",
+    "statusText": "有官方资料支持；实际账户及功能未测试",
+    "summary": "基于用户提供来源进行学习及研究，原NotebookLM名称保留为别名。 本指南整理入口、实际使用条件、研究方法、费用核对及常见问题。",
+    "useCases": "搜索研究",
+    "limitations": "具体套餐额度、地区资格与商用条款以官方入口为准。",
+    "sourceUrls": [
+      "https://workspace.google.com/products/gemini-notebook/"
+    ],
+    "sourceLine": 767
+  },
+  {
+    "toolId": "ai-elicit",
+    "slug": "elicit",
+    "name": "Elicit",
+    "category": "搜索研究",
+    "provider": "Elicit",
+    "officialUrl": "https://elicit.com/",
+    "statusText": "研究候选；正式发布前核验官方入口及现行功能",
+    "summary": "文献发现、研究问题及证据提取工具，适合辅助学术检索。 本指南整理入口、实际使用条件、研究方法、费用核对及常见问题。",
+    "useCases": "搜索研究",
+    "limitations": "具体套餐额度、地区资格与商用条款以官方入口为准。",
+    "sourceUrls": [],
+    "sourceLine": 808
+  },
+  {
+    "toolId": "ai-consensus",
+    "slug": "consensus",
+    "name": "Consensus",
+    "category": "搜索研究",
+    "provider": "Consensus",
+    "officialUrl": "https://consensus.app/",
+    "statusText": "研究候选；正式发布前核验官方入口及现行功能",
+    "summary": "面向学术文献的AI搜索与研究辅助工具。 本指南整理入口、实际使用条件、研究方法、费用核对及常见问题。",
+    "useCases": "搜索研究",
+    "limitations": "具体套餐额度、地区资格与商用条款以官方入口为准。",
+    "sourceUrls": [],
+    "sourceLine": 849
+  },
+  {
+    "toolId": "ai-midjourney",
+    "slug": "midjourney",
+    "name": "Midjourney",
+    "category": "图像设计",
+    "provider": "Midjourney",
+    "officialUrl": "https://www.midjourney.com/",
+    "statusText": "有官方资料支持；实际账户及功能未测试",
+    "summary": "生成式图像创作平台，重点研究画面构图、风格及编辑工作流。 本指南整理入口、实际使用条件、研究方法、费用核对及常见问题。",
+    "useCases": "图像设计",
+    "limitations": "具体套餐额度、地区资格与商用条款以官方入口为准。",
+    "sourceUrls": [
+      "https://www.midjourney.com/"
+    ],
+    "sourceLine": 890
+  },
+  {
+    "toolId": "ai-chatgpt-image",
+    "slug": "chatgpt-image",
+    "name": "ChatGPT Image",
+    "category": "图像设计",
+    "provider": "OpenAI",
+    "officialUrl": "https://chatgpt.com/",
+    "statusText": "有官方资料支持；实际账户及功能未测试",
+    "summary": "ChatGPT图像生成与编辑功能；具体模型名、分辨率和API入口随版本调整。 本指南整理入口、实际使用条件、研究方法、费用核对及常见问题。",
+    "useCases": "图像设计",
+    "limitations": "具体套餐额度、地区资格与商用条款以官方入口为准。",
+    "sourceUrls": [
+      "https://chatgpt.com/pricing/"
+    ],
+    "sourceLine": 931
+  },
+  {
+    "toolId": "ai-adobe-firefly",
+    "slug": "adobe-firefly",
+    "name": "Adobe Firefly",
+    "category": "图像设计",
+    "provider": "Adobe",
+    "officialUrl": "https://firefly.adobe.com/",
+    "statusText": "研究候选；正式发布前核验官方入口及现行功能",
+    "summary": "Adobe生成式创意产品体系，适合研究图像生成与编辑工作流。 本指南整理入口、实际使用条件、研究方法、费用核对及常见问题。",
+    "useCases": "图像设计",
+    "limitations": "具体套餐额度、地区资格与商用条款以官方入口为准。",
+    "sourceUrls": [],
+    "sourceLine": 972
+  },
+  {
+    "toolId": "ai-canva-ai",
+    "slug": "canva-ai",
+    "name": "Canva AI",
+    "category": "图像设计",
+    "provider": "Canva",
+    "officialUrl": "https://www.canva.com/",
+    "statusText": "研究候选；正式发布前核验官方入口及现行功能",
+    "summary": "集成在设计平台内的AI创作辅助能力，可用于海报及社交设计。 本指南整理入口、实际使用条件、研究方法、费用核对及常见问题。",
+    "useCases": "图像设计",
+    "limitations": "具体套餐额度、地区资格与商用条款以官方入口为准。",
+    "sourceUrls": [],
+    "sourceLine": 1013
+  },
+  {
+    "toolId": "ai-flux",
+    "slug": "flux",
+    "name": "FLUX",
+    "category": "图像设计",
+    "provider": "Black Forest Labs",
+    "officialUrl": "https://bfl.ai/",
+    "statusText": "研究候选；正式发布前核验官方入口及现行功能",
+    "summary": "图像生成模型家族；API、开放权重和第三方托管属于不同使用方式。 本指南整理入口、实际使用条件、研究方法、费用核对及常见问题。",
+    "useCases": "图像设计",
+    "limitations": "具体套餐额度、地区资格与商用条款以官方入口为准。",
+    "sourceUrls": [],
+    "sourceLine": 1054
+  },
+  {
+    "toolId": "ai-ideogram",
+    "slug": "ideogram",
+    "name": "Ideogram",
+    "category": "图像设计",
+    "provider": "Ideogram",
+    "officialUrl": "https://ideogram.ai/",
+    "statusText": "研究候选；正式发布前核验官方入口及现行功能",
+    "summary": "生成式图像工具，适合研究文字排版与海报视觉。 本指南整理入口、实际使用条件、研究方法、费用核对及常见问题。",
+    "useCases": "图像设计",
+    "limitations": "具体套餐额度、地区资格与商用条款以官方入口为准。",
+    "sourceUrls": [],
+    "sourceLine": 1095
+  },
+  {
+    "toolId": "ai-runway",
+    "slug": "runway",
+    "name": "Runway",
+    "category": "视频制作",
+    "provider": "Runway",
+    "officialUrl": "https://runway.com/",
+    "statusText": "有官方资料支持；实际账户及功能未测试",
+    "summary": "AI媒体创作平台，适合视频生成、镜头编辑及创意制作研究。 本指南整理入口、实际使用条件、研究方法、费用核对及常见问题。",
+    "useCases": "视频制作",
+    "limitations": "具体套餐额度、地区资格与商用条款以官方入口为准。",
+    "sourceUrls": [
+      "https://runway.com/product"
+    ],
+    "sourceLine": 1136
+  },
+  {
+    "toolId": "ai-google-flow",
+    "slug": "google-flow",
+    "name": "Google Flow",
+    "category": "视频制作",
+    "provider": "Google",
+    "officialUrl": "https://labs.google/fx/",
+    "statusText": "研究候选；正式发布前核验官方入口及现行功能",
+    "summary": "Google的生成式视频创作工作流；与Veo模型及其他产品入口区分。 本指南整理入口、实际使用条件、研究方法、费用核对及常见问题。",
+    "useCases": "视频制作",
+    "limitations": "具体套餐额度、地区资格与商用条款以官方入口为准。",
+    "sourceUrls": [
+      "https://ai.google/products/"
+    ],
+    "sourceLine": 1177
+  },
+  {
+    "toolId": "ai-kling-ai",
+    "slug": "kling-ai",
+    "name": "可灵AI",
+    "category": "视频制作",
+    "provider": "快手",
+    "officialUrl": "https://klingai.com/",
+    "statusText": "研究候选；正式发布前核验官方入口及现行功能",
+    "summary": "生成式视频与图像创作工具，重点研究图生视频、镜头及素材一致性。 本指南整理入口、实际使用条件、研究方法、费用核对及常见问题。",
+    "useCases": "视频制作",
+    "limitations": "具体套餐额度、地区资格与商用条款以官方入口为准。",
+    "sourceUrls": [],
+    "sourceLine": 1218
+  },
+  {
+    "toolId": "ai-jimeng",
+    "slug": "jimeng",
+    "name": "即梦AI",
+    "category": "视频制作",
+    "provider": "字节跳动",
+    "officialUrl": "https://jimeng.jianying.com/",
+    "statusText": "研究候选；正式发布前核验官方入口及现行功能",
+    "summary": "面向图像和视频创作的产品，适合研究中文提示及短视频工作流。 本指南整理入口、实际使用条件、研究方法、费用核对及常见问题。",
+    "useCases": "视频制作",
+    "limitations": "具体套餐额度、地区资格与商用条款以官方入口为准。",
+    "sourceUrls": [],
+    "sourceLine": 1259
+  },
+  {
+    "toolId": "ai-sora",
+    "slug": "sora",
+    "name": "Sora（历史档案）",
+    "category": "视频制作",
+    "provider": "OpenAI",
+    "officialUrl": "https://help.openai.com/en/articles/20001152-what-to-know-about-the-sora-discontinuation",
+    "statusText": "历史档案（网页/App停止）",
+    "summary": "OpenAI历史视频生成产品；官方说明网页和App体验于2026-04-26停止。 本指南整理入口、实际使用条件、研究方法、费用核对及常见问题。",
+    "useCases": "视频制作",
+    "limitations": "具体套餐额度、地区资格与商用条款以官方入口为准。",
+    "sourceUrls": [
+      "https://help.openai.com/en/articles/20001152-what-to-know-about-the-sora-discontinuation"
+    ],
+    "sourceLine": 1300
+  },
+  {
+    "toolId": "ai-elevenlabs",
+    "slug": "elevenlabs",
+    "name": "ElevenLabs",
+    "category": "语音音乐",
+    "provider": "ElevenLabs",
+    "officialUrl": "https://elevenlabs.io/",
+    "statusText": "研究候选；正式发布前核验官方入口及现行功能",
+    "summary": "AI语音合成与音频创作服务，适合旁白、多语言和语音工作流研究。 本指南整理入口、实际使用条件、研究方法、费用核对及常见问题。",
+    "useCases": "语音音乐",
+    "limitations": "具体套餐额度、地区资格与商用条款以官方入口为准。",
+    "sourceUrls": [],
+    "sourceLine": 1341
+  },
+  {
+    "toolId": "ai-suno",
+    "slug": "suno",
+    "name": "Suno",
+    "category": "语音音乐",
+    "provider": "Suno",
+    "officialUrl": "https://suno.com/",
+    "statusText": "研究候选；正式发布前核验官方入口及现行功能",
+    "summary": "生成式音乐工具，适合研究原创歌曲构思、歌词与音频输出。 本指南整理入口、实际使用条件、研究方法、费用核对及常见问题。",
+    "useCases": "语音音乐",
+    "limitations": "具体套餐额度、地区资格与商用条款以官方入口为准。",
+    "sourceUrls": [],
+    "sourceLine": 1382
+  },
+  {
+    "toolId": "ai-udio",
+    "slug": "udio",
+    "name": "Udio",
+    "category": "语音音乐",
+    "provider": "Udio",
+    "officialUrl": "https://www.udio.com/",
+    "statusText": "研究候选；正式发布前核验官方入口及现行功能",
+    "summary": "AI音乐生成产品，适合研究音乐片段创作与后续编辑。 本指南整理入口、实际使用条件、研究方法、费用核对及常见问题。",
+    "useCases": "语音音乐",
+    "limitations": "具体套餐额度、地区资格与商用条款以官方入口为准。",
+    "sourceUrls": [],
+    "sourceLine": 1423
+  },
+  {
+    "toolId": "ai-notion-ai",
+    "slug": "notion-ai",
+    "name": "Notion AI",
+    "category": "办公翻译",
+    "provider": "Notion",
+    "officialUrl": "https://www.notion.com/",
+    "statusText": "研究候选；正式发布前核验官方入口及现行功能",
+    "summary": "知识工作空间中的AI能力，适合笔记、文档及授权工作区检索。 本指南整理入口、实际使用条件、研究方法、费用核对及常见问题。",
+    "useCases": "办公翻译",
+    "limitations": "具体套餐额度、地区资格与商用条款以官方入口为准。",
+    "sourceUrls": [],
+    "sourceLine": 1464
+  },
+  {
+    "toolId": "ai-gamma",
+    "slug": "gamma",
+    "name": "Gamma",
+    "category": "办公翻译",
+    "provider": "Gamma",
+    "officialUrl": "https://gamma.app/",
+    "statusText": "研究候选；正式发布前核验官方入口及现行功能",
+    "summary": "面向演示文稿与内容表达的AI创作工具。 本指南整理入口、实际使用条件、研究方法、费用核对及常见问题。",
+    "useCases": "办公翻译",
+    "limitations": "具体套餐额度、地区资格与商用条款以官方入口为准。",
+    "sourceUrls": [],
+    "sourceLine": 1505
+  },
+  {
+    "toolId": "ai-deepl",
+    "slug": "deepl",
+    "name": "DeepL",
+    "category": "办公翻译",
+    "provider": "DeepL",
+    "officialUrl": "https://www.deepl.com/",
+    "statusText": "研究候选；正式发布前核验官方入口及现行功能",
+    "summary": "机器翻译与写作辅助工具，适合多语言文档及术语管理研究。 本指南整理入口、实际使用条件、研究方法、费用核对及常见问题。",
+    "useCases": "办公翻译",
+    "limitations": "具体套餐额度、地区资格与商用条款以官方入口为准。",
+    "sourceUrls": [],
+    "sourceLine": 1546
+  },
+  {
+    "toolId": "ai-grammarly",
+    "slug": "grammarly",
+    "name": "Grammarly",
+    "category": "办公翻译",
+    "provider": "Grammarly（品牌主体待核验）",
+    "officialUrl": "https://www.grammarly.com/",
+    "statusText": "研究候选；正式发布前核验官方入口及现行功能",
+    "summary": "英语写作辅助与文本修订工具，关注语言、语气及写作工作流。 本指南整理入口、实际使用条件、研究方法、费用核对及常见问题。",
+    "useCases": "办公翻译",
+    "limitations": "具体套餐额度、地区资格与商用条款以官方入口为准。",
+    "sourceUrls": [],
+    "sourceLine": 1587
+  },
+  {
+    "toolId": "ai-ollama",
+    "slug": "ollama",
+    "name": "Ollama",
+    "category": "本地与自动化",
+    "provider": "Ollama",
+    "officialUrl": "https://ollama.com/",
+    "statusText": "有官方资料支持；实际账户及功能未测试",
+    "summary": "用于在本地环境运行兼容模型的工具，提供命令行等工作方式。 本指南整理入口、实际使用条件、研究方法、费用核对及常见问题。",
+    "useCases": "本地与自动化",
+    "limitations": "具体套餐额度、地区资格与商用条款以官方入口为准。",
+    "sourceUrls": [
+      "https://huggingface.co/docs/hub/en/ollama"
+    ],
+    "sourceLine": 1628
+  },
+  {
+    "toolId": "ai-lm-studio",
+    "slug": "lm-studio",
+    "name": "LM Studio",
+    "category": "本地与自动化",
+    "provider": "LM Studio",
+    "officialUrl": "https://lmstudio.ai/",
+    "statusText": "有官方资料支持；实际账户及功能未测试",
+    "summary": "桌面本地模型管理与推理工具，适合研究图形化使用。 本指南整理入口、实际使用条件、研究方法、费用核对及常见问题。",
+    "useCases": "本地与自动化",
+    "limitations": "具体套餐额度、地区资格与商用条款以官方入口为准。",
+    "sourceUrls": [
+      "https://huggingface.co/docs/hub/en/local-apps"
+    ],
+    "sourceLine": 1669
+  },
+  {
+    "toolId": "ai-hugging-face",
+    "slug": "hugging-face",
+    "name": "Hugging Face",
+    "category": "本地与自动化",
+    "provider": "Hugging Face",
+    "officialUrl": "https://huggingface.co/",
+    "statusText": "有官方资料支持；实际账户及功能未测试",
+    "summary": "模型、数据集及演示应用的协作平台，适合模型发现和许可证核查。 本指南整理入口、实际使用条件、研究方法、费用核对及常见问题。",
+    "useCases": "本地与自动化",
+    "limitations": "具体套餐额度、地区资格与商用条款以官方入口为准。",
+    "sourceUrls": [
+      "https://huggingface.co/docs/hub/en/local-apps"
+    ],
+    "sourceLine": 1710
+  },
+  {
+    "toolId": "ai-openrouter",
+    "slug": "openrouter",
+    "name": "OpenRouter",
+    "category": "本地与自动化",
+    "provider": "OpenRouter",
+    "officialUrl": "https://openrouter.ai/",
+    "statusText": "研究候选；正式发布前核验官方入口及现行功能",
+    "summary": "多模型API路由服务，可研究不同提供商、用量及费用口径。 本指南整理入口、实际使用条件、研究方法、费用核对及常见问题。",
+    "useCases": "本地与自动化",
+    "limitations": "具体套餐额度、地区资格与商用条款以官方入口为准。",
+    "sourceUrls": [],
+    "sourceLine": 1751
+  },
+  {
+    "toolId": "ai-dify",
+    "slug": "dify",
+    "name": "Dify",
+    "category": "本地与自动化",
+    "provider": "Dify",
+    "officialUrl": "https://dify.ai/",
+    "statusText": "研究候选；正式发布前核验官方入口及现行功能",
+    "summary": "用于构建LLM应用与工作流的平台，可研究知识库及模型连接。 本指南整理入口、实际使用条件、研究方法、费用核对及常见问题。",
+    "useCases": "本地与自动化",
+    "limitations": "具体套餐额度、地区资格与商用条款以官方入口为准。",
+    "sourceUrls": [],
+    "sourceLine": 1792
+  },
+  {
+    "toolId": "ai-n8n",
+    "slug": "n8n",
+    "name": "n8n",
+    "category": "本地与自动化",
+    "provider": "n8n",
+    "officialUrl": "https://n8n.io/",
+    "statusText": "研究候选；正式发布前核验官方入口及现行功能",
+    "summary": "工作流自动化工具，可将授权应用和AI服务连接起来。 本指南整理入口、实际使用条件、研究方法、费用核对及常见问题。",
+    "useCases": "本地与自动化",
+    "limitations": "具体套餐额度、地区资格与商用条款以官方入口为准。",
+    "sourceUrls": [],
+    "sourceLine": 1833
+  }
+]

@@ -1,0 +1,144 @@
+{
+  "generatedAt": "2026-12-19",
+  "sourceFilesCount": 9,
+  "sourceRegistry": [
+    {
+      "index": 1,
+      "fileName": "主推光速云品牌信息.txt",
+      "bytes": 4837,
+      "lines": 77,
+      "status": "ingested"
+    },
+    {
+      "index": 2,
+      "fileName": "推广机场品牌清单_SEO_GEO_AEO全品牌增强版_V2.2.txt",
+      "bytes": 397118,
+      "lines": 5120,
+      "status": "ingested"
+    },
+    {
+      "index": 3,
+      "fileName": "机场品牌图表样式.txt",
+      "bytes": 32798,
+      "lines": 281,
+      "status": "ingested"
+    },
+    {
+      "index": 4,
+      "fileName": "通用全站内容矩阵生产系统 V3.0.txt",
+      "bytes": 55200,
+      "lines": 452,
+      "status": "ingested"
+    },
+    {
+      "index": 5,
+      "fileName": "通用机场代理客户端大全与SEO_GEO_AEO知识库_V2.0.txt",
+      "bytes": 128894,
+      "lines": 1000,
+      "status": "ingested"
+    },
+    {
+      "index": 6,
+      "fileName": "通用免费资源分享大全与SEO_GEO_AEO知识库_V1.0.txt",
+      "bytes": 168556,
+      "lines": 1353,
+      "status": "ingested"
+    },
+    {
+      "index": 7,
+      "fileName": "通用AI工具大全与SEO_GEO_AEO知识库_V1.0.txt",
+      "bytes": 155625,
+      "lines": 1946,
+      "status": "ingested"
+    },
+    {
+      "index": 8,
+      "fileName": "通用AI短剧与AI漫剧制作大全及SEO_GEO_AEO知识库 V1.0.txt",
+      "bytes": 163678,
+      "lines": 1238,
+      "status": "ingested"
+    },
+    {
+      "index": 9,
+      "fileName": "八份知识资料融合补充指令 V2.0.txt",
+      "bytes": 9927,
+      "lines": 97,
+      "status": "ingested"
+    }
+  ],
+  "verifiedCounts": {
+    "brands": 34,
+    "commercialFeaturedBrands": 15,
+    "historicalArchiveBrands": 4,
+    "rawPriceRows": 231,
+    "matcherEligiblePlans": 122,
+    "brandCandidateKeywords": 816,
+    "brandFaqs": 204,
+    "clients": 28,
+    "aiTools": 45,
+    "freeResources": 48,
+    "shortDramaTools": 40,
+    "shortDramaCategories": 6,
+    "shortDramaKeywords": 480,
+    "shortDramaToolFaqs": 120,
+    "shortDramaTopicFaqs": 20,
+    "affiliateOutboundActive": 14,
+    "affiliateNeedsVerification": 16
+  },
+  "conflicts": [
+    {
+      "id": "conflict-gsy-plan-2",
+      "brandSlug": "guangsuyun",
+      "brandName": "光速云",
+      "topic": "光速云套餐档位口径差异：光速云·流光版",
+      "detail": "综合清单 V2.2 记载 光速云·流光版（月付 ¥34 / 268GB），但《主推光速云品牌信息.txt》专档未列出该档位。",
+      "resolution": "作为综合资料额外记录保留并明确标注“专档未列、当前在售待核实”，不自动纳入智能套餐匹配器计算。",
+      "sourceLines": "推广机场品牌清单_SEO_GEO_AEO全品牌增强版_V2.2.txt:L196 vs 主推光速云品牌信息.txt"
+    },
+    {
+      "id": "conflict-gsy-plan-3",
+      "brandSlug": "guangsuyun",
+      "brandName": "光速云",
+      "topic": "光速云套餐档位口径差异：光速云·量子版",
+      "detail": "综合清单 V2.2 记载 光速云·量子版（月付 ¥68 / 568GB），但《主推光速云品牌信息.txt》专档未列出该档位。",
+      "resolution": "作为综合资料额外记录保留并明确标注“专档未列、当前在售待核实”，不自动纳入智能套餐匹配器计算。",
+      "sourceLines": "推广机场品牌清单_SEO_GEO_AEO全品牌增强版_V2.2.txt:L197 vs 主推光速云品牌信息.txt"
+    },
+    {
+      "id": "conflict-gsy-plan-4",
+      "brandSlug": "guangsuyun",
+      "brandName": "光速云",
+      "topic": "光速云套餐档位口径差异：光速云·无界版",
+      "detail": "综合清单 V2.2 记载 光速云·无界版（月付 ¥138 / 900GB），但《主推光速云品牌信息.txt》专档未列出该档位。",
+      "resolution": "作为综合资料额外记录保留并明确标注“专档未列、当前在售待核实”，不自动纳入智能套餐匹配器计算。",
+      "sourceLines": "推广机场品牌清单_SEO_GEO_AEO全品牌增强版_V2.2.txt:L198 vs 主推光速云品牌信息.txt"
+    },
+    {
+      "id": "conflict-aff-kuaili",
+      "brandSlug": "kuaili",
+      "brandName": "快狸",
+      "topic": "推广入口候选冲突或格式异常",
+      "detail": "原始记录：https://work.kuailicloud.cc/#/?code=AiqyM8oG ; https://https://work.kuailicloud.cc/#/?code=AiqyM8oG",
+      "resolution": "保留全部原始文本供审计；2026-12-19 经用户人工确认唯一正常格式地址后，已启用该带披露合作入口（active_verified_single），忽略重复协议头笔误项。",
+      "sourceLines": "推广机场品牌清单_SEO_GEO_AEO全品牌增强版_V2.2.txt:L1807"
+    },
+    {
+      "id": "conflict-aff-firefly",
+      "brandSlug": "firefly",
+      "brandName": "Firefly",
+      "topic": "推广入口候选冲突或格式异常",
+      "detail": "原始记录：https://vip02.fireflyaff.com/#/?code=2n7VURre ; https://vip02.fireflyaff.com/#/?code=jTp9wSgZ",
+      "resolution": "保留全部原始文本供审计，前端暂不开放外链跳转，导向站内品牌档案与资料核对卡。",
+      "sourceLines": "推广机场品牌清单_SEO_GEO_AEO全品牌增强版_V2.2.txt:L2639"
+    },
+    {
+      "id": "conflict-aff-yunjiexian",
+      "brandSlug": "yunjiexian",
+      "brandName": "云界线",
+      "topic": "推广入口候选冲突或格式异常",
+      "detail": "原始记录：https://qwerty.yunjiexianaff.com/?code=aycnwNUi ; https://qwerty.yunjiexianaff.com/?code=HBaZ91c6",
+      "resolution": "保留全部原始文本供审计，前端暂不开放外链跳转，导向站内品牌档案与资料核对卡。",
+      "sourceLines": "推广机场品牌清单_SEO_GEO_AEO全品牌增强版_V2.2.txt:L3914"
+    }
+  ]
+}

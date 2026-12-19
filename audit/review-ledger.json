@@ -1,0 +1,1051 @@
+{
+  "generatedAt": "2026-12-19",
+  "totalPages": 104,
+  "totalBodyChars": 588728,
+  "totalFaqSchemaItems": 704,
+  "approvedCount": 0,
+  "needsHumanReviewCount": 104,
+  "note": "所有正文变更均重新计算 SHA-256 指纹并回到 needs_human_review；绝不伪造人工审核通过。",
+  "entries": [
+    {
+      "url": "/",
+      "title": "clash梯子云（CLASH TIZIY）｜选机场，先算清流量",
+      "charCount": 0,
+      "faqCount": 4,
+      "reviewStatus": "needs_human_review",
+      "reviewer": null,
+      "reviewedAt": null,
+      "contentSha256": "b9f26a4106bd51bd"
+    },
+    {
+      "url": "/about/",
+      "title": "关于 clash梯子云（CLASH TIZIY）｜独立中文网络消费研究平台",
+      "charCount": 384,
+      "faqCount": 0,
+      "reviewStatus": "needs_human_review",
+      "reviewer": null,
+      "reviewedAt": null,
+      "contentSha256": "4219a1c63e296e67"
+    },
+    {
+      "url": "/ai/",
+      "title": "AI 工具知识库（45 份实体档案与访问条件、流量及本地替代指南）｜clash梯子云",
+      "charCount": 7624,
+      "faqCount": 10,
+      "reviewStatus": "needs_human_review",
+      "reviewer": null,
+      "reviewedAt": null,
+      "contentSha256": "785f14f69ad1db30"
+    },
+    {
+      "url": "/ai/short-drama/",
+      "title": "AI 短剧与 AI 漫剧制作全流程手册：40 款工具、九步工作流与成本核算｜clash梯子云",
+      "charCount": 8529,
+      "faqCount": 10,
+      "reviewStatus": "needs_human_review",
+      "reviewer": null,
+      "reviewedAt": null,
+      "contentSha256": "98186739a8903398"
+    },
+    {
+      "url": "/brands/",
+      "title": "机场品牌数据库（34 家完整档案与商业/客观分类说明）｜clash梯子云",
+      "charCount": 8462,
+      "faqCount": 10,
+      "reviewStatus": "needs_human_review",
+      "reviewer": null,
+      "reviewedAt": null,
+      "contentSha256": "8127137745d7d446"
+    },
+    {
+      "url": "/brands/breezenet/",
+      "title": "微风网络机场深度评测（2026）：137元清风年付、信风长风总量包与07-19测速披露｜clash梯子云",
+      "charCount": 8426,
+      "faqCount": 8,
+      "reviewStatus": "needs_human_review",
+      "reviewer": null,
+      "reviewedAt": null,
+      "contentSha256": "c2db544742f0fae2"
+    },
+    {
+      "url": "/brands/civetnet/",
+      "title": "灵猫网络机场档案与套餐研究：85元年付、Small/Big与专属客户端｜clash梯子云",
+      "charCount": 2593,
+      "faqCount": 6,
+      "reviewStatus": "needs_human_review",
+      "reviewer": null,
+      "reviewedAt": null,
+      "contentSha256": "c3624623949cc634"
+    },
+    {
+      "url": "/brands/dalaoyun/",
+      "title": "大佬云机场档案深度核查（2026）：5.6元折合月价陷阱、60GB年付与透明证据声明｜clash梯子云",
+      "charCount": 7265,
+      "faqCount": 8,
+      "reviewStatus": "needs_human_review",
+      "reviewer": null,
+      "reviewedAt": null,
+      "contentSha256": "4f284e8e66ae42fd"
+    },
+    {
+      "url": "/brands/edgenova/",
+      "title": "边缘节点机场档案与套餐研究：历史极界套餐、限时月付与年付资料｜clash梯子云",
+      "charCount": 3341,
+      "faqCount": 6,
+      "reviewStatus": "needs_human_review",
+      "reviewer": null,
+      "reviewedAt": null,
+      "contentSha256": "1efe88819981a234"
+    },
+    {
+      "url": "/brands/ermaoyun/",
+      "title": "二猫云机场深度档案与套餐研究：89元60GB最低百元年付、20元月付与99元不限时三角决策模型｜clash梯子云",
+      "charCount": 7510,
+      "faqCount": 8,
+      "reviewStatus": "needs_human_review",
+      "reviewer": null,
+      "reviewedAt": null,
+      "contentSha256": "1ca30eedc12b33c3"
+    },
+    {
+      "url": "/brands/firefly/",
+      "title": "Firefly机场档案与套餐研究：96元年付、Lite系列与历史多周期产品｜clash梯子云",
+      "charCount": 4323,
+      "faqCount": 6,
+      "reviewStatus": "needs_human_review",
+      "reviewer": null,
+      "reviewedAt": null,
+      "contentSha256": "753b73a7eb349953"
+    },
+    {
+      "url": "/brands/flashleap/",
+      "title": "闪跃机场档案与套餐研究：24元150GB、96元年付与活动规则｜clash梯子云",
+      "charCount": 2555,
+      "faqCount": 6,
+      "reviewStatus": "needs_human_review",
+      "reviewer": null,
+      "reviewedAt": null,
+      "contentSha256": "a5e9a687d84b66aa"
+    },
+    {
+      "url": "/brands/flycat/",
+      "title": "飞猫云机场深度评测（2026）：专属客户端边界、84元学生版与680元1TB测算｜clash梯子云",
+      "charCount": 8808,
+      "faqCount": 8,
+      "reviewStatus": "needs_human_review",
+      "reviewer": null,
+      "reviewedAt": null,
+      "contentSha256": "20ef0687d5a09fa4"
+    },
+    {
+      "url": "/brands/globalcloud/",
+      "title": "全球云机场档案与套餐研究：Trojan/Shadowsocks、99元年付与多周期｜clash梯子云",
+      "charCount": 2976,
+      "faqCount": 6,
+      "reviewStatus": "needs_human_review",
+      "reviewer": null,
+      "reviewedAt": null,
+      "contentSha256": "a1bae068489893b6"
+    },
+    {
+      "url": "/brands/guangnianti/",
+      "title": "光年梯机场深度档案与套餐研究：18元110GB对比极连云多10GB值不值？IEPL、VLESS与2026测速快照解读｜clash梯子云",
+      "charCount": 7148,
+      "faqCount": 8,
+      "reviewStatus": "needs_human_review",
+      "reviewer": null,
+      "reviewedAt": null,
+      "contentSha256": "69693fc3d95725d9"
+    },
+    {
+      "url": "/brands/guangsuyun/",
+      "title": "光速云机场深度评测（2026）：99元年付、25元月付与147元总量包怎么选？",
+      "charCount": 15767,
+      "faqCount": 6,
+      "reviewStatus": "needs_human_review",
+      "reviewer": null,
+      "reviewedAt": null,
+      "contentSha256": "8c42d1882b8a78db"
+    },
+    {
+      "url": "/brands/huanqiuti/",
+      "title": "环球梯品牌研究（2026）：无 Hash 注册入口核验、HQ66 折扣边界与 5.6 元折合年付对照｜clash梯子云",
+      "charCount": 4837,
+      "faqCount": 8,
+      "reviewStatus": "needs_human_review",
+      "reviewer": null,
+      "reviewedAt": null,
+      "contentSha256": "cf5b904b14cdce1d"
+    },
+    {
+      "url": "/brands/invisible/",
+      "title": "隐形人机场深度档案与套餐研究：专属客户端、24元144GB与109元年付怎么选？｜clash梯子云",
+      "charCount": 8493,
+      "faqCount": 8,
+      "reviewStatus": "needs_human_review",
+      "reviewer": null,
+      "reviewedAt": null,
+      "contentSha256": "84ec7d5ffb04da55"
+    },
+    {
+      "url": "/brands/jilianyun/",
+      "title": "极连云机场深度评测（2026）：18元100GB月付、ji8888优惠码与光年梯同价对比｜clash梯子云",
+      "charCount": 4300,
+      "faqCount": 8,
+      "reviewStatus": "needs_human_review",
+      "reviewer": null,
+      "reviewedAt": null,
+      "contentSha256": "cc744967add4b9f6"
+    },
+    {
+      "url": "/brands/kexinyun/",
+      "title": "可信云机场档案与套餐研究：25元150GB、第三方客户端与中性证据｜clash梯子云",
+      "charCount": 1846,
+      "faqCount": 6,
+      "reviewStatus": "needs_human_review",
+      "reviewer": null,
+      "reviewedAt": null,
+      "contentSha256": "8425a85add483eb4"
+    },
+    {
+      "url": "/brands/kuaili/",
+      "title": "快狸机场档案与套餐研究：15元起五档月付、第三方订阅限制与9Gbps VLESS测速解读｜clash梯子云",
+      "charCount": 7038,
+      "faqCount": 8,
+      "reviewStatus": "needs_human_review",
+      "reviewer": null,
+      "reviewedAt": null,
+      "contentSha256": "96d00f1b394683ee"
+    },
+    {
+      "url": "/brands/lingdongcloud/",
+      "title": "灵动云机场档案与套餐研究：2026年8月历史多周期、流量包与测试摘要｜clash梯子云",
+      "charCount": 4171,
+      "faqCount": 6,
+      "reviewStatus": "needs_human_review",
+      "reviewer": null,
+      "reviewedAt": null,
+      "contentSha256": "86bed4494d0cfb53"
+    },
+    {
+      "url": "/brands/liulianyun/",
+      "title": "榴莲云兼容性自查研究（2026）：协议未明确、Shadowrocket 待核实与低预算年付试错指南｜clash梯子云",
+      "charCount": 3826,
+      "faqCount": 8,
+      "reviewStatus": "needs_human_review",
+      "reviewer": null,
+      "reviewedAt": null,
+      "contentSha256": "62fa089d1d7c7d54"
+    },
+    {
+      "url": "/brands/roxi/",
+      "title": "Roxi机场深度档案与套餐研究：VIP与SVIP双轨权益、季付折扣算术、多设备并发与免费档边界｜clash梯子云",
+      "charCount": 6865,
+      "faqCount": 8,
+      "reviewStatus": "needs_human_review",
+      "reviewer": null,
+      "reviewedAt": null,
+      "contentSha256": "2e07897d556b96ee"
+    },
+    {
+      "url": "/brands/shandianshu/",
+      "title": "闪电鼠优惠与折合价研究（2026）：sd88 与季付 7 折怎么算？为何不进首付匹配器？｜clash梯子云",
+      "charCount": 3418,
+      "faqCount": 8,
+      "reviewStatus": "needs_human_review",
+      "reviewer": null,
+      "reviewedAt": null,
+      "contentSha256": "4e9e8f8b277871ad"
+    },
+    {
+      "url": "/brands/shenxing/",
+      "title": "神行加速机场档案与套餐研究：14元年付折算、120GB与新客优惠｜clash梯子云",
+      "charCount": 1893,
+      "faqCount": 6,
+      "reviewStatus": "needs_human_review",
+      "reviewer": null,
+      "reviewedAt": null,
+      "contentSha256": "687e661a831032c1"
+    },
+    {
+      "url": "/brands/sogoyun/",
+      "title": "SOGO云机场档案与套餐研究：98元年付、九档产品与专属客户端｜clash梯子云",
+      "charCount": 2848,
+      "faqCount": 6,
+      "reviewStatus": "needs_human_review",
+      "reviewer": null,
+      "reviewedAt": null,
+      "contentSha256": "73ac2a3e6ba6a1a8"
+    },
+    {
+      "url": "/brands/speedworld/",
+      "title": "速界机场深度评测（2026）：25元150GB办公预算、VLESS协议与AI条件核查｜clash梯子云",
+      "charCount": 4430,
+      "faqCount": 8,
+      "reviewStatus": "needs_human_review",
+      "reviewer": null,
+      "reviewedAt": null,
+      "contentSha256": "a450dfb3b289622d"
+    },
+    {
+      "url": "/brands/tiziyun/",
+      "title": "梯子云机场档案与套餐研究：自研客户端与通用订阅双支持、60GB年付｜clash梯子云",
+      "charCount": 2068,
+      "faqCount": 6,
+      "reviewStatus": "needs_human_review",
+      "reviewer": null,
+      "reviewedAt": null,
+      "contentSha256": "f363d03242f90632"
+    },
+    {
+      "url": "/brands/twilight/",
+      "title": "暮光加速机场深度评测（2026）：9档套餐升档成本、109元年付与不限时单价拆解｜clash梯子云",
+      "charCount": 9555,
+      "faqCount": 8,
+      "reviewStatus": "needs_human_review",
+      "reviewer": null,
+      "reviewedAt": null,
+      "contentSha256": "271679f41d07cc8c"
+    },
+    {
+      "url": "/brands/u1s1/",
+      "title": "U1S1机场深度档案与套餐研究：20元120GB到1500GB边际成本、96元年付与2026测速快照解读｜clash梯子云",
+      "charCount": 7247,
+      "faqCount": 8,
+      "reviewStatus": "needs_human_review",
+      "reviewer": null,
+      "reviewedAt": null,
+      "contentSha256": "d1da3e01bf4d0352"
+    },
+    {
+      "url": "/brands/wavenet/",
+      "title": "浪网机场档案与套餐研究：历史商业2000G、多周期价格及缺失流量｜clash梯子云",
+      "charCount": 3915,
+      "faqCount": 6,
+      "reviewStatus": "needs_human_review",
+      "reviewer": null,
+      "reviewedAt": null,
+      "contentSha256": "3bf64af7a14d077a"
+    },
+    {
+      "url": "/brands/weitu/",
+      "title": "唯兔云机场深度档案与套餐研究：19.9元常规档、79.9元限量年付、永久包单价与2026测速快照解读｜clash梯子云",
+      "charCount": 7573,
+      "faqCount": 8,
+      "reviewStatus": "needs_human_review",
+      "reviewer": null,
+      "reviewedAt": null,
+      "contentSha256": "27877016980cc4a5"
+    },
+    {
+      "url": "/brands/worryfree/",
+      "title": "无忧链接机场档案与套餐研究：79元MINI、19元月付与专属客户端｜clash梯子云",
+      "charCount": 2693,
+      "faqCount": 6,
+      "reviewStatus": "needs_human_review",
+      "reviewer": null,
+      "reviewedAt": null,
+      "contentSha256": "83cc496fa7ef5206"
+    },
+    {
+      "url": "/brands/xiaoming-cloud/",
+      "title": "小明 Cloud机场档案与套餐研究：5元600GB与365天总流量｜clash梯子云",
+      "charCount": 2482,
+      "faqCount": 6,
+      "reviewStatus": "needs_human_review",
+      "reviewer": null,
+      "reviewedAt": null,
+      "contentSha256": "a67bce03fe8e5456"
+    },
+    {
+      "url": "/brands/xingdaomeng/",
+      "title": "星岛梦机场深度评测（2026）：9档套餐、96元年付与100至600元不限时怎么选？｜clash梯子云",
+      "charCount": 5707,
+      "faqCount": 8,
+      "reviewStatus": "needs_human_review",
+      "reviewer": null,
+      "reviewedAt": null,
+      "contentSha256": "84159a518dea51b3"
+    },
+    {
+      "url": "/brands/yifanyun/",
+      "title": "一翻云机场档案与套餐研究：三种协议、20元150GB与多档流量｜clash梯子云",
+      "charCount": 2817,
+      "faqCount": 6,
+      "reviewStatus": "needs_human_review",
+      "reviewer": null,
+      "reviewedAt": null,
+      "contentSha256": "990262f142c4bbe3"
+    },
+    {
+      "url": "/brands/yunjiexian/",
+      "title": "云界线机场档案与套餐研究：低价60GB年付与双入口资料｜clash梯子云",
+      "charCount": 1874,
+      "faqCount": 6,
+      "reviewStatus": "needs_human_review",
+      "reviewer": null,
+      "reviewedAt": null,
+      "contentSha256": "1f1ef05dc6d42595"
+    },
+    {
+      "url": "/brands/yuzoucloud/",
+      "title": "宇宙云机场档案与套餐研究：历史96元年付、节点资料与信息核查｜clash梯子云",
+      "charCount": 2046,
+      "faqCount": 6,
+      "reviewStatus": "needs_human_review",
+      "reviewer": null,
+      "reviewedAt": null,
+      "contentSha256": "7e850bc63ff54739"
+    },
+    {
+      "url": "/clients/",
+      "title": "机场代理客户端知识库（28 款归并软件、内核演进与六大平台选型）｜clash梯子云",
+      "charCount": 13978,
+      "faqCount": 10,
+      "reviewStatus": "needs_human_review",
+      "reviewer": null,
+      "reviewedAt": null,
+      "contentSha256": "3d10a04f576fa8d1"
+    },
+    {
+      "url": "/clients/android/",
+      "title": "Android 机场代理客户端完整实战指南（8 款收录、APK 架构、分应用与后台保活）｜clash梯子云",
+      "charCount": 8660,
+      "faqCount": 10,
+      "reviewStatus": "needs_human_review",
+      "reviewer": null,
+      "reviewedAt": null,
+      "contentSha256": "5790c62829dffd56"
+    },
+    {
+      "url": "/clients/clash-meta-for-android/",
+      "title": "Clash Meta for Android 下载与使用指南：Android规则配置、VPN权限及订阅｜clash梯子云",
+      "charCount": 1359,
+      "faqCount": 3,
+      "reviewStatus": "needs_human_review",
+      "reviewer": null,
+      "reviewedAt": null,
+      "contentSha256": "99265932875f415a"
+    },
+    {
+      "url": "/clients/clash-mi/",
+      "title": "Clash Mi 下载与使用指南：跨平台Mihomo与YAML配置｜clash梯子云",
+      "charCount": 1231,
+      "faqCount": 3,
+      "reviewStatus": "needs_human_review",
+      "reviewer": null,
+      "reviewedAt": null,
+      "contentSha256": "1d6f866154a2fb31"
+    },
+    {
+      "url": "/clients/clash-nyanpasu/",
+      "title": "Clash Nyanpasu 下载与使用指南：桌面配置增强、内核与迁移｜clash梯子云",
+      "charCount": 1279,
+      "faqCount": 3,
+      "reviewStatus": "needs_human_review",
+      "reviewer": null,
+      "reviewedAt": null,
+      "contentSha256": "0b343ecf48bd5869"
+    },
+    {
+      "url": "/clients/clash-party/",
+      "title": "Clash Party 下载与使用指南：项目更名、配置迁移及覆写｜clash梯子云",
+      "charCount": 1312,
+      "faqCount": 3,
+      "reviewStatus": "needs_human_review",
+      "reviewer": null,
+      "reviewedAt": null,
+      "contentSha256": "7799c9537423c060"
+    },
+    {
+      "url": "/clients/clash-verge-rev/",
+      "title": "Clash Verge Rev 下载与实战指南：Mihomo 内核、服务模式、YAML 覆写与故障排查｜clash梯子云",
+      "charCount": 8387,
+      "faqCount": 7,
+      "reviewStatus": "needs_human_review",
+      "reviewer": null,
+      "reviewedAt": null,
+      "contentSha256": "2a51d69f5e5af6cb"
+    },
+    {
+      "url": "/clients/flclash/",
+      "title": "FlClash 下载与使用教程：Flutter 跨平台、仓库迁移核验、移动端续航与 Clash 配置｜clash梯子云",
+      "charCount": 6545,
+      "faqCount": 7,
+      "reviewStatus": "needs_human_review",
+      "reviewer": null,
+      "reviewedAt": null,
+      "contentSha256": "d12d2e3f733ead57"
+    },
+    {
+      "url": "/clients/hiddify/",
+      "title": "Hiddify 下载与使用指南：跨平台多协议及配置导入｜clash梯子云",
+      "charCount": 1240,
+      "faqCount": 3,
+      "reviewStatus": "needs_human_review",
+      "reviewer": null,
+      "reviewedAt": null,
+      "contentSha256": "d43c1e9b919478cd"
+    },
+    {
+      "url": "/clients/homeproxy/",
+      "title": "HomeProxy 下载与使用指南：sing-box路由代理、固件与架构｜clash梯子云",
+      "charCount": 1306,
+      "faqCount": 3,
+      "reviewStatus": "needs_human_review",
+      "reviewer": null,
+      "reviewedAt": null,
+      "contentSha256": "1dcbda8dfc9a52b3"
+    },
+    {
+      "url": "/clients/ios/",
+      "title": "iOS / iPadOS 机场代理客户端完整实战指南（11 款收录、防共享账号与 50MB 内存优化）｜clash梯子云",
+      "charCount": 9083,
+      "faqCount": 10,
+      "reviewStatus": "needs_human_review",
+      "reviewer": null,
+      "reviewedAt": null,
+      "contentSha256": "30824b4249462b24"
+    },
+    {
+      "url": "/clients/karing/",
+      "title": "Karing 下载与使用指南：多订阅、路由规则与sing-box生态｜clash梯子云",
+      "charCount": 1270,
+      "faqCount": 3,
+      "reviewStatus": "needs_human_review",
+      "reviewer": null,
+      "reviewedAt": null,
+      "contentSha256": "4690c1c30fec65f7"
+    },
+    {
+      "url": "/clients/linux/",
+      "title": "Linux 机场代理客户端完整实战指南（10 款收录、打包格式、systemd 与透明代理权限）｜clash梯子云",
+      "charCount": 8794,
+      "faqCount": 10,
+      "reviewStatus": "needs_human_review",
+      "reviewer": null,
+      "reviewedAt": null,
+      "contentSha256": "926df8f0c1230991"
+    },
+    {
+      "url": "/clients/macos/",
+      "title": "macOS 机场代理客户端完整实战指南（11 款收录、Apple Silicon 选包与终端排障）｜clash梯子云",
+      "charCount": 9144,
+      "faqCount": 10,
+      "reviewStatus": "needs_human_review",
+      "reviewer": null,
+      "reviewedAt": null,
+      "contentSha256": "ec6f01ff198153f4"
+    },
+    {
+      "url": "/clients/nekobox-android/",
+      "title": "NekoBox for Android 下载与使用指南：历史客户端、维护归档及迁移｜clash梯子云",
+      "charCount": 1314,
+      "faqCount": 3,
+      "reviewStatus": "needs_human_review",
+      "reviewer": null,
+      "reviewedAt": null,
+      "contentSha256": "fbb0c057bc321da1"
+    },
+    {
+      "url": "/clients/nikki/",
+      "title": "Nikki 下载与使用指南：Mihomo透明代理与固件前置条件｜clash梯子云",
+      "charCount": 1256,
+      "faqCount": 3,
+      "reviewStatus": "needs_human_review",
+      "reviewer": null,
+      "reviewedAt": null,
+      "contentSha256": "f8f88714bcf4e270"
+    },
+    {
+      "url": "/clients/oneclick/",
+      "title": "OneClick 下载与使用指南：轻量客户端与软件身份辨别｜clash梯子云",
+      "charCount": 1337,
+      "faqCount": 3,
+      "reviewStatus": "needs_human_review",
+      "reviewer": null,
+      "reviewedAt": null,
+      "contentSha256": "06d509ef3924822b"
+    },
+    {
+      "url": "/clients/openclash/",
+      "title": "OpenClash 软路由实战指南：OpenWrt 内存与 firewall4 核查、Fake-IP/Redir-Host/TUN 与防流量偷跑｜clash梯子云",
+      "charCount": 7007,
+      "faqCount": 7,
+      "reviewStatus": "needs_human_review",
+      "reviewer": null,
+      "reviewedAt": null,
+      "contentSha256": "b1e552080b022307"
+    },
+    {
+      "url": "/clients/passwall2/",
+      "title": "PassWall2 下载与使用指南：LuCI、多核心及访问控制｜clash梯子云",
+      "charCount": 1263,
+      "faqCount": 3,
+      "reviewStatus": "needs_human_review",
+      "reviewer": null,
+      "reviewedAt": null,
+      "contentSha256": "768b606b3f4a4073"
+    },
+    {
+      "url": "/clients/platform/",
+      "title": "客户端兼容性查询工具与五层核验手册｜按系统、内核与机场订阅条件核对｜clash梯子云",
+      "charCount": 6131,
+      "faqCount": 8,
+      "reviewStatus": "needs_human_review",
+      "reviewer": null,
+      "reviewedAt": null,
+      "contentSha256": "34298c931ec99b59"
+    },
+    {
+      "url": "/clients/potatso/",
+      "title": "Potatso 下载与使用指南：协议兼容、产品变化及软件付费｜clash梯子云",
+      "charCount": 1274,
+      "faqCount": 3,
+      "reviewStatus": "needs_human_review",
+      "reviewer": null,
+      "reviewedAt": null,
+      "contentSha256": "82bd1fc001d16df6"
+    },
+    {
+      "url": "/clients/quantumult-x/",
+      "title": "Quantumult X 下载与使用指南：规则、请求重写、脚本与DNS｜clash梯子云",
+      "charCount": 1293,
+      "faqCount": 3,
+      "reviewStatus": "needs_human_review",
+      "reviewer": null,
+      "reviewedAt": null,
+      "contentSha256": "e657c53534c43f9d"
+    },
+    {
+      "url": "/clients/router/",
+      "title": "OpenWrt / 软路由机场代理客户端实战指南（5 款收录、硬件选型与流量防爆手册）｜clash梯子云",
+      "charCount": 8877,
+      "faqCount": 10,
+      "reviewStatus": "needs_human_review",
+      "reviewer": null,
+      "reviewedAt": null,
+      "contentSha256": "2012754be94f0772"
+    },
+    {
+      "url": "/clients/shadowrocket/",
+      "title": "Shadowrocket（小火箭）iOS 使用指南：购买防坑、50MB 内存优化、按需连接与分流配置｜clash梯子云",
+      "charCount": 6353,
+      "faqCount": 7,
+      "reviewStatus": "needs_human_review",
+      "reviewer": null,
+      "reviewedAt": null,
+      "contentSha256": "4294f4bec4d2a7e5"
+    },
+    {
+      "url": "/clients/sing-box-android/",
+      "title": "sing-box for Android 下载与使用指南：官方图形客户端与原生配置｜clash梯子云",
+      "charCount": 1279,
+      "faqCount": 3,
+      "reviewStatus": "needs_human_review",
+      "reviewer": null,
+      "reviewedAt": null,
+      "contentSha256": "b72c022a9024d84c"
+    },
+    {
+      "url": "/clients/sing-box-desktop/",
+      "title": "sing-box for Desktop 下载与使用指南：官方桌面客户端与核心程序区分｜clash梯子云",
+      "charCount": 1324,
+      "faqCount": 3,
+      "reviewStatus": "needs_human_review",
+      "reviewer": null,
+      "reviewedAt": null,
+      "contentSha256": "c75533ddfe0d8f36"
+    },
+    {
+      "url": "/clients/sing-box-ios/",
+      "title": "sing-box for iOS（SFI）使用指南：JSON 架构解析、.srs 二进制规则集与 50MB 内存优势｜clash梯子云",
+      "charCount": 7360,
+      "faqCount": 7,
+      "reviewStatus": "needs_human_review",
+      "reviewer": null,
+      "reviewedAt": null,
+      "contentSha256": "030f92372cafbf89"
+    },
+    {
+      "url": "/clients/sing-box-macos/",
+      "title": "sing-box for macOS（SFM）桌面部署指南：独立 DMG vs 商店版、系统扩展与终端 Docker 联动｜clash梯子云",
+      "charCount": 6539,
+      "faqCount": 7,
+      "reviewStatus": "needs_human_review",
+      "reviewer": null,
+      "reviewedAt": null,
+      "contentSha256": "43bc4f5d0d1dc170"
+    },
+    {
+      "url": "/clients/stash/",
+      "title": "Stash iOS 使用指南：Clash YAML 策略组、Rule-Providers 内存优化与 Apple TV 核查｜clash梯子云",
+      "charCount": 6570,
+      "faqCount": 7,
+      "reviewStatus": "needs_human_review",
+      "reviewer": null,
+      "reviewedAt": null,
+      "contentSha256": "f03eee203ed15230"
+    },
+    {
+      "url": "/clients/streisand/",
+      "title": "Streisand 下载与使用指南：多协议节点及Apple端版本条件｜clash梯子云",
+      "charCount": 1294,
+      "faqCount": 3,
+      "reviewStatus": "needs_human_review",
+      "reviewer": null,
+      "reviewedAt": null,
+      "contentSha256": "0ca5ae54b88c0846"
+    },
+    {
+      "url": "/clients/surge-ios/",
+      "title": "Surge 5 下载与使用指南：移动端网络诊断、规则与授权｜clash梯子云",
+      "charCount": 1218,
+      "faqCount": 3,
+      "reviewStatus": "needs_human_review",
+      "reviewer": null,
+      "reviewedAt": null,
+      "contentSha256": "6af0b63079685456"
+    },
+    {
+      "url": "/clients/surge-mac/",
+      "title": "Surge Mac 下载与使用指南：桌面网络调试、授权及版本迁移｜clash梯子云",
+      "charCount": 1232,
+      "faqCount": 3,
+      "reviewStatus": "needs_human_review",
+      "reviewer": null,
+      "reviewedAt": null,
+      "contentSha256": "24306ac80e390e9b"
+    },
+    {
+      "url": "/clients/v2raya/",
+      "title": "v2rayA 下载与使用指南：Web管理、Linux主机及透明代理｜clash梯子云",
+      "charCount": 1284,
+      "faqCount": 3,
+      "reviewStatus": "needs_human_review",
+      "reviewer": null,
+      "reviewedAt": null,
+      "contentSha256": "8dd8711f7399a2e7"
+    },
+    {
+      "url": "/clients/v2rayn/",
+      "title": "v2rayN 下载与实战指南：Xray/sing-box 多核心切换、Base64 订阅导入与 10808 终端代理配置｜clash梯子云",
+      "charCount": 7163,
+      "faqCount": 7,
+      "reviewStatus": "needs_human_review",
+      "reviewer": null,
+      "reviewedAt": null,
+      "contentSha256": "ff87b20fbe48202f"
+    },
+    {
+      "url": "/clients/v2rayng/",
+      "title": "v2rayNG 安卓使用指南：arm64-v8a 正版核验、分应用代理白名单、国产 ROM 保活与路由预设｜clash梯子云",
+      "charCount": 6408,
+      "faqCount": 7,
+      "reviewStatus": "needs_human_review",
+      "reviewer": null,
+      "reviewedAt": null,
+      "contentSha256": "26a28a4ca3a55b2e"
+    },
+    {
+      "url": "/clients/windows/",
+      "title": "Windows 机场代理客户端完整实战指南（10 款收录、TUN 模式与终端配置）｜clash梯子云",
+      "charCount": 10751,
+      "faqCount": 10,
+      "reviewStatus": "needs_human_review",
+      "reviewer": null,
+      "reviewedAt": null,
+      "contentSha256": "49599556284cb2d0"
+    },
+    {
+      "url": "/contact/",
+      "title": "联系站长与资料纠错入口｜clash梯子云",
+      "charCount": 203,
+      "faqCount": 0,
+      "reviewStatus": "needs_human_review",
+      "reviewer": null,
+      "reviewedAt": null,
+      "contentSha256": "37dfbf6dab2d0327"
+    },
+    {
+      "url": "/disclosure/",
+      "title": "商业推广关系与联盟链接披露｜clash梯子云",
+      "charCount": 323,
+      "faqCount": 0,
+      "reviewStatus": "needs_human_review",
+      "reviewer": null,
+      "reviewedAt": null,
+      "contentSha256": "65e8b779f8e00f78"
+    },
+    {
+      "url": "/editorial-policy/",
+      "title": "编辑规范、数据真实性与纠错机制｜clash梯子云",
+      "charCount": 305,
+      "faqCount": 0,
+      "reviewStatus": "needs_human_review",
+      "reviewer": null,
+      "reviewedAt": null,
+      "contentSha256": "b7afa46040800461"
+    },
+    {
+      "url": "/guide/",
+      "title": "Clash 订阅与机场使用指南总览：4 类用户学习路径与 20 项核心术语｜clash梯子云",
+      "charCount": 11110,
+      "faqCount": 10,
+      "reviewStatus": "needs_human_review",
+      "reviewer": null,
+      "reviewedAt": null,
+      "contentSha256": "c5d94090870b904e"
+    },
+    {
+      "url": "/guide/diagnose/",
+      "title": "Clash 与代理客户端故障诊断助手（11 类交互决策树 + 5 层排障现场手册）｜clash梯子云",
+      "charCount": 7598,
+      "faqCount": 10,
+      "reviewStatus": "needs_human_review",
+      "reviewer": null,
+      "reviewedAt": null,
+      "contentSha256": "99e63d477166505c"
+    },
+    {
+      "url": "/guide/media/",
+      "title": "AI 办公（ChatGPT/Claude/Gemini/Cursor）与流媒体（Netflix/YouTube/Disney+/TikTok）网络条件研究｜clash梯子云",
+      "charCount": 8242,
+      "faqCount": 10,
+      "reviewStatus": "needs_human_review",
+      "reviewer": null,
+      "reviewedAt": null,
+      "contentSha256": "82866f06a247851d"
+    },
+    {
+      "url": "/guide/network/",
+      "title": "机场网络技术与协议百科：5 层架构解耦、IEPL/IPLC、VLESS、IP 属性与倍率全解｜clash梯子云",
+      "charCount": 9024,
+      "faqCount": 10,
+      "reviewStatus": "needs_human_review",
+      "reviewer": null,
+      "reviewedAt": null,
+      "contentSha256": "ecf05891dc198484"
+    },
+    {
+      "url": "/guide/risk/",
+      "title": "机场消费风险、预付资金控制、虚假测速识别与账号安全核查清单｜clash梯子云",
+      "charCount": 8003,
+      "faqCount": 10,
+      "reviewStatus": "needs_human_review",
+      "reviewer": null,
+      "reviewedAt": null,
+      "contentSha256": "b5977f1e44b7a712"
+    },
+    {
+      "url": "/guide/start/",
+      "title": "新手第一次买 Clash 机场订阅必读：7 步防踩坑流程与 6 大营销幻觉拆解｜clash梯子云",
+      "charCount": 9476,
+      "faqCount": 10,
+      "reviewStatus": "needs_human_review",
+      "reviewer": null,
+      "reviewedAt": null,
+      "contentSha256": "94660b4cc3f9ac74"
+    },
+    {
+      "url": "/guide/subscription/",
+      "title": "Clash 订阅格式、规则分流与配置安全完全指南（含安全覆写模板）｜clash梯子云",
+      "charCount": 11111,
+      "faqCount": 10,
+      "reviewStatus": "needs_human_review",
+      "reviewer": null,
+      "reviewedAt": null,
+      "contentSha256": "db7d30f173521cac"
+    },
+    {
+      "url": "/lab/",
+      "title": "数据研究实验室｜百元年付、实测证据库、历史价格与核验方法",
+      "charCount": 10229,
+      "faqCount": 10,
+      "reviewStatus": "needs_human_review",
+      "reviewer": null,
+      "reviewedAt": null,
+      "contentSha256": "872e5fd526af822d"
+    },
+    {
+      "url": "/lab/annual/",
+      "title": "100 元以内年付机场研究：为什么 60GB 与 61GB 会彻底改变选购结果？",
+      "charCount": 10389,
+      "faqCount": 10,
+      "reviewStatus": "needs_human_review",
+      "reviewer": null,
+      "reviewedAt": null,
+      "contentSha256": "e3566cf73ea87b2e"
+    },
+    {
+      "url": "/lab/evidence/",
+      "title": "实测证据库（24 张节点测速与流媒体/AI 解锁原始快照）｜clash梯子云",
+      "charCount": 11190,
+      "faqCount": 10,
+      "reviewStatus": "needs_human_review",
+      "reviewer": null,
+      "reviewedAt": null,
+      "contentSha256": "51550e719cffacc8"
+    },
+    {
+      "url": "/lab/history/",
+      "title": "历史性能文字记录归档与边界说明｜clash梯子云",
+      "charCount": 8854,
+      "faqCount": 10,
+      "reviewStatus": "needs_human_review",
+      "reviewer": null,
+      "reviewedAt": null,
+      "contentSha256": "82516c0f5d289555"
+    },
+    {
+      "url": "/lab/method/",
+      "title": "研究方法、事实状态分类与计算口径说明｜clash梯子云",
+      "charCount": 8543,
+      "faqCount": 10,
+      "reviewStatus": "needs_human_review",
+      "reviewer": null,
+      "reviewedAt": null,
+      "contentSha256": "f49f2ba54a64512e"
+    },
+    {
+      "url": "/lab/prices/",
+      "title": "历史价格快照机制与原始资料冲突台账｜clash梯子云",
+      "charCount": 8753,
+      "faqCount": 10,
+      "reviewStatus": "needs_human_review",
+      "reviewer": null,
+      "reviewedAt": null,
+      "contentSha256": "cd658c5301f35294"
+    },
+    {
+      "url": "/map/",
+      "title": "HTML 网站地图（全站 104 个规范页面索引）｜clash梯子云",
+      "charCount": 4446,
+      "faqCount": 0,
+      "reviewStatus": "needs_human_review",
+      "reviewer": null,
+      "reviewedAt": null,
+      "contentSha256": "c94eed90fa889862"
+    },
+    {
+      "url": "/plans/",
+      "title": "机场套餐价格数据库与客观排行榜（231 条原始记录）｜clash梯子云",
+      "charCount": 9494,
+      "faqCount": 10,
+      "reviewStatus": "needs_human_review",
+      "reviewer": null,
+      "reviewedAt": null,
+      "contentSha256": "f377d1c958cffb39"
+    },
+    {
+      "url": "/plans/budget/",
+      "title": "100 元以内预算怎么选机场？百元年付 11 档与低价月付对照手册｜clash梯子云",
+      "charCount": 9401,
+      "faqCount": 10,
+      "reviewStatus": "needs_human_review",
+      "reviewer": null,
+      "reviewedAt": null,
+      "contentSha256": "24158c6922b6c952"
+    },
+    {
+      "url": "/plans/compare/",
+      "title": "机场品牌横向比较工具｜2–4 家套餐、协议与限制并排对照",
+      "charCount": 7126,
+      "faqCount": 8,
+      "reviewStatus": "needs_human_review",
+      "reviewer": null,
+      "reviewedAt": null,
+      "contentSha256": "34642122cfe1b367"
+    },
+    {
+      "url": "/plans/cycles/",
+      "title": "月付、年付与一次性流量包消费研究｜临界点与寿命计算器",
+      "charCount": 8316,
+      "faqCount": 10,
+      "reviewStatus": "needs_human_review",
+      "reviewer": null,
+      "reviewedAt": null,
+      "contentSha256": "3936a0df2d2a8de1"
+    },
+    {
+      "url": "/plans/high-traffic/",
+      "title": "大流量与多设备机场套餐对比指南（单月 ≥200GB 全库 57 档）｜clash梯子云",
+      "charCount": 11579,
+      "faqCount": 10,
+      "reviewStatus": "needs_human_review",
+      "reviewer": null,
+      "reviewedAt": null,
+      "contentSha256": "b88b86ed280968eb"
+    },
+    {
+      "url": "/plans/lifetime/",
+      "title": "一次性不限时流量套餐全库对比与寿命核算指南（按单 GB 成本排序）｜clash梯子云",
+      "charCount": 12511,
+      "faqCount": 10,
+      "reviewStatus": "needs_human_review",
+      "reviewer": null,
+      "reviewedAt": null,
+      "contentSha256": "1a5b31853ed65dba"
+    },
+    {
+      "url": "/plans/match/",
+      "title": "智能套餐匹配器｜按月均与峰值流量、首付预算客观筛选机场套餐",
+      "charCount": 6837,
+      "faqCount": 8,
+      "reviewStatus": "needs_human_review",
+      "reviewer": null,
+      "reviewedAt": null,
+      "contentSha256": "7dca1067420dfe53"
+    },
+    {
+      "url": "/plans/monthly/",
+      "title": "月付机场套餐对比（68 档现行可比实付全表与选购指南）｜clash梯子云",
+      "charCount": 11502,
+      "faqCount": 10,
+      "reviewStatus": "needs_human_review",
+      "reviewer": null,
+      "reviewedAt": null,
+      "contentSha256": "960c93a8bf0735e1"
+    },
+    {
+      "url": "/plans/usage/",
+      "title": "机场流量计算器｜按视频时长、AI办公与多设备估算每月流量",
+      "charCount": 7072,
+      "faqCount": 8,
+      "reviewStatus": "needs_human_review",
+      "reviewer": null,
+      "reviewedAt": null,
+      "contentSha256": "44031543859d65c1"
+    },
+    {
+      "url": "/plans/yearly/",
+      "title": "年付机场套餐对比（19 档现行可比实付全表与 60GB/70GB 悬崖研究）｜clash梯子云",
+      "charCount": 9174,
+      "faqCount": 10,
+      "reviewStatus": "needs_human_review",
+      "reviewer": null,
+      "reviewedAt": null,
+      "contentSha256": "cd084027aef67b33"
+    },
+    {
+      "url": "/privacy/",
+      "title": "隐私说明与免责声明｜clash梯子云",
+      "charCount": 257,
+      "faqCount": 0,
+      "reviewStatus": "needs_human_review",
+      "reviewer": null,
+      "reviewedAt": null,
+      "contentSha256": "084a0398a3434f7e"
+    },
+    {
+      "url": "/resources/",
+      "title": "免费资源与开源实用工具库（48 份合法资源与安全使用手册）｜clash梯子云",
+      "charCount": 7892,
+      "faqCount": 10,
+      "reviewStatus": "needs_human_review",
+      "reviewer": null,
+      "reviewedAt": null,
+      "contentSha256": "a22c458e00b9cd3e"
+    }
+  ]
+}

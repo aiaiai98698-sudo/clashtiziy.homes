@@ -1,0 +1,735 @@
+{
+  "generatedAt": "2026-12-19",
+  "indexableMode": true,
+  "total": 104,
+  "urls": [
+    {
+      "url": "https://clashtiziy.homes/",
+      "lastmod": "2026-12-19",
+      "title": "clash梯子云（CLASH TIZIY）｜选机场，先算清流量",
+      "description": "对比 34 家机场的 231 条原始套餐记录、付款周期与 28 款 Clash 客户端支持。提供智能套餐匹配器、流量计算器、品牌横向对比与 24 张实测证据图，帮中文用户看懂真实成本后再决定。",
+      "indexable": true
+    },
+    {
+      "url": "https://clashtiziy.homes/about/",
+      "lastmod": "2026-12-19",
+      "title": "关于 clash梯子云（CLASH TIZIY）｜独立中文网络消费研究平台",
+      "description": "了解 clash梯子云（clashtiziy.homes）的定位、独立研究原则、品牌防混淆声明与三大协同内容体系。",
+      "indexable": true
+    },
+    {
+      "url": "https://clashtiziy.homes/ai/",
+      "lastmod": "2026-12-19",
+      "title": "AI 工具知识库（45 份实体档案与访问条件、流量及本地替代指南）｜clash梯子云",
+      "description": "结构化整理 45 份 AI 工具档案，覆盖对话助手、编程开发、搜索研究、办公翻译、图像/视频/音频生成与本地自动化 8 大分类，拆解官方资格、支付门槛、网络流量与 Ollama 本地替代。",
+      "indexable": true
+    },
+    {
+      "url": "https://clashtiziy.homes/ai/short-drama/",
+      "lastmod": "2026-12-19",
+      "title": "AI 短剧与 AI 漫剧制作全流程手册：40 款工具、九步工作流与成本核算｜clash梯子云",
+      "description": "完整归档 40 款 AI 短剧与漫剧制作工具（6 大环节与跨库实体去重）、九步交付与返工控制工作流、角色一致性工程、3 档单集假设计算预算及版权合规清单。",
+      "indexable": true
+    },
+    {
+      "url": "https://clashtiziy.homes/brands/",
+      "lastmod": "2026-12-19",
+      "title": "机场品牌数据库（34 家完整档案与商业/客观分类说明）｜clash梯子云",
+      "description": "完整收录 34 家机场品牌档案与 231 条原始套餐记录，清晰区分 15 家商业展示序、15 家常规收录与 4 家历史档案，系统解析定价结构、协议、客户端开放度与 2026 实测快照。",
+      "indexable": true
+    },
+    {
+      "url": "https://clashtiziy.homes/brands/breezenet/",
+      "lastmod": "2026-12-19",
+      "title": "微风网络机场深度评测（2026）：137元清风年付、信风长风总量包与07-19测速披露｜clash梯子云",
+      "description": "基于微风网络 6 档详细价格表与 2026-07-19 批次外 50 节点 VLESS 实测快照，完整拆解 137 元 100GB 清风年付临界点、信风 200 元与长风 370 元一次性对比，并如实披露台湾 02 0.00B 与日本 05 8.00KB/s 异常。",
+      "indexable": true
+    },
+    {
+      "url": "https://clashtiziy.homes/brands/civetnet/",
+      "lastmod": "2026-12-19",
+      "title": "灵猫网络机场档案与套餐研究：85元年付、Small/Big与专属客户端｜clash梯子云",
+      "description": "灵猫网络原始套餐价格（共6条记录）、付款周期、协议与客户端支持条件研究：重点拆解85元年付、Small/Big与专属客户端与消费决策边界。",
+      "indexable": true
+    },
+    {
+      "url": "https://clashtiziy.homes/brands/dalaoyun/",
+      "lastmod": "2026-12-19",
+      "title": "大佬云机场档案深度核查（2026）：5.6元折合月价陷阱、60GB年付与透明证据声明｜clash梯子云",
+      "description": "深度拆解大佬云“年付折合约 5.6 元/月 60GB”背后的真实实付核查陷阱、季付 7 折优惠码 dly888 反推模型、无实测图时的透明证据声明，以及与同批低预算 60GB 年付品牌的客观对照。",
+      "indexable": true
+    },
+    {
+      "url": "https://clashtiziy.homes/brands/edgenova/",
+      "lastmod": "2026-12-19",
+      "title": "边缘节点机场档案与套餐研究：历史极界套餐、限时月付与年付资料｜clash梯子云",
+      "description": "边缘节点原始套餐价格（共18条记录）、付款周期、协议与客户端支持条件研究：重点拆解历史极界套餐、限时月付与年付资料与消费决策边界。",
+      "indexable": true
+    },
+    {
+      "url": "https://clashtiziy.homes/brands/ermaoyun/",
+      "lastmod": "2026-12-19",
+      "title": "二猫云机场深度档案与套餐研究：89元60GB最低百元年付、20元月付与99元不限时三角决策模型｜clash梯子云",
+      "description": "基于二猫云 6 条原始套餐记录（20–160元四档月付、89元60GB年付小包、99元100GB不限时）与 2026-08-11 测速图，拆解全库 60GB 最低年付优势、月付边际倒挂与定制客户端边界。",
+      "indexable": true
+    },
+    {
+      "url": "https://clashtiziy.homes/brands/firefly/",
+      "lastmod": "2026-12-19",
+      "title": "Firefly机场档案与套餐研究：96元年付、Lite系列与历史多周期产品｜clash梯子云",
+      "description": "Firefly原始套餐价格（共26条记录）、付款周期、协议与客户端支持条件研究：重点拆解96元年付、Lite系列与历史多周期产品与消费决策边界。",
+      "indexable": true
+    },
+    {
+      "url": "https://clashtiziy.homes/brands/flashleap/",
+      "lastmod": "2026-12-19",
+      "title": "闪跃机场档案与套餐研究：24元150GB、96元年付与活动规则｜clash梯子云",
+      "description": "闪跃原始套餐价格（共5条记录）、付款周期、协议与客户端支持条件研究：重点拆解24元150GB、96元年付与活动规则与消费决策边界。",
+      "indexable": true
+    },
+    {
+      "url": "https://clashtiziy.homes/brands/flycat/",
+      "lastmod": "2026-12-19",
+      "title": "飞猫云机场深度评测（2026）：专属客户端边界、84元学生版与680元1TB测算｜clash梯子云",
+      "description": "基于飞猫云 7 条原始套餐记录与 2026-08-11 节点测速快照，深度解析专属客户端与 Clash 兼容边界、84 元 50GB 学生版身份排除逻辑、680 元 1TB 不限时包回本风险与同类客户端品牌对比。",
+      "indexable": true
+    },
+    {
+      "url": "https://clashtiziy.homes/brands/globalcloud/",
+      "lastmod": "2026-12-19",
+      "title": "全球云机场档案与套餐研究：Trojan/Shadowsocks、99元年付与多周期｜clash梯子云",
+      "description": "全球云原始套餐价格（共9条记录）、付款周期、协议与客户端支持条件研究：重点拆解Trojan/Shadowsocks、99元年付与多周期与消费决策边界。",
+      "indexable": true
+    },
+    {
+      "url": "https://clashtiziy.homes/brands/guangnianti/",
+      "lastmod": "2026-12-19",
+      "title": "光年梯机场深度档案与套餐研究：18元110GB对比极连云多10GB值不值？IEPL、VLESS与2026测速快照解读｜clash梯子云",
+      "description": "聚焦光年梯已知 18 元/月 110GB 档位与 2026-08-11 测速快照，定量拆解对比极连云 18 元 100GB 多出 10GB 的真实消费价值、文字 VLESS 与快照 Shadowsocks 协议差异及缺失完整价表的核查指南。",
+      "indexable": true
+    },
+    {
+      "url": "https://clashtiziy.homes/brands/guangsuyun/",
+      "lastmod": "2026-12-19",
+      "title": "光速云机场深度评测（2026）：99元年付、25元月付与147元总量包怎么选？",
+      "description": "基于光速云专档 4 档套餐、V2.2 额外 3 档口径核查、6 组假设计算案例与 2026-08-19 三网 5 张测速解锁原图，全面拆解光速云真实首付、流量边界、Clash 兼容性、优惠码 AMM 与购买风险。",
+      "indexable": true
+    },
+    {
+      "url": "https://clashtiziy.homes/brands/huanqiuti/",
+      "lastmod": "2026-12-19",
+      "title": "环球梯品牌研究（2026）：无 Hash 注册入口核验、HQ66 折扣边界与 5.6 元折合年付对照｜clash梯子云",
+      "description": "深度核查环球梯（品牌库 #30）的原始资料特征：为什么记录中的“约 5.6 元/月”无法反推实际年付总价、无 Hash 注册地址如何原样核验、HQ66 与季付以上 7 折条款边界，以及与实付明标百元年付档的客观对照。",
+      "indexable": true
+    },
+    {
+      "url": "https://clashtiziy.homes/brands/invisible/",
+      "lastmod": "2026-12-19",
+      "title": "隐形人机场深度档案与套餐研究：专属客户端、24元144GB与109元年付怎么选？｜clash梯子云",
+      "description": "基于隐形人 9 条原始套餐记录（24元144GB月付、109元80GB年付、229–1199元一次性包及680元定制版），拆解专属客户端限制、旧100GB口径冲突、增量单价与多组假设计算模型。",
+      "indexable": true
+    },
+    {
+      "url": "https://clashtiziy.homes/brands/jilianyun/",
+      "lastmod": "2026-12-19",
+      "title": "极连云机场深度评测（2026）：18元100GB月付、ji8888优惠码与光年梯同价对比｜clash梯子云",
+      "description": "基于品牌清单 V2.2 第 944–1070 行资料与 2026-08-11 晚间 22:46 实测快照，客观分析极连云 18 元 100GB 月付定位、完整价格表缺失边界、与光年梯 18 元 110GB 的真实差异及多设备消耗模型。",
+      "indexable": true
+    },
+    {
+      "url": "https://clashtiziy.homes/brands/kexinyun/",
+      "lastmod": "2026-12-19",
+      "title": "可信云机场档案与套餐研究：25元150GB、第三方客户端与中性证据｜clash梯子云",
+      "description": "可信云原始套餐价格（共0条记录）、付款周期、协议与客户端支持条件研究：重点拆解25元150GB、第三方客户端与中性证据与消费决策边界。",
+      "indexable": true
+    },
+    {
+      "url": "https://clashtiziy.homes/brands/kuaili/",
+      "lastmod": "2026-12-19",
+      "title": "快狸机场档案与套餐研究：15元起五档月付、第三方订阅限制与9Gbps VLESS测速解读｜clash梯子云",
+      "description": "基于快狸 6 条原始套餐记录（15–180元五档月付与被排除的120元30GB年付）、2026-08-11 9Gbps VLESS 测速快照与外链合规审计说明，深度拆解甜点档、订阅限制与周期口径风险。",
+      "indexable": true
+    },
+    {
+      "url": "https://clashtiziy.homes/brands/lingdongcloud/",
+      "lastmod": "2026-12-19",
+      "title": "灵动云机场档案与套餐研究：2026年8月历史多周期、流量包与测试摘要｜clash梯子云",
+      "description": "灵动云原始套餐价格（共29条记录）、付款周期、协议与客户端支持条件研究：重点拆解2026年8月历史多周期、流量包与测试摘要与消费决策边界。",
+      "indexable": true
+    },
+    {
+      "url": "https://clashtiziy.homes/brands/liulianyun/",
+      "lastmod": "2026-12-19",
+      "title": "榴莲云兼容性自查研究（2026）：协议未明确、Shadowrocket 待核实与低预算年付试错指南｜clash梯子云",
+      "description": "围绕榴莲云（品牌库 #28）原始资料中“协议未统一提供、具体第三方客户端未给、折合 5.6 元总价未知”的特征，提供一份可直接照做的协议识别与客户端兼容性自查 SOP，严禁跨品牌臆测 VLESS。",
+      "indexable": true
+    },
+    {
+      "url": "https://clashtiziy.homes/brands/roxi/",
+      "lastmod": "2026-12-19",
+      "title": "Roxi机场深度档案与套餐研究：VIP与SVIP双轨权益、季付折扣算术、多设备并发与免费档边界｜clash梯子云",
+      "description": "基于 Roxi 6 条原始套餐记录（VIP 18.75/51/180元 300GB、SVIP 37.50/95.62/360元 800GB）与免费档资料，精确拆解季付 85 折甜点、3台 vs 5台并发权益及客户端未知风险。",
+      "indexable": true
+    },
+    {
+      "url": "https://clashtiziy.homes/brands/shandianshu/",
+      "lastmod": "2026-12-19",
+      "title": "闪电鼠优惠与折合价研究（2026）：sd88 与季付 7 折怎么算？为何不进首付匹配器？｜clash梯子云",
+      "description": "深度拆解闪电鼠（品牌库 #26）原始资料中的季付及以上 7 折规则、sd88 优惠码核实边界、假设计算季付 vs 年付风险账本，以及为什么仅提供折合价的记录必须被首付筛选工具排除。",
+      "indexable": true
+    },
+    {
+      "url": "https://clashtiziy.homes/brands/shenxing/",
+      "lastmod": "2026-12-19",
+      "title": "神行加速机场档案与套餐研究：14元年付折算、120GB与新客优惠｜clash梯子云",
+      "description": "神行加速原始套餐价格（共0条记录）、付款周期、协议与客户端支持条件研究：重点拆解14元年付折算、120GB与新客优惠与消费决策边界。",
+      "indexable": true
+    },
+    {
+      "url": "https://clashtiziy.homes/brands/sogoyun/",
+      "lastmod": "2026-12-19",
+      "title": "SOGO云机场档案与套餐研究：98元年付、九档产品与专属客户端｜clash梯子云",
+      "description": "SOGO云原始套餐价格（共9条记录）、付款周期、协议与客户端支持条件研究：重点拆解98元年付、九档产品与专属客户端与消费决策边界。",
+      "indexable": true
+    },
+    {
+      "url": "https://clashtiziy.homes/brands/speedworld/",
+      "lastmod": "2026-12-19",
+      "title": "速界机场深度评测（2026）：25元150GB办公预算、VLESS协议与AI条件核查｜clash梯子云",
+      "description": "基于品牌清单 V2.2 第 1071–1202 行资料与 2026-08-11 测速快照，定量拆解速界 25 元 150GB 月付在办公文件传输与 AI 场景的预算边界，并与光速云、星岛梦、可信云同价位横向对比。",
+      "indexable": true
+    },
+    {
+      "url": "https://clashtiziy.homes/brands/tiziyun/",
+      "lastmod": "2026-12-19",
+      "title": "梯子云机场档案与套餐研究：自研客户端与通用订阅双支持、60GB年付｜clash梯子云",
+      "description": "梯子云原始套餐价格（共0条记录）、付款周期、协议与客户端支持条件研究：重点拆解自研客户端与通用订阅双支持、60GB年付与消费决策边界。",
+      "indexable": true
+    },
+    {
+      "url": "https://clashtiziy.homes/brands/twilight/",
+      "lastmod": "2026-12-19",
+      "title": "暮光加速机场深度评测（2026）：9档套餐升档成本、109元年付与不限时单价拆解｜clash梯子云",
+      "description": "基于暮光加速 9 条完整原始套餐记录与历史文字档案，定量拆解 120GB 到 240GB 零折扣升档陷阱、109 元 70GB 年付冲破百元红线的得失、150–800GB 不限时包高单价边界及 BGP 调度核查清单。",
+      "indexable": true
+    },
+    {
+      "url": "https://clashtiziy.homes/brands/u1s1/",
+      "lastmod": "2026-12-19",
+      "title": "U1S1机场深度档案与套餐研究：20元120GB到1500GB边际成本、96元年付与2026测速快照解读｜clash梯子云",
+      "description": "基于 U1S1 5 条原始套餐记录（20元120GB至180元1500GB月付、96元60GB就是好用包年付）与 2026-08-11 测速快照，深度拆解大流量升档陷阱、IPLC 标称与历史文字记录边界。",
+      "indexable": true
+    },
+    {
+      "url": "https://clashtiziy.homes/brands/wavenet/",
+      "lastmod": "2026-12-19",
+      "title": "浪网机场档案与套餐研究：历史商业2000G、多周期价格及缺失流量｜clash梯子云",
+      "description": "浪网原始套餐价格（共29条记录）、付款周期、协议与客户端支持条件研究：重点拆解历史商业2000G、多周期价格及缺失流量与消费决策边界。",
+      "indexable": true
+    },
+    {
+      "url": "https://clashtiziy.homes/brands/weitu/",
+      "lastmod": "2026-12-19",
+      "title": "唯兔云机场深度档案与套餐研究：19.9元常规档、79.9元限量年付、永久包单价与2026测速快照解读｜clash梯子云",
+      "description": "基于唯兔云 10 条原始套餐记录（含 2 条限量/限时排除档、19.9–119.9元月付、120元加强专线年付与 100–340元永久不限时包）及 2026-08-11 测速图，拆解口径差异与协议核查重点。",
+      "indexable": true
+    },
+    {
+      "url": "https://clashtiziy.homes/brands/worryfree/",
+      "lastmod": "2026-12-19",
+      "title": "无忧链接机场档案与套餐研究：79元MINI、19元月付与专属客户端｜clash梯子云",
+      "description": "无忧链接原始套餐价格（共7条记录）、付款周期、协议与客户端支持条件研究：重点拆解79元MINI、19元月付与专属客户端与消费决策边界。",
+      "indexable": true
+    },
+    {
+      "url": "https://clashtiziy.homes/brands/xiaoming-cloud/",
+      "lastmod": "2026-12-19",
+      "title": "小明 Cloud机场档案与套餐研究：5元600GB与365天总流量｜clash梯子云",
+      "description": "小明 Cloud原始套餐价格（共5条记录）、付款周期、协议与客户端支持条件研究：重点拆解5元600GB与365天总流量与消费决策边界。",
+      "indexable": true
+    },
+    {
+      "url": "https://clashtiziy.homes/brands/xingdaomeng/",
+      "lastmod": "2026-12-19",
+      "title": "星岛梦机场深度评测（2026）：9档套餐、96元年付与100至600元不限时怎么选？｜clash梯子云",
+      "description": "基于品牌清单 V2.2 第 798–943 行全部 9 档原始价格与 2026-08-11 测速快照，定量拆解星岛梦 25 元月付、96 元 60GB 年付与 100/300/600 元不限时包的真实成本边界与多设备风险。",
+      "indexable": true
+    },
+    {
+      "url": "https://clashtiziy.homes/brands/yifanyun/",
+      "lastmod": "2026-12-19",
+      "title": "一翻云机场档案与套餐研究：三种协议、20元150GB与多档流量｜clash梯子云",
+      "description": "一翻云原始套餐价格（共8条记录）、付款周期、协议与客户端支持条件研究：重点拆解三种协议、20元150GB与多档流量与消费决策边界。",
+      "indexable": true
+    },
+    {
+      "url": "https://clashtiziy.homes/brands/yunjiexian/",
+      "lastmod": "2026-12-19",
+      "title": "云界线机场档案与套餐研究：低价60GB年付与双入口资料｜clash梯子云",
+      "description": "云界线原始套餐价格（共0条记录）、付款周期、协议与客户端支持条件研究：重点拆解低价60GB年付与双入口资料与消费决策边界。",
+      "indexable": true
+    },
+    {
+      "url": "https://clashtiziy.homes/brands/yuzoucloud/",
+      "lastmod": "2026-12-19",
+      "title": "宇宙云机场档案与套餐研究：历史96元年付、节点资料与信息核查｜clash梯子云",
+      "description": "宇宙云原始套餐价格（共0条记录）、付款周期、协议与客户端支持条件研究：重点拆解历史96元年付、节点资料与信息核查与消费决策边界。",
+      "indexable": true
+    },
+    {
+      "url": "https://clashtiziy.homes/clients/",
+      "lastmod": "2026-12-19",
+      "title": "机场代理客户端知识库（28 款归并软件、内核演进与六大平台选型）｜clash梯子云",
+      "description": "完整归并 28 款代理客户端实体（Clash Verge Rev、v2rayN、FlClash、Shadowrocket、Stash、OpenClash 等），系统解析 Mihomo、sing-box、Xray 内核演进、四大订阅格式差异、官方安装包防木马校验与六大平台选型决策树。",
+      "indexable": true
+    },
+    {
+      "url": "https://clashtiziy.homes/clients/android/",
+      "lastmod": "2026-12-19",
+      "title": "Android 机场代理客户端完整实战指南（8 款收录、APK 架构、分应用与后台保活）｜clash梯子云",
+      "description": "汇总 Android 平台收录的 8 款代理客户端（v2rayNG、FlClash、Clash Meta for Android、Karing、Hiddify、sing-box for Android 等），详解 arm64-v8a 选包、VPNService 单槽限制、分应用代理、各大国产 ROM 后台保活与私人 DNS 冲突排查。",
+      "indexable": true
+    },
+    {
+      "url": "https://clashtiziy.homes/clients/clash-meta-for-android/",
+      "lastmod": "2026-12-19",
+      "title": "Clash Meta for Android 下载与使用指南：Android规则配置、VPN权限及订阅｜clash梯子云",
+      "description": "Clash Meta for Android 客户端档案：覆盖支持平台（Android）、官方项目入口、Android规则配置、VPN权限及订阅、订阅兼容性核查与常见问题。",
+      "indexable": true
+    },
+    {
+      "url": "https://clashtiziy.homes/clients/clash-mi/",
+      "lastmod": "2026-12-19",
+      "title": "Clash Mi 下载与使用指南：跨平台Mihomo与YAML配置｜clash梯子云",
+      "description": "Clash Mi 客户端档案：覆盖支持平台（Windows、Android、iOS/iPadOS、macOS、Linux）、官方项目入口、跨平台Mihomo与YAML配置、订阅兼容性核查与常见问题。",
+      "indexable": true
+    },
+    {
+      "url": "https://clashtiziy.homes/clients/clash-nyanpasu/",
+      "lastmod": "2026-12-19",
+      "title": "Clash Nyanpasu 下载与使用指南：桌面配置增强、内核与迁移｜clash梯子云",
+      "description": "Clash Nyanpasu 客户端档案：覆盖支持平台（Windows、macOS、Linux）、官方项目入口、桌面配置增强、内核与迁移、订阅兼容性核查与常见问题。",
+      "indexable": true
+    },
+    {
+      "url": "https://clashtiziy.homes/clients/clash-party/",
+      "lastmod": "2026-12-19",
+      "title": "Clash Party 下载与使用指南：项目更名、配置迁移及覆写｜clash梯子云",
+      "description": "Clash Party 客户端档案：覆盖支持平台（Windows（原资料）、macOS、Linux安装包需按发行版核对）、官方项目入口、项目更名、配置迁移及覆写、订阅兼容性核查与常见问题。",
+      "indexable": true
+    },
+    {
+      "url": "https://clashtiziy.homes/clients/clash-verge-rev/",
+      "lastmod": "2026-12-19",
+      "title": "Clash Verge Rev 下载与实战指南：Mihomo 内核、服务模式、YAML 覆写与故障排查｜clash梯子云",
+      "description": "Clash Verge Rev（Windows/macOS/Linux）完整配置手册：官方 GitHub 入口核验、芯片架构选包、系统代理与 Service Mode TUN 区别、安全 YAML Merge 覆写模板、Fake-IP 与端口冲突排查，以及与 Clash Party、FlClash 的横向对比。",
+      "indexable": true
+    },
+    {
+      "url": "https://clashtiziy.homes/clients/flclash/",
+      "lastmod": "2026-12-19",
+      "title": "FlClash 下载与使用教程：Flutter 跨平台、仓库迁移核验、移动端续航与 Clash 配置｜clash梯子云",
+      "description": "FlClash（Windows/Android/macOS/Linux）跨平台指南：原仓库 chen08209/FlClash 跳转至 concord-net/FlClash 安全核验、手机与电脑统一交互、Android 续航与 TUN 调优、安全 YAML 导入及与 Clash Verge Rev、Clash Mi 对比。",
+      "indexable": true
+    },
+    {
+      "url": "https://clashtiziy.homes/clients/hiddify/",
+      "lastmod": "2026-12-19",
+      "title": "Hiddify 下载与使用指南：跨平台多协议及配置导入｜clash梯子云",
+      "description": "Hiddify 客户端档案：覆盖支持平台（Windows、Android、iOS/iPadOS、macOS、Linux）、官方项目入口、跨平台多协议及配置导入、订阅兼容性核查与常见问题。",
+      "indexable": true
+    },
+    {
+      "url": "https://clashtiziy.homes/clients/homeproxy/",
+      "lastmod": "2026-12-19",
+      "title": "HomeProxy 下载与使用指南：sing-box路由代理、固件与架构｜clash梯子云",
+      "description": "HomeProxy 客户端档案：覆盖支持平台（OpenWrt/ImmortalWrt环境（具体固件需核实））、官方项目入口、sing-box路由代理、固件与架构、订阅兼容性核查与常见问题。",
+      "indexable": true
+    },
+    {
+      "url": "https://clashtiziy.homes/clients/ios/",
+      "lastmod": "2026-12-19",
+      "title": "iOS / iPadOS 机场代理客户端完整实战指南（11 款收录、防共享账号与 50MB 内存优化）｜clash梯子云",
+      "description": "汇总 iOS / iPadOS 平台收录的 11 款代理客户端（Shadowrocket、Stash、Quantumult X、Surge 5、sing-box for iOS、Karing、Clash Mi 等），详解 App Store 地区差异与共享 Apple ID 风险、NEPacketTunnelProvider 约 50MB 内存上限、按需连接与 Apple TV 边界。",
+      "indexable": true
+    },
+    {
+      "url": "https://clashtiziy.homes/clients/karing/",
+      "lastmod": "2026-12-19",
+      "title": "Karing 下载与使用指南：多订阅、路由规则与sing-box生态｜clash梯子云",
+      "description": "Karing 客户端档案：覆盖支持平台（Windows、Android、iOS/iPadOS、macOS、Linux）、官方项目入口、多订阅、路由规则与sing-box生态、订阅兼容性核查与常见问题。",
+      "indexable": true
+    },
+    {
+      "url": "https://clashtiziy.homes/clients/linux/",
+      "lastmod": "2026-12-19",
+      "title": "Linux 机场代理客户端完整实战指南（10 款收录、打包格式、systemd 与透明代理权限）｜clash梯子云",
+      "description": "汇总 Linux 平台收录的 10 款代理客户端（Clash Verge Rev、v2rayN、FlClash、v2rayA、sing-box for Desktop 等），详解 AppImage/DEB/RPM/AUR 打包差异、桌面与无头服务器 systemd 部署、apt/git/dockerd 代理配置、ss/ip route/journalctl 排障与 CAP_NET_ADMIN 最小权限安全实践。",
+      "indexable": true
+    },
+    {
+      "url": "https://clashtiziy.homes/clients/macos/",
+      "lastmod": "2026-12-19",
+      "title": "macOS 机场代理客户端完整实战指南（11 款收录、Apple Silicon 选包与终端排障）｜clash梯子云",
+      "description": "汇总 macOS 平台收录的 11 款代理客户端（Clash Verge Rev、FlClash、Surge Mac、sing-box for macOS、v2rayN 等），详解 M 系列芯片 arm64 与 Intel x86_64 区分、Gatekeeper 与网络扩展 TUN 授权、scutil/networksetup 终端排障及 Homebrew/Git/Docker 代理配置。",
+      "indexable": true
+    },
+    {
+      "url": "https://clashtiziy.homes/clients/nekobox-android/",
+      "lastmod": "2026-12-19",
+      "title": "NekoBox for Android 下载与使用指南：历史客户端、维护归档及迁移｜clash梯子云",
+      "description": "NekoBox for Android 客户端档案：覆盖支持平台（Android）、官方项目入口、历史客户端、维护归档及迁移、订阅兼容性核查与常见问题。",
+      "indexable": true
+    },
+    {
+      "url": "https://clashtiziy.homes/clients/nikki/",
+      "lastmod": "2026-12-19",
+      "title": "Nikki 下载与使用指南：Mihomo透明代理与固件前置条件｜clash梯子云",
+      "description": "Nikki 客户端档案：覆盖支持平台（OpenWrt）、官方项目入口、Mihomo透明代理与固件前置条件、订阅兼容性核查与常见问题。",
+      "indexable": true
+    },
+    {
+      "url": "https://clashtiziy.homes/clients/oneclick/",
+      "lastmod": "2026-12-19",
+      "title": "OneClick 下载与使用指南：轻量客户端与软件身份辨别｜clash梯子云",
+      "description": "OneClick 客户端档案：覆盖支持平台（iOS/iPadOS（原资料）、其他Apple设备以商店为准）、官方项目入口、轻量客户端与软件身份辨别、订阅兼容性核查与常见问题。",
+      "indexable": true
+    },
+    {
+      "url": "https://clashtiziy.homes/clients/openclash/",
+      "lastmod": "2026-12-19",
+      "title": "OpenClash 软路由实战指南：OpenWrt 内存与 firewall4 核查、Fake-IP/Redir-Host/TUN 与防流量偷跑｜clash梯子云",
+      "description": "OpenClash（OpenWrt）路由器透明代理深度手册：硬件 RAM/Flash 门槛评估、firewall4（nftables）与 iptables 依赖核查、Fake-IP vs Redir-Host vs TUN 模式选型、防止智能电视/PS5/BT 下载烧干机场流量、DNS 泄漏与 IPv6 绕过排查，以及与 Nikki、PassWall2 对比。",
+      "indexable": true
+    },
+    {
+      "url": "https://clashtiziy.homes/clients/passwall2/",
+      "lastmod": "2026-12-19",
+      "title": "PassWall2 下载与使用指南：LuCI、多核心及访问控制｜clash梯子云",
+      "description": "PassWall2 客户端档案：覆盖支持平台（OpenWrt）、官方项目入口、LuCI、多核心及访问控制、订阅兼容性核查与常见问题。",
+      "indexable": true
+    },
+    {
+      "url": "https://clashtiziy.homes/clients/platform/",
+      "lastmod": "2026-12-19",
+      "title": "客户端兼容性查询工具与五层核验手册｜按系统、内核与机场订阅条件核对｜clash梯子云",
+      "description": "按 Windows、macOS、Android、iOS、Linux、OpenWrt 筛选 28 款代理软件，联动核查 34 家机场的第三方订阅政策，并提供五层兼容性核验模型、常见协议踩坑清单与脱敏配置迁移检查表。",
+      "indexable": true
+    },
+    {
+      "url": "https://clashtiziy.homes/clients/potatso/",
+      "lastmod": "2026-12-19",
+      "title": "Potatso 下载与使用指南：协议兼容、产品变化及软件付费｜clash梯子云",
+      "description": "Potatso 客户端档案：覆盖支持平台（iOS/iPadOS（原资料））、官方项目入口、协议兼容、产品变化及软件付费、订阅兼容性核查与常见问题。",
+      "indexable": true
+    },
+    {
+      "url": "https://clashtiziy.homes/clients/quantumult-x/",
+      "lastmod": "2026-12-19",
+      "title": "Quantumult X 下载与使用指南：规则、请求重写、脚本与DNS｜clash梯子云",
+      "description": "Quantumult X 客户端档案：覆盖支持平台（iOS/iPadOS（原资料）、其他Apple设备以商店为准）、官方项目入口、规则、请求重写、脚本与DNS、订阅兼容性核查与常见问题。",
+      "indexable": true
+    },
+    {
+      "url": "https://clashtiziy.homes/clients/router/",
+      "lastmod": "2026-12-19",
+      "title": "OpenWrt / 软路由机场代理客户端实战指南（5 款收录、硬件选型与流量防爆手册）｜clash梯子云",
+      "description": "汇总 OpenWrt 与软路由平台收录的 5 款代理客户端（OpenClash、PassWall2、Nikki、HomeProxy、v2rayA），深度拆解硬件内存与闪存门槛、firewall4 nftables 与旧 iptables 差异、Redir-Host/Fake-IP/TPROXY 模式对比、全家接入流量暴涨测算及 DNS 泄漏与 IPv6 处理。",
+      "indexable": true
+    },
+    {
+      "url": "https://clashtiziy.homes/clients/shadowrocket/",
+      "lastmod": "2026-12-19",
+      "title": "Shadowrocket（小火箭）iOS 使用指南：购买防坑、50MB 内存优化、按需连接与分流配置｜clash梯子云",
+      "description": "Shadowrocket（小火箭）iOS/iPadOS 深度实战手册：App Store 区域买断说明、严禁使用共享 Apple ID 锁机风险警示、50MB NEPacketTunnelProvider 内存上限轻量化规则调优、Wi-Fi/5G 按需连接（On-Demand）配置，以及与 Stash、Quantumult X 对比。",
+      "indexable": true
+    },
+    {
+      "url": "https://clashtiziy.homes/clients/sing-box-android/",
+      "lastmod": "2026-12-19",
+      "title": "sing-box for Android 下载与使用指南：官方图形客户端与原生配置｜clash梯子云",
+      "description": "sing-box for Android 客户端档案：覆盖支持平台（Android）、官方项目入口、官方图形客户端与原生配置、订阅兼容性核查与常见问题。",
+      "indexable": true
+    },
+    {
+      "url": "https://clashtiziy.homes/clients/sing-box-desktop/",
+      "lastmod": "2026-12-19",
+      "title": "sing-box for Desktop 下载与使用指南：官方桌面客户端与核心程序区分｜clash梯子云",
+      "description": "sing-box for Desktop 客户端档案：覆盖支持平台（Linux（原资料）、官方目录另列Windows）、官方项目入口、官方桌面客户端与核心程序区分、订阅兼容性核查与常见问题。",
+      "indexable": true
+    },
+    {
+      "url": "https://clashtiziy.homes/clients/sing-box-ios/",
+      "lastmod": "2026-12-19",
+      "title": "sing-box for iOS（SFI）使用指南：JSON 架构解析、.srs 二进制规则集与 50MB 内存优势｜clash梯子云",
+      "description": "sing-box for iOS（SFI）iPhone/iPad 实战手册：官方 Apple 文档与 SFI/SFM/SFT 命名辨别、sing-box 原生 JSON 配置与 Clash YAML 根本差异、.srs 二进制规则集为何在 iOS 50MB 内存红线下表现出色，以及与 Hiddify、Karing 对比。",
+      "indexable": true
+    },
+    {
+      "url": "https://clashtiziy.homes/clients/sing-box-macos/",
+      "lastmod": "2026-12-19",
+      "title": "sing-box for macOS（SFM）桌面部署指南：独立 DMG vs 商店版、系统扩展与终端 Docker 联动｜clash梯子云",
+      "description": "sing-box for macOS（SFM）桌面端完整实践手册：SFM 图形客户端与 Homebrew/CLI 内核的交付形态差异、独立 DMG 与 Mac App Store 沙盒权限对比、Apple Silicon/Intel 架构核查、macOS 网络路由与 DNS 诊断命令，以及终端和 Docker Desktop 代理集成。",
+      "indexable": true
+    },
+    {
+      "url": "https://clashtiziy.homes/clients/stash/",
+      "lastmod": "2026-12-19",
+      "title": "Stash iOS 使用指南：Clash YAML 策略组、Rule-Providers 内存优化与 Apple TV 核查｜clash梯子云",
+      "description": "Stash（iOS/iPadOS/Apple TV）实战配置指南：官方 App Store 入口核验、原生 Clash YAML 与 Mihomo 语法兼容边界、Rule-Providers 与 50MB iOS 内存防 OOM 调优、覆写（Override）范例，以及与 Shadowrocket、Surge 5 对比。",
+      "indexable": true
+    },
+    {
+      "url": "https://clashtiziy.homes/clients/streisand/",
+      "lastmod": "2026-12-19",
+      "title": "Streisand 下载与使用指南：多协议节点及Apple端版本条件｜clash梯子云",
+      "description": "Streisand 客户端档案：覆盖支持平台（iOS/iPadOS）、官方项目入口、多协议节点及Apple端版本条件、订阅兼容性核查与常见问题。",
+      "indexable": true
+    },
+    {
+      "url": "https://clashtiziy.homes/clients/surge-ios/",
+      "lastmod": "2026-12-19",
+      "title": "Surge 5 下载与使用指南：移动端网络诊断、规则与授权｜clash梯子云",
+      "description": "Surge 5 客户端档案：覆盖支持平台（iOS/iPadOS）、官方项目入口、移动端网络诊断、规则与授权、订阅兼容性核查与常见问题。",
+      "indexable": true
+    },
+    {
+      "url": "https://clashtiziy.homes/clients/surge-mac/",
+      "lastmod": "2026-12-19",
+      "title": "Surge Mac 下载与使用指南：桌面网络调试、授权及版本迁移｜clash梯子云",
+      "description": "Surge Mac 客户端档案：覆盖支持平台（macOS）、官方项目入口、桌面网络调试、授权及版本迁移、订阅兼容性核查与常见问题。",
+      "indexable": true
+    },
+    {
+      "url": "https://clashtiziy.homes/clients/v2raya/",
+      "lastmod": "2026-12-19",
+      "title": "v2rayA 下载与使用指南：Web管理、Linux主机及透明代理｜clash梯子云",
+      "description": "v2rayA 客户端档案：覆盖支持平台（Linux、部分路由与网关（原资料）、项目亦列Windows、macOS）、官方项目入口、Web管理、Linux主机及透明代理、订阅兼容性核查与常见问题。",
+      "indexable": true
+    },
+    {
+      "url": "https://clashtiziy.homes/clients/v2rayn/",
+      "lastmod": "2026-12-19",
+      "title": "v2rayN 下载与实战指南：Xray/sing-box 多核心切换、Base64 订阅导入与 10808 终端代理配置｜clash梯子云",
+      "description": "v2rayN（Windows/macOS/Linux）完整技术手册：官方 GitHub 入口与 WithCore 选包、Xray 与 sing-box 双核心差异及切换策略、Base64/URI 订阅导入、系统代理与 TUN 对比、本地 10808 端口终端与开发工具联动配置。",
+      "indexable": true
+    },
+    {
+      "url": "https://clashtiziy.homes/clients/v2rayng/",
+      "lastmod": "2026-12-19",
+      "title": "v2rayNG 安卓使用指南：arm64-v8a 正版核验、分应用代理白名单、国产 ROM 保活与路由预设｜clash梯子云",
+      "description": "v2rayNG（Android）深度实战手册：GitHub 官方入口与 arm64-v8a APK 架构核验、国产网银与支付 App 分应用绕过代理配置、HarmonyOS/HyperOS/ColorOS 后台保活防断连设置、路由规则预设，以及与 Clash Meta for Android、Hiddify 对比。",
+      "indexable": true
+    },
+    {
+      "url": "https://clashtiziy.homes/clients/windows/",
+      "lastmod": "2026-12-19",
+      "title": "Windows 机场代理客户端完整实战指南（10 款收录、TUN 模式与终端配置）｜clash梯子云",
+      "description": "汇总 Windows 平台收录的 10 款代理客户端（Clash Verge Rev、v2rayN、FlClash、Clash Party、Hiddify 等），深度拆解 x64/arm64 选包、WebView2 依赖、系统代理与 Service Mode TUN 对比、PowerShell 排障命令、Defender 误报核验与 WSL2/Git 代理配置。",
+      "indexable": true
+    },
+    {
+      "url": "https://clashtiziy.homes/contact/",
+      "lastmod": "2026-12-19",
+      "title": "联系站长与资料纠错入口｜clash梯子云",
+      "description": "通过 Telegram @XXFF555333 联系 clash梯子云 站长反馈品牌价格变动、错漏勘误或合规咨询。",
+      "indexable": true
+    },
+    {
+      "url": "https://clashtiziy.homes/disclosure/",
+      "lastmod": "2026-12-19",
+      "title": "商业推广关系与联盟链接披露｜clash梯子云",
+      "description": "透明披露 clash梯子云 的推广佣金机制、15 家商业展示顺序与客观工具排名的彻底隔离原则。",
+      "indexable": true
+    },
+    {
+      "url": "https://clashtiziy.homes/editorial-policy/",
+      "lastmod": "2026-12-19",
+      "title": "编辑规范、数据真实性与纠错机制｜clash梯子云",
+      "description": "clash梯子云 编辑部坚持的七项真实性红线、冲突处理流程、人工审核台账机制与错误反馈通道。",
+      "indexable": true
+    },
+    {
+      "url": "https://clashtiziy.homes/guide/",
+      "lastmod": "2026-12-19",
+      "title": "Clash 订阅与机场使用指南总览：4 类用户学习路径与 20 项核心术语｜clash梯子云",
+      "description": "汇总 clash梯子云 6 大核心教程与 10 大本地交互工具，提供零基础新手、AI 办公开发者、多设备家庭与低预算消费者 4 条结构化学习路径、选型决策流与 20 项高频术语速查。",
+      "indexable": true
+    },
+    {
+      "url": "https://clashtiziy.homes/guide/diagnose/",
+      "lastmod": "2026-12-19",
+      "title": "Clash 与代理客户端故障诊断助手（11 类交互决策树 + 5 层排障现场手册）｜clash梯子云",
+      "description": "集成本地零隐私收集的 11 类交互式故障排查树，并提供 5 层网络隔离法、Windows/macOS/Linux 安全终端排障命令、常见内核日志报错解码与隐私脱敏准则。",
+      "indexable": true
+    },
+    {
+      "url": "https://clashtiziy.homes/guide/media/",
+      "lastmod": "2026-12-19",
+      "title": "AI 办公（ChatGPT/Claude/Gemini/Cursor）与流媒体（Netflix/YouTube/Disney+/TikTok）网络条件研究｜clash梯子云",
+      "description": "严格解耦官方地区政策、账户校验、落地 IP 声誉与客户端分流 4 层独立边界，结合 2026-08-19 光速云 5 图批次与 2026-07-18 无忧链接解锁快照实证数据，给出 AI 与流媒体精准分流设计与月度流量预算。",
+      "indexable": true
+    },
+    {
+      "url": "https://clashtiziy.homes/guide/network/",
+      "lastmod": "2026-12-19",
+      "title": "机场网络技术与协议百科：5 层架构解耦、IEPL/IPLC、VLESS、IP 属性与倍率全解｜clash梯子云",
+      "description": "严格解耦传输线路（直连/BGP中转/IEPL/IPLC）、路由机制、代理协议（SS/VMess/VLESS+Reality/Trojan/Hysteria 2/TUIC/AnyTLS）、落地 IP 属性与延迟/吞吐/NAT 质量指标，结合 2026 实测快照与流量倍率算术讲透底层原理。",
+      "indexable": true
+    },
+    {
+      "url": "https://clashtiziy.homes/guide/risk/",
+      "lastmod": "2026-12-19",
+      "title": "机场消费风险、预付资金控制、虚假测速识别与账号安全核查清单｜clash梯子云",
+      "description": "建立可量化的机场预付风控框架（单笔上限控制与回本测算）、揭露 8 大虚假测速与软文红旗、区分临时域名屏蔽与永久失联、说明历史归档品牌边界与免费共享订阅安全威胁。",
+      "indexable": true
+    },
+    {
+      "url": "https://clashtiziy.homes/guide/start/",
+      "lastmod": "2026-12-19",
+      "title": "新手第一次买 Clash 机场订阅必读：7 步防踩坑流程与 6 大营销幻觉拆解｜clash梯子云",
+      "description": "面向零基础中文用户的完整首次 Clash 订阅选购手册：拆解 7 步落地流程、6 大常见价格与宣传幻觉、3 套真实价格带入门预算对比与首日配置安全核查清单。",
+      "indexable": true
+    },
+    {
+      "url": "https://clashtiziy.homes/guide/subscription/",
+      "lastmod": "2026-12-19",
+      "title": "Clash 订阅格式、规则分流与配置安全完全指南（含安全覆写模板）｜clash梯子云",
+      "description": "深度解析 Clash YAML、sing-box JSON 与 Base64 URI 三大订阅格式差异，拆解 proxies/proxy-groups/rules/rule-providers 核心结构、Fake-IP 与 Redir-Host 原理、安全覆写模板及订阅链接防泄密规范。",
+      "indexable": true
+    },
+    {
+      "url": "https://clashtiziy.homes/lab/",
+      "lastmod": "2026-12-19",
+      "title": "数据研究实验室｜百元年付、实测证据库、历史价格与核验方法",
+      "description": "clash梯子云原创消费数据研究总报告：公开 9 份原始资料、34 家品牌、231 条原始套餐、122 条可比档位、24 张实测截图与 6 项冲突台账的交叉定量发现与可复现方法。",
+      "indexable": true
+    },
+    {
+      "url": "https://clashtiziy.homes/lab/annual/",
+      "lastmod": "2026-12-19",
+      "title": "100 元以内年付机场研究：为什么 60GB 与 61GB 会彻底改变选购结果？",
+      "description": "从全库 231 条原始含价格记录逐级清洗至 19 档常规在售月重置年付，完整复核首付 ≤ ¥100 在 59GB、60GB（8 档）、61GB（1 档）、70GB（0 档）的断层结构、边缘排除台账与预算敏感度分析。",
+      "indexable": true
+    },
+    {
+      "url": "https://clashtiziy.homes/lab/evidence/",
+      "lastmod": "2026-12-19",
+      "title": "实测证据库（24 张节点测速与流媒体/AI 解锁原始快照）｜clash梯子云",
+      "description": "完整归档 3 个批次共 24 张节点测速与解锁原始 WebP 快照（覆盖 18 家品牌），详解 MiaoKo 与 MAI-TEST-BOT 参数读图法、完整异常节点审计表与截图证据边界。",
+      "indexable": true
+    },
+    {
+      "url": "https://clashtiziy.homes/lab/history/",
+      "lastmod": "2026-12-19",
+      "title": "历史性能文字记录归档与边界说明｜clash梯子云",
+      "description": "全量归档品牌清单 V2.2 中 16 家品牌的 2026-10-19 非晚高峰历史文字速率与灵动云 2026-07 第三方摘要，深度剖析其与 24 张实测原图的本质差异、Mbps 与 MB/s 换算陷阱及未来受控测试规范。",
+      "indexable": true
+    },
+    {
+      "url": "https://clashtiziy.homes/lab/method/",
+      "lastmod": "2026-12-19",
+      "title": "研究方法、事实状态分类与计算口径说明｜clash梯子云",
+      "description": "clash梯子云完整数据治理技术规范：公开 5 级来源优先级、9 种事实状态枚举、全站 10 款交互工具精确数学公式、商业防火墙规则、104 页 SHA-256 人工审核台账与未来实测提交 Schema。",
+      "indexable": true
+    },
+    {
+      "url": "https://clashtiziy.homes/lab/prices/",
+      "lastmod": "2026-12-19",
+      "title": "历史价格快照机制与原始资料冲突台账｜clash梯子云",
+      "description": "全量公开 clash梯子云 6 项原始资料冲突台账、4 家历史档案品牌 76 条记录与 Firefly 2026-08-09 历史补充表 20 条明细，阐明单点基准快照防造假规则与未来价格追踪同口径标准。",
+      "indexable": true
+    },
+    {
+      "url": "https://clashtiziy.homes/map/",
+      "lastmod": "2026-12-19",
+      "title": "HTML 网站地图（全站 104 个规范页面索引）｜clash梯子云",
+      "description": "clash梯子云（clashtiziy.homes）全站全部规范页面的结构化 HTML 导航地图，涵盖 34 家机场档案、28 款客户端、10 大消费工具、数据研究、AI 与免费资源。",
+      "indexable": true
+    },
+    {
+      "url": "https://clashtiziy.homes/plans/",
+      "lastmod": "2026-12-19",
+      "title": "机场套餐价格数据库与客观排行榜（231 条原始记录）｜clash梯子云",
+      "description": "基于 34 家机场品牌 231 条原始价格记录，完整公开 122 条现行可比常规套餐与 109 条排除项明细，提供实际月付、年付总价、折合月价、每 GB 成本与跨周期避坑研究。",
+      "indexable": true
+    },
+    {
+      "url": "https://clashtiziy.homes/plans/budget/",
+      "lastmod": "2026-12-19",
+      "title": "100 元以内预算怎么选机场？百元年付 11 档与低价月付对照手册｜clash梯子云",
+      "description": "围绕 100 元首次付款红线，完整对比全库 11 档现行可比百元年付（60GB 有 8 档、61GB 仅 1 档、70GB 为 0 档）、12 档 ≤20 元入门月付与被排除伪低价档位。",
+      "indexable": true
+    },
+    {
+      "url": "https://clashtiziy.homes/plans/compare/",
+      "lastmod": "2026-12-19",
+      "title": "机场品牌横向比较工具｜2–4 家套餐、协议与限制并排对照",
+      "description": "自由选择 2 至 4 家机场品牌，按 10 项客观维度并排核对最低可比月付、最低可比年付、一次性总量、协议、Clash 第三方订阅政策、2026 实测截图与退款限制，未知项明确留白不乱扣分。",
+      "indexable": true
+    },
+    {
+      "url": "https://clashtiziy.homes/plans/cycles/",
+      "lastmod": "2026-12-19",
+      "title": "月付、年付与一次性流量包消费研究｜临界点与寿命计算器",
+      "description": "系统对比实际月付、季付、半年付、年付、一次性总量包与年度总流量六类计费周期，提供 16 家真实品牌年付回本临界点表、有效利用率公式、预付资金风险阶梯及内置计算器。",
+      "indexable": true
+    },
+    {
+      "url": "https://clashtiziy.homes/plans/high-traffic/",
+      "lastmod": "2026-12-19",
+      "title": "大流量与多设备机场套餐对比指南（单月 ≥200GB 全库 57 档）｜clash梯子云",
+      "description": "完整拆解全库 57 档单月重置 ≥200GB 现行可比机场套餐，覆盖 4K 流媒体、AI 短剧/数据集传输、远程研发、节点倍率损耗、软路由整家计费与多设备合规红线。",
+      "indexable": true
+    },
+    {
+      "url": "https://clashtiziy.homes/plans/lifetime/",
+      "lastmod": "2026-12-19",
+      "title": "一次性不限时流量套餐全库对比与寿命核算指南（按单 GB 成本排序）｜clash梯子云",
+      "description": "基于全库 30 档现行可比一次性总量（不限时）机场套餐实算单 GB 成本、月耗寿命、偏峰突发回本点与运营风险边界，明确“不限时≠无限流量≠永久运营”。",
+      "indexable": true
+    },
+    {
+      "url": "https://clashtiziy.homes/plans/match/",
+      "lastmod": "2026-12-19",
+      "title": "智能套餐匹配器｜按月均与峰值流量、首付预算客观筛选机场套餐",
+      "description": "输入普通月流量、最忙月峰值、使用月数、首次付款上限与节点倍率，实时按确定性公式计算累计需求，客观筛选 122 条现行可比 Clash 机场套餐并公示排除原因。",
+      "indexable": true
+    },
+    {
+      "url": "https://clashtiziy.homes/plans/monthly/",
+      "lastmod": "2026-12-19",
+      "title": "月付机场套餐对比（68 档现行可比实付全表与选购指南）｜clash梯子云",
+      "description": "完整收录全库 68 档现行可比实际月付（30 天周期）机场套餐，按 ≤¥15、¥16–¥25、¥26–¥45 与 ¥46+ 四大价位段分组对比，严禁年付折合月价混入，含边际扩容成本分析与 7 天晚高峰验货清单。",
+      "indexable": true
+    },
+    {
+      "url": "https://clashtiziy.homes/plans/usage/",
+      "lastmod": "2026-12-19",
+      "title": "机场流量计算器｜按视频时长、AI办公与多设备估算每月流量",
+      "description": "结合网页办公、1080P/4K 流媒体时长、视频会议、Git/Docker 开发同步、AI 素材传输、多设备并发、节点倍率与安全余量，科学估算普通月与最忙月账单流量。",
+      "indexable": true
+    },
+    {
+      "url": "https://clashtiziy.homes/plans/yearly/",
+      "lastmod": "2026-12-19",
+      "title": "年付机场套餐对比（19 档现行可比实付全表与 60GB/70GB 悬崖研究）｜clash梯子云",
+      "description": "完整对比全库 19 档现行可比按月重置年付机场套餐，按实付年费 ¥79–¥360 客观排序，深度剖析年度总流量与按月重置陷阱、60GB→61GB→70GB 价格悬崖、5 组年付决策案例及 8 项防坑自检清单。",
+      "indexable": true
+    },
+    {
+      "url": "https://clashtiziy.homes/privacy/",
+      "lastmod": "2026-12-19",
+      "title": "隐私说明与免责声明｜clash梯子云",
+      "description": "clash梯子云 本地工具零隐私收集承诺、不代购不代付声明及第三方服务免责边界。",
+      "indexable": true
+    },
+    {
+      "url": "https://clashtiziy.homes/resources/",
+      "lastmod": "2026-12-19",
+      "title": "免费资源与开源实用工具库（48 份合法资源与安全使用手册）｜clash梯子云",
+      "description": "系统梳理 48 份合法免费资源（8 大分类各 6 款），涵盖网络测速诊断、SEO 站长检测、静态建站开发、无版权设计素材、开源桌面软件与免费 AI 额度，附实战配方与授权矩阵。",
+      "indexable": true
+    }
+  ]
+}

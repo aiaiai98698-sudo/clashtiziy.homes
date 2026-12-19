@@ -1,0 +1,60 @@
+{
+  "schemaVersion": "2.0",
+  "project": "clash梯子云（CLASH TIZIY）",
+  "domain": "https://clashtiziy.homes",
+  "auditDate": "2026-12-19",
+  "mode": "read-only",
+  "environment": "local-static-dist + http://127.0.0.1:4173 preview",
+  "indexableConfig": true,
+  "coverage": {
+    "totalHtmlPagesExcl404": 104,
+    "staticFullScanPct": 100,
+    "httpLiveChecksCount": 20,
+    "httpLiveChecksPassed": 20,
+    "productionServerChecks": "BLOCKED",
+    "searchConsoleChecks": "BLOCKED",
+    "lighthouseLabChecks": "NOT_RUN",
+    "crossSiteBaselineChecks": "N/A"
+  },
+  "overallProvisionalScore": 91.5,
+  "weightedCoveragePct": 83.0,
+  "dimensionScores": [
+    { "dimension": "抓取 / 索引 / 规范化", "weight": 25, "measuredScore": 96.0, "coveragePct": 80 },
+    { "dimension": "内容原创性与商业合规", "weight": 20, "measuredScore": 92.0, "coveragePct": 90 },
+    { "dimension": "GEO / AEO 与内容完整性", "weight": 20, "measuredScore": 93.0, "coveragePct": 85 },
+    { "dimension": "事实证据及可信度", "weight": 15, "measuredScore": 84.0, "coveragePct": 90 },
+    { "dimension": "Head / Schema / SERP", "weight": 10, "measuredScore": 80.0, "coveragePct": 100 },
+    { "dimension": "移动体验 / 性能 / 搜索 / 部署", "weight": 10, "measuredScore": 95.0, "coveragePct": 55 }
+  ],
+  "completedChecks": [
+    "robots.txt",
+    "sitemap.xml",
+    "rss.xml",
+    "llms.txt",
+    "_headers",
+    ".htaccess",
+    "canonical-104",
+    "meta-robots-104-plus-404",
+    "title-desc-uniqueness-and-length",
+    "h1-h2-structure",
+    "cjk-bold-hygiene",
+    "json-ld-graph-and-faq-sync",
+    "breadcrumb-localization",
+    "og-png-and-twitter-cards",
+    "internal-link-graph-orphan-bfs",
+    "affiliate-rel-and-disclosure",
+    "data-fact-cross-check",
+    "sensitive-data-and-path-leak-scan",
+    "ssr-html-readability",
+    "pagefind-index-integrity",
+    "local-http-20-endpoints-incl-real-404"
+  ],
+  "blockedOrNotRun": [
+    "production-cloudflare-or-apache-live-headers (BLOCKED: not deployed)",
+    "gsc-bing-baidu-shenma-ownership-and-coverage (BLOCKED: no authorized account)",
+    "real-user-cwv-inp-lcp-cls-crux (BLOCKED: no production field telemetry)",
+    "lighthouse-cli-lab-benchmark (NOT_RUN: not executed in this read-only run)",
+    "external-ai-search-live-citation (NOT_RUN: external engine visibility cannot be verified locally)",
+    "cross-site-duplication-audit (N/A: user confirmed no other live baseline site)"
+  ]
+}

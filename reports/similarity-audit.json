@@ -1,0 +1,87 @@
+{
+  "generatedAt": "2026-12-19",
+  "scope": "internal-only (user confirmed no other live baseline site; --baseline-dir ready for future cross-site audit)",
+  "method": "4-gram character Jaccard text similarity over <main> body (explicitly lexical, not neural semantic model)",
+  "pagesChecked": 104,
+  "thresholdWarning": 0.45,
+  "thresholdHighRisk": 0.72,
+  "moderateOverlapCount": 188,
+  "highRiskOverlapCount": 0,
+  "topPairs": [
+    {
+      "a": "clients/clash-nyanpasu/index.html",
+      "b": "clients/clash-party/index.html",
+      "jaccard4": 0.6902
+    },
+    {
+      "a": "clients/sing-box-android/index.html",
+      "b": "clients/sing-box-desktop/index.html",
+      "jaccard4": 0.6845
+    },
+    {
+      "a": "clients/clash-mi/index.html",
+      "b": "clients/hiddify/index.html",
+      "jaccard4": 0.682
+    },
+    {
+      "a": "clients/clash-mi/index.html",
+      "b": "clients/karing/index.html",
+      "jaccard4": 0.6743
+    },
+    {
+      "a": "clients/hiddify/index.html",
+      "b": "clients/karing/index.html",
+      "jaccard4": 0.6717
+    },
+    {
+      "a": "clients/clash-mi/index.html",
+      "b": "clients/clash-nyanpasu/index.html",
+      "jaccard4": 0.6692
+    },
+    {
+      "a": "clients/quantumult-x/index.html",
+      "b": "clients/surge-ios/index.html",
+      "jaccard4": 0.6689
+    },
+    {
+      "a": "clients/streisand/index.html",
+      "b": "clients/surge-ios/index.html",
+      "jaccard4": 0.6639
+    },
+    {
+      "a": "clients/clash-meta-for-android/index.html",
+      "b": "clients/nekobox-android/index.html",
+      "jaccard4": 0.6519
+    },
+    {
+      "a": "clients/nekobox-android/index.html",
+      "b": "clients/sing-box-android/index.html",
+      "jaccard4": 0.6479
+    },
+    {
+      "a": "clients/clash-meta-for-android/index.html",
+      "b": "clients/sing-box-android/index.html",
+      "jaccard4": 0.6472
+    },
+    {
+      "a": "clients/homeproxy/index.html",
+      "b": "clients/passwall2/index.html",
+      "jaccard4": 0.6452
+    },
+    {
+      "a": "clients/quantumult-x/index.html",
+      "b": "clients/streisand/index.html",
+      "jaccard4": 0.6438
+    },
+    {
+      "a": "clients/oneclick/index.html",
+      "b": "clients/quantumult-x/index.html",
+      "jaccard4": 0.6435
+    },
+    {
+      "a": "clients/surge-ios/index.html",
+      "b": "clients/surge-mac/index.html",
+      "jaccard4": 0.6434
+    }
+  ]
+}

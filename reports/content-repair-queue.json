@@ -1,0 +1,142 @@
+{
+  "schemaVersion": "6.0",
+  "updatedAt": "2026-12-19",
+  "criticalMissingBodyCount": 0,
+  "secondaryEnhancementCandidates": [
+    {
+      "url": "/clients/clash-meta-for-android/",
+      "title": "Clash Meta for Android 下载与使用指南：Android规则配置、VPN权限及订阅｜clash梯子云",
+      "currentChars": 1359,
+      "priority": "P3",
+      "reason": "Secondary client leaf page (~1.2-1.3k chars); functionally valid, optional future deepening with platform-specific config examples."
+    },
+    {
+      "url": "/clients/clash-mi/",
+      "title": "Clash Mi 下载与使用指南：跨平台Mihomo与YAML配置｜clash梯子云",
+      "currentChars": 1231,
+      "priority": "P3",
+      "reason": "Secondary client leaf page (~1.2-1.3k chars); functionally valid, optional future deepening with platform-specific config examples."
+    },
+    {
+      "url": "/clients/clash-nyanpasu/",
+      "title": "Clash Nyanpasu 下载与使用指南：桌面配置增强、内核与迁移｜clash梯子云",
+      "currentChars": 1279,
+      "priority": "P3",
+      "reason": "Secondary client leaf page (~1.2-1.3k chars); functionally valid, optional future deepening with platform-specific config examples."
+    },
+    {
+      "url": "/clients/clash-party/",
+      "title": "Clash Party 下载与使用指南：项目更名、配置迁移及覆写｜clash梯子云",
+      "currentChars": 1312,
+      "priority": "P3",
+      "reason": "Secondary client leaf page (~1.2-1.3k chars); functionally valid, optional future deepening with platform-specific config examples."
+    },
+    {
+      "url": "/clients/hiddify/",
+      "title": "Hiddify 下载与使用指南：跨平台多协议及配置导入｜clash梯子云",
+      "currentChars": 1240,
+      "priority": "P3",
+      "reason": "Secondary client leaf page (~1.2-1.3k chars); functionally valid, optional future deepening with platform-specific config examples."
+    },
+    {
+      "url": "/clients/homeproxy/",
+      "title": "HomeProxy 下载与使用指南：sing-box路由代理、固件与架构｜clash梯子云",
+      "currentChars": 1306,
+      "priority": "P3",
+      "reason": "Secondary client leaf page (~1.2-1.3k chars); functionally valid, optional future deepening with platform-specific config examples."
+    },
+    {
+      "url": "/clients/karing/",
+      "title": "Karing 下载与使用指南：多订阅、路由规则与sing-box生态｜clash梯子云",
+      "currentChars": 1270,
+      "priority": "P3",
+      "reason": "Secondary client leaf page (~1.2-1.3k chars); functionally valid, optional future deepening with platform-specific config examples."
+    },
+    {
+      "url": "/clients/nekobox-android/",
+      "title": "NekoBox for Android 下载与使用指南：历史客户端、维护归档及迁移｜clash梯子云",
+      "currentChars": 1314,
+      "priority": "P3",
+      "reason": "Secondary client leaf page (~1.2-1.3k chars); functionally valid, optional future deepening with platform-specific config examples."
+    },
+    {
+      "url": "/clients/nikki/",
+      "title": "Nikki 下载与使用指南：Mihomo透明代理与固件前置条件｜clash梯子云",
+      "currentChars": 1256,
+      "priority": "P3",
+      "reason": "Secondary client leaf page (~1.2-1.3k chars); functionally valid, optional future deepening with platform-specific config examples."
+    },
+    {
+      "url": "/clients/oneclick/",
+      "title": "OneClick 下载与使用指南：轻量客户端与软件身份辨别｜clash梯子云",
+      "currentChars": 1337,
+      "priority": "P3",
+      "reason": "Secondary client leaf page (~1.2-1.3k chars); functionally valid, optional future deepening with platform-specific config examples."
+    },
+    {
+      "url": "/clients/passwall2/",
+      "title": "PassWall2 下载与使用指南：LuCI、多核心及访问控制｜clash梯子云",
+      "currentChars": 1263,
+      "priority": "P3",
+      "reason": "Secondary client leaf page (~1.2-1.3k chars); functionally valid, optional future deepening with platform-specific config examples."
+    },
+    {
+      "url": "/clients/potatso/",
+      "title": "Potatso 下载与使用指南：协议兼容、产品变化及软件付费｜clash梯子云",
+      "currentChars": 1274,
+      "priority": "P3",
+      "reason": "Secondary client leaf page (~1.2-1.3k chars); functionally valid, optional future deepening with platform-specific config examples."
+    },
+    {
+      "url": "/clients/quantumult-x/",
+      "title": "Quantumult X 下载与使用指南：规则、请求重写、脚本与DNS｜clash梯子云",
+      "currentChars": 1293,
+      "priority": "P3",
+      "reason": "Secondary client leaf page (~1.2-1.3k chars); functionally valid, optional future deepening with platform-specific config examples."
+    },
+    {
+      "url": "/clients/sing-box-android/",
+      "title": "sing-box for Android 下载与使用指南：官方图形客户端与原生配置｜clash梯子云",
+      "currentChars": 1279,
+      "priority": "P3",
+      "reason": "Secondary client leaf page (~1.2-1.3k chars); functionally valid, optional future deepening with platform-specific config examples."
+    },
+    {
+      "url": "/clients/sing-box-desktop/",
+      "title": "sing-box for Desktop 下载与使用指南：官方桌面客户端与核心程序区分｜clash梯子云",
+      "currentChars": 1324,
+      "priority": "P3",
+      "reason": "Secondary client leaf page (~1.2-1.3k chars); functionally valid, optional future deepening with platform-specific config examples."
+    },
+    {
+      "url": "/clients/streisand/",
+      "title": "Streisand 下载与使用指南：多协议节点及Apple端版本条件｜clash梯子云",
+      "currentChars": 1294,
+      "priority": "P3",
+      "reason": "Secondary client leaf page (~1.2-1.3k chars); functionally valid, optional future deepening with platform-specific config examples."
+    },
+    {
+      "url": "/clients/surge-ios/",
+      "title": "Surge 5 下载与使用指南：移动端网络诊断、规则与授权｜clash梯子云",
+      "currentChars": 1218,
+      "priority": "P3",
+      "reason": "Secondary client leaf page (~1.2-1.3k chars); functionally valid, optional future deepening with platform-specific config examples."
+    },
+    {
+      "url": "/clients/surge-mac/",
+      "title": "Surge Mac 下载与使用指南：桌面网络调试、授权及版本迁移｜clash梯子云",
+      "currentChars": 1232,
+      "priority": "P3",
+      "reason": "Secondary client leaf page (~1.2-1.3k chars); functionally valid, optional future deepening with platform-specific config examples."
+    },
+    {
+      "url": "/clients/v2raya/",
+      "title": "v2rayA 下载与使用指南：Web管理、Linux主机及透明代理｜clash梯子云",
+      "currentChars": 1284,
+      "priority": "P3",
+      "reason": "Secondary client leaf page (~1.2-1.3k chars); functionally valid, optional future deepening with platform-specific config examples."
+    }
+  ],
+  "humanReviewRequiredCount": 104,
+  "note": "All 104 canonical pages pass technical completeness; zero broken or stub pages. Secondary items are optional quality upgrades."
+}

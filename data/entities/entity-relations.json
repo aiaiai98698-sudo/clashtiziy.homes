@@ -1,0 +1,127 @@
+{
+  "generatedAt": "2026-12-19",
+  "totals": {
+    "brands": 34,
+    "plansRaw": 231,
+    "plansMatcherEligible": 122,
+    "clients": 28,
+    "aiTools": 45,
+    "freeResources": 48,
+    "shortDramaTools": 40,
+    "crossLibraryDeduplicated": 14
+  },
+  "dedupMappings": [
+    {
+      "shortDramaId": "SD-001",
+      "shortDramaEntityId": "sd-chatgpt",
+      "reusedAiEntityId": "ai-chatgpt",
+      "name": "ChatGPT",
+      "canonicalUrl": "/ai/",
+      "verticalSectionUrl": "/ai/short-drama/"
+    },
+    {
+      "shortDramaId": "SD-002",
+      "shortDramaEntityId": "sd-claude",
+      "reusedAiEntityId": "ai-claude",
+      "name": "Claude",
+      "canonicalUrl": "/ai/",
+      "verticalSectionUrl": "/ai/short-drama/"
+    },
+    {
+      "shortDramaId": "SD-003",
+      "shortDramaEntityId": "sd-gemini",
+      "reusedAiEntityId": "ai-gemini",
+      "name": "Gemini",
+      "canonicalUrl": "/ai/",
+      "verticalSectionUrl": "/ai/short-drama/"
+    },
+    {
+      "shortDramaId": "SD-004",
+      "shortDramaEntityId": "sd-deepseek",
+      "reusedAiEntityId": "ai-deepseek",
+      "name": "DeepSeek",
+      "canonicalUrl": "/ai/",
+      "verticalSectionUrl": "/ai/short-drama/"
+    },
+    {
+      "shortDramaId": "SD-005",
+      "shortDramaEntityId": "sd-kimi",
+      "reusedAiEntityId": "ai-kimi",
+      "name": "Kimi",
+      "canonicalUrl": "/ai/",
+      "verticalSectionUrl": "/ai/short-drama/"
+    },
+    {
+      "shortDramaId": "SD-006",
+      "shortDramaEntityId": "sd-doubao",
+      "reusedAiEntityId": "ai-doubao",
+      "name": "豆包",
+      "canonicalUrl": "/ai/",
+      "verticalSectionUrl": "/ai/short-drama/"
+    },
+    {
+      "shortDramaId": "SD-007",
+      "shortDramaEntityId": "sd-midjourney",
+      "reusedAiEntityId": "ai-midjourney",
+      "name": "Midjourney",
+      "canonicalUrl": "/ai/",
+      "verticalSectionUrl": "/ai/short-drama/"
+    },
+    {
+      "shortDramaId": "SD-008",
+      "shortDramaEntityId": "sd-chatgpt-image",
+      "reusedAiEntityId": "ai-chatgpt-image",
+      "name": "ChatGPT Image",
+      "canonicalUrl": "/ai/",
+      "verticalSectionUrl": "/ai/short-drama/"
+    },
+    {
+      "shortDramaId": "SD-009",
+      "shortDramaEntityId": "sd-firefly",
+      "reusedAiEntityId": "ai-adobe-firefly",
+      "name": "Adobe Firefly",
+      "canonicalUrl": "/ai/",
+      "verticalSectionUrl": "/ai/short-drama/"
+    },
+    {
+      "shortDramaId": "SD-011",
+      "shortDramaEntityId": "sd-flux",
+      "reusedAiEntityId": "ai-flux",
+      "name": "FLUX",
+      "canonicalUrl": "/ai/",
+      "verticalSectionUrl": "/ai/short-drama/"
+    },
+    {
+      "shortDramaId": "SD-019",
+      "shortDramaEntityId": "sd-runway",
+      "reusedAiEntityId": "ai-runway",
+      "name": "Runway",
+      "canonicalUrl": "/ai/",
+      "verticalSectionUrl": "/ai/short-drama/"
+    },
+    {
+      "shortDramaId": "SD-028",
+      "shortDramaEntityId": "sd-elevenlabs",
+      "reusedAiEntityId": "ai-elevenlabs",
+      "name": "ElevenLabs",
+      "canonicalUrl": "/ai/",
+      "verticalSectionUrl": "/ai/short-drama/"
+    },
+    {
+      "shortDramaId": "SD-030",
+      "shortDramaEntityId": "sd-suno",
+      "reusedAiEntityId": "ai-suno",
+      "name": "Suno",
+      "canonicalUrl": "/ai/",
+      "verticalSectionUrl": "/ai/short-drama/"
+    },
+    {
+      "shortDramaId": "SD-031",
+      "shortDramaEntityId": "sd-udio",
+      "reusedAiEntityId": "ai-udio",
+      "name": "Udio",
+      "canonicalUrl": "/ai/",
+      "verticalSectionUrl": "/ai/short-drama/"
+    }
+  ]
+}

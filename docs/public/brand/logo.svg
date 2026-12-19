@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" fill="none" role="img" aria-label="clash梯子云 蓝色折纸飞机标志">
+  <defs>
+    <linearGradient id="ctz-sky" x1="6" y1="6" x2="58" y2="58" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#EAF3FF"/>
+      <stop offset="100%" stop-color="#D6E8FF"/>
+    </linearGradient>
+    <linearGradient id="ctz-wing-top" x1="14" y1="30" x2="52" y2="14" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#246BFF"/>
+      <stop offset="100%" stop-color="#1556ED"/>
+    </linearGradient>
+    <linearGradient id="ctz-wing-side" x1="28" y1="36" x2="52" y2="14" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#1556ED"/>
+      <stop offset="100%" stop-color="#0E3FB8"/>
+    </linearGradient>
+  </defs>
+  <rect x="2" y="2" width="60" height="60" rx="16" fill="url(#ctz-sky)" stroke="#CFE1FF" stroke-width="1.5"/>
+  <!-- Soft cloud silhouette -->
+  <path d="M12 46c0-3.2 2.5-5.7 5.7-5.7.9 0 1.7.2 2.5.6 1.2-2.6 3.8-4.4 6.9-4.4 3.5 0 6.5 2.4 7.3 5.6.5-.1 1-.2 1.6-.2 2.9 0 5.2 2.3 5.2 5.1H12v-1z" fill="#FFFFFF" opacity="0.92"/>
+  <!-- Dashed flight trail -->
+  <path d="M11 49C18 48 24 44 29 38" stroke="#246BFF" stroke-width="2" stroke-linecap="round" stroke-dasharray="3 4" opacity="0.72"/>
+  <!-- Origami paper plane -->
+  <path d="M52 14L15 28.5l13.2 5.6L52 14z" fill="url(#ctz-wing-top)"/>
+  <path d="M52 14L28.2 34.1l3.6 11.4 5.5-7.4L52 14z" fill="#FFFFFF"/>
+  <path d="M52 14L37.3 38.1l8.5 5.4L52 14z" fill="url(#ctz-wing-side)"/>
+  <path d="M28.2 34.1l9.1 4-5.5 7.4-3.6-11.4z" fill="#C7DCFF"/>
+</svg>

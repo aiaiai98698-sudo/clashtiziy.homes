@@ -1,0 +1,5554 @@
+[
+  {
+    "brandId": "brand-guangsuyun",
+    "slug": "guangsuyun",
+    "name": "光速云",
+    "aliases": [
+      "光速云机场",
+      "Guangsuyun"
+    ],
+    "commercialOrder": 1,
+    "displayIndex": 1,
+    "commercialStatus": "lead",
+    "isHistorical": false,
+    "researchAngle": "七档套餐、IEPL/IPLC与Clash订阅",
+    "answerFirstSummary": "光速云是本资料库收录的网络订阅服务品牌。其核心选购问题是七档套餐、IEPL/IPLC与Clash订阅。已知价格与流量为：极速版25元/月168GB/月；轻量版99元/年69GB/月；147元一次性247GB；另有34、68、138、680元月付档。线路与技术方面，资料列IEPL、企业级内网专线、部分套餐IPLC、VLESS；香港20、台湾5、日本10、新加坡10、美国10、马来西亚2。使用方式方面，自研客户端及Clash、Shadowrocket；具体系统及套餐限制需核对。对于需要多地区、第三方订阅或多付款周期的用户，值得将实际付款、月度或总额度及客户端条件放在同一口径下查看。 不能从宣传或单次测量推出长期稳定性。需要特别核对：99元年付非8.25元实际月付；147元247GB是总额；ChatGPT、Gemini视节点；2.5Gbps是部分套餐标称规格。横向研究可以参考暮光加速、星岛梦、Roxi；分别比较付款周期、额度及设备条件；比较结论仅适用于实际已有证据，不替代实际购买页面或服务条款。",
+    "launchYear": "2020年",
+    "networkSummary": "资料列IEPL、企业级内网专线、部分套餐IPLC、VLESS；香港20、台湾5、日本10、新加坡10、美国10、马来西亚2",
+    "protocols": [
+      "VLESS"
+    ],
+    "regionsSummary": "资料列IEPL、企业级内网专线、部分套餐IPLC、VLESS；香港20、台湾5、日本10、新加坡10、美国10、马来西亚2",
+    "clientsSummary": "自研客户端及Clash、Shadowrocket；具体系统及套餐限制需核对",
+    "supportsThirdPartyClash": "conditional",
+    "paymentMethods": [],
+    "discountCodes": [
+      "AMM"
+    ],
+    "refundPolicy": null,
+    "devicePolicy": "资料记载轻量版/极速版/147总量包/定制版均不限设备（不等于允许违规共享账号）",
+    "aiStreamingSummary": "资料记载视节点而定：ChatGPT、Gemini；资料记载支持：Claude、Netflix、Disney+、YouTube、HBO Max、TikTok、Spotify。属于原资料描述，不证明具体节点、账号或当前可用性。",
+    "historicalPerfSummary": "2026-10-19 非晚高峰文字记录：香港 / 22ms / 529Mbps；台湾 / 41ms / 114Mbps；新加坡 / 46ms / 387Mbps；日本 / 57ms / 135Mbps；美国 / 143ms / 18Mbps。无本站独立原始证据。",
+    "limitations": [
+      "价格、流量重置时间、优惠码及客户端权限以原始文字资料为依据，下单前须在品牌官网复核当前条款",
+      "含历史文字性能记录或单日节点测速快照，不代表全天候稳定性或所有宽带运营商一致表现"
+    ],
+    "relatedBrandSlugs": [
+      "twilight",
+      "xingdaomeng",
+      "roxi"
+    ],
+    "canonicalUrl": "/brands/guangsuyun/",
+    "facts": [
+      {
+        "factId": "guangsuyun-identity",
+        "relation": "品牌 → 服务类别",
+        "value": "网络订阅 / 代理服务；不是机场航空设施",
+        "statusNote": "编辑分类"
+      },
+      {
+        "factId": "guangsuyun-plans",
+        "relation": "品牌 → 提供 → 套餐",
+        "value": "极速版25元/月168GB/月；轻量版99元/年69GB/月；147元一次性247GB；另有34、68、138、680元月付档",
+        "statusNote": "user_supplied；在售未核验"
+      },
+      {
+        "factId": "guangsuyun-network",
+        "relation": "品牌 → 线路 / 协议 / 地区",
+        "value": "资料列IEPL、企业级内网专线、部分套餐IPLC、VLESS；香港20、台湾5、日本10、新加坡10、美国10、马来西亚2",
+        "statusNote": "vendor_reported / user_supplied"
+      },
+      {
+        "factId": "guangsuyun-client",
+        "relation": "品牌或套餐 → 客户端 / 订阅条件",
+        "value": "自研客户端及Clash、Shadowrocket；具体系统及套餐限制需核对",
+        "statusNote": "依实际套餐及资料条件"
+      },
+      {
+        "factId": "guangsuyun-scenario",
+        "relation": "资料特征 → 用户研究场景",
+        "value": "需要多地区、第三方订阅或多付款周期的用户",
+        "statusNote": "编辑分析；非实际用户调查"
+      },
+      {
+        "factId": "guangsuyun-compare",
+        "relation": "品牌 → 可比对象",
+        "value": "暮光加速、星岛梦、Roxi；分别比较付款周期、额度及设备条件",
+        "statusNote": "编辑选题；非性能排名"
+      },
+      {
+        "factId": "guangsuyun-limits",
+        "relation": "事实 → 限制条件",
+        "value": "99元年付非8.25元实际月付；147元247GB是总额；ChatGPT、Gemini视节点；2.5Gbps是部分套餐标称规格",
+        "statusNote": "待核实 / 历史 / 条件说明"
+      },
+      {
+        "factId": "guangsuyun-entry",
+        "relation": "品牌 → 原始注册或推广入口",
+        "value": "`https://sahude.gsyvipaff.com/#/?code=keqgvT5Y`",
+        "statusNote": "原文保留；有效性及归属未核验"
+      },
+      {
+        "factId": "guangsuyun-offer",
+        "relation": "品牌 → 优惠码 / 邀请码",
+        "value": "**基础数据**：2020年运营（资料记载）；优惠码 AMM；年付入门99元/年、69GB/月，折合8.25元/月；月付入门25元/168GB。",
+        "statusNote": "原始记录；适用范围与时效须核对"
+      },
+      {
+        "factId": "guangsuyun-performance",
+        "relation": "品牌 → 性能记录",
+        "value": "2026-10-19 非晚高峰文字记录：香港 / 22ms / 529Mbps；台湾 / 41ms / 114Mbps；新加坡 / 46ms / 387Mbps；日本 / 57ms / 135Mbps；美国 / 143ms / 18Mbps。无本站独立原始证据。",
+        "statusNote": "历史文字记录 / 未测试；非本站独立实测"
+      },
+      {
+        "factId": "guangsuyun-availability",
+        "relation": "品牌或套餐 → AI / 流媒体资料",
+        "value": "资料记载视节点而定：ChatGPT、Gemini；资料记载支持：Claude、Netflix、Disney+、YouTube、HBO Max、TikTok、Spotify。属于原资料描述，不证明具体节点、账号或当前可用性。",
+        "statusNote": "品牌资料 / 历史 / 未核验"
+      }
+    ],
+    "faqs": [
+      {
+        "question": "光速云：99元轻量版每月多少流量？",
+        "answer": "原表为99元/年、69GB/月，折合8.25元/月，不是月付套餐。"
+      },
+      {
+        "question": "光速云：147元套餐每月重置吗？",
+        "answer": "不是，原表为247GB一次性总量，产品原文称不过期，不等于无限流量或永久运营。"
+      },
+      {
+        "question": "光速云：历史香港测速是多少？",
+        "answer": "2026-10-19非晚高峰文字记录为22ms、529Mbps；无原始截图及完整环境，不能代表现在或全天性能。"
+      },
+      {
+        "question": "光速云适合哪类用户了解？",
+        "answer": "从资料与选择条件看，可供需要多地区、第三方订阅或多付款周期的用户比较。需要先核对付款条件、设备或客户端及当前在售情况；不是速度或稳定性保证。"
+      },
+      {
+        "question": "光速云的线路、协议与客户端资料是什么？",
+        "answer": "资料列IEPL、企业级内网专线、部分套餐IPLC、VLESS；香港20、台湾5、日本10、新加坡10、美国10、马来西亚2。自研客户端及Clash、Shadowrocket；具体系统及套餐限制需核对。线路名称与协议不等于实际性能或通用订阅兼容。"
+      },
+      {
+        "question": "光速云和哪些机场可以比较？",
+        "answer": "暮光加速、星岛梦、Roxi；分别比较付款周期、额度及设备条件。只按可比事实研究，未知项不评分，历史与现行数据不混排。"
+      }
+    ],
+    "candidateKeywords": [
+      "光速云机场",
+      "光速云评测",
+      "光速云套餐价格",
+      "光速云 99元年付",
+      "光速云 147元不限时",
+      "光速云 极速版168GB",
+      "光速云 量子版568GB",
+      "光速云 定制套餐",
+      "光速云怎么样",
+      "光速云注册链接",
+      "光速云优惠码",
+      "光速云 AMM优惠码",
+      "光速云客户端",
+      "光速云使用教程",
+      "光速云 Clash订阅",
+      "光速云 Shadowrocket兼容",
+      "光速云节点与线路",
+      "光速云退款政策",
+      "光速云适合什么人",
+      "光速云运营状态",
+      "光速云 节点地区",
+      "光速云 历史测速",
+      "光速云 IEPL和IPLC",
+      "光速云 ChatGPT可用性"
+    ],
+    "rawSourceLineStart": 79,
+    "rawSourceLineEnd": 233,
+    "sourceDate": null,
+    "updatedAt": "2026-12-19",
+    "reviewStatus": "needs_human_review"
+  },
+  {
+    "brandId": "brand-twilight",
+    "slug": "twilight",
+    "name": "暮光加速",
+    "aliases": [
+      "暮光加速"
+    ],
+    "commercialOrder": 2,
+    "displayIndex": 2,
+    "commercialStatus": "commercial_featured",
+    "isHistorical": false,
+    "researchAngle": "九档套餐、BGP调度与不限时流量",
+    "answerFirstSummary": "暮光加速是本资料库收录的网络订阅服务品牌。其核心选购问题是九档套餐、BGP调度与不限时流量。已知价格与流量为：基础版20元/月120GB；标准40元/月240GB；年付109元70GB/月；一次性219元150GB、529元400GB、959元800GB。线路与技术方面，品牌资料称BGP智能调度及专线级出口，未统一给出协议。使用方式方面，资料列Windows、macOS、iOS、Android、Linux及多设备在线；具体第三方订阅未确认。对于需要跨平台办公、周期选择和备用流量的用户，值得将实际付款、月度或总额度及客户端条件放在同一口径下查看。 不能从宣传或单次测量推出长期稳定性。需要特别核对：muguang5555适用条件未完整提供；真人客服及晚高峰体验属资料描述。横向研究可以参考光速云、全球云、U1S1；比较20元档、年付及一次性档；比较结论仅适用于实际已有证据，不替代实际购买页面或服务条款。",
+    "launchYear": "2023年",
+    "networkSummary": "品牌资料称BGP智能调度及专线级出口，未统一给出协议",
+    "protocols": [],
+    "regionsSummary": "品牌资料称BGP智能调度及专线级出口，未统一给出协议",
+    "clientsSummary": "资料列Windows、macOS、iOS、Android、Linux及多设备在线；具体第三方订阅未确认",
+    "supportsThirdPartyClash": "conditional",
+    "paymentMethods": [],
+    "discountCodes": [],
+    "refundPolicy": null,
+    "devicePolicy": null,
+    "aiStreamingSummary": "资料记载支持：ChatGPT、Claude、Netflix、Disney+、YouTube、HBO Max、TikTok、Spotify；资料记载视节点而定：Gemini。属于原资料描述，不证明具体节点、账号或当前可用性。",
+    "historicalPerfSummary": "2026-10-19 非晚高峰文字记录：香港 / 26ms / 509Mbps；台湾 / 40ms / 107Mbps；新加坡 / 43ms / 419Mbps；日本 / 53ms / 150Mbps；美国 / 160ms / 19Mbps。无本站独立原始证据。",
+    "limitations": [
+      "价格、流量重置时间、优惠码及客户端权限以原始文字资料为依据，下单前须在品牌官网复核当前条款",
+      "含历史文字性能记录或单日节点测速快照，不代表全天候稳定性或所有宽带运营商一致表现"
+    ],
+    "relatedBrandSlugs": [
+      "guangsuyun",
+      "u1s1",
+      "globalcloud"
+    ],
+    "canonicalUrl": "/brands/twilight/",
+    "facts": [
+      {
+        "factId": "twilight-identity",
+        "relation": "品牌 → 服务类别",
+        "value": "网络订阅 / 代理服务；不是机场航空设施",
+        "statusNote": "编辑分类"
+      },
+      {
+        "factId": "twilight-plans",
+        "relation": "品牌 → 提供 → 套餐",
+        "value": "基础版20元/月120GB；标准40元/月240GB；年付109元70GB/月；一次性219元150GB、529元400GB、959元800GB",
+        "statusNote": "user_supplied；在售未核验"
+      },
+      {
+        "factId": "twilight-network",
+        "relation": "品牌 → 线路 / 协议 / 地区",
+        "value": "品牌资料称BGP智能调度及专线级出口，未统一给出协议",
+        "statusNote": "vendor_reported / user_supplied"
+      },
+      {
+        "factId": "twilight-client",
+        "relation": "品牌或套餐 → 客户端 / 订阅条件",
+        "value": "资料列Windows、macOS、iOS、Android、Linux及多设备在线；具体第三方订阅未确认",
+        "statusNote": "依实际套餐及资料条件"
+      },
+      {
+        "factId": "twilight-scenario",
+        "relation": "资料特征 → 用户研究场景",
+        "value": "需要跨平台办公、周期选择和备用流量的用户",
+        "statusNote": "编辑分析；非实际用户调查"
+      },
+      {
+        "factId": "twilight-compare",
+        "relation": "品牌 → 可比对象",
+        "value": "光速云、全球云、U1S1；比较20元档、年付及一次性档",
+        "statusNote": "编辑选题；非性能排名"
+      },
+      {
+        "factId": "twilight-limits",
+        "relation": "事实 → 限制条件",
+        "value": "muguang5555适用条件未完整提供；真人客服及晚高峰体验属资料描述",
+        "statusNote": "待核实 / 历史 / 条件说明"
+      },
+      {
+        "factId": "twilight-entry",
+        "relation": "品牌 → 原始注册或推广入口",
+        "value": "`https://varnexa.twilightaff.com/#/?code=D1LHglg3`",
+        "statusNote": "原文保留；有效性及归属未核验"
+      },
+      {
+        "factId": "twilight-offer",
+        "relation": "品牌 → 优惠码 / 邀请码",
+        "value": "**基础数据**：2023年运营 ／ 20元/月 120GB/月 ／ 优惠码 `muguang5555`；暮光加速以跨平台、多设备及 BGP 智能调度为资料定位。年付轻量版109元/年、70GB/月，折合约9.08元/月；月付20元/120GB起，并有多档一次性流量与定制套餐。适合关注付费周期、设备覆盖及日常办公的用户。优惠码资料为 muguang5555。",
+        "statusNote": "原始记录；适用范围与时效须核对"
+      },
+      {
+        "factId": "twilight-performance",
+        "relation": "品牌 → 性能记录",
+        "value": "2026-10-19 非晚高峰文字记录：香港 / 26ms / 509Mbps；台湾 / 40ms / 107Mbps；新加坡 / 43ms / 419Mbps；日本 / 53ms / 150Mbps；美国 / 160ms / 19Mbps。无本站独立原始证据。",
+        "statusNote": "历史文字记录 / 未测试；非本站独立实测"
+      },
+      {
+        "factId": "twilight-availability",
+        "relation": "品牌或套餐 → AI / 流媒体资料",
+        "value": "资料记载支持：ChatGPT、Claude、Netflix、Disney+、YouTube、HBO Max、TikTok、Spotify；资料记载视节点而定：Gemini。属于原资料描述，不证明具体节点、账号或当前可用性。",
+        "statusNote": "品牌资料 / 历史 / 未核验"
+      }
+    ],
+    "faqs": [
+      {
+        "question": "暮光加速：109元年付折合多少钱？",
+        "answer": "109÷12约9.08元/月，月度流量70GB，实际付款109元。"
+      },
+      {
+        "question": "暮光加速：不限时流量有哪几档？",
+        "answer": "原表列219元150GB、529元400GB、959元800GB一次性总额。"
+      },
+      {
+        "question": "暮光加速：支持Clash吗？",
+        "answer": "原清单未明确通用订阅及具体客户端支持，不凭全平台宣传推断。"
+      },
+      {
+        "question": "暮光加速适合哪类用户了解？",
+        "answer": "从资料与选择条件看，可供需要跨平台办公、周期选择和备用流量的用户比较。需要先核对付款条件、设备或客户端及当前在售情况；不是速度或稳定性保证。"
+      },
+      {
+        "question": "暮光加速的线路、协议与客户端资料是什么？",
+        "answer": "品牌资料称BGP智能调度及专线级出口，未统一给出协议。资料列Windows、macOS、iOS、Android、Linux及多设备在线；具体第三方订阅未确认。线路名称与协议不等于实际性能或通用订阅兼容。"
+      },
+      {
+        "question": "暮光加速和哪些机场可以比较？",
+        "answer": "光速云、全球云、U1S1；比较20元档、年付及一次性档。只按可比事实研究，未知项不评分，历史与现行数据不混排。"
+      }
+    ],
+    "candidateKeywords": [
+      "暮光加速机场",
+      "暮光加速评测",
+      "暮光加速套餐价格",
+      "暮光加速 20元120GB",
+      "暮光加速 109元年付",
+      "暮光加速 150GB不限时",
+      "暮光加速 400GB不限时",
+      "暮光加速 800GB不限时",
+      "暮光加速 多设备",
+      "暮光加速怎么样",
+      "暮光加速注册链接",
+      "暮光加速优惠码",
+      "暮光加速客户端",
+      "暮光加速使用教程",
+      "暮光加速节点与线路",
+      "暮光加速退款政策",
+      "暮光加速适合什么人",
+      "暮光加速运营状态",
+      "暮光加速 定制节点",
+      "暮光加速 暮光基础版",
+      "暮光加速 暮光标准版",
+      "暮光加速 BGP调度",
+      "暮光加速 muguang5555",
+      "暮光加速 AI办公"
+    ],
+    "rawSourceLineStart": 234,
+    "rawSourceLineEnd": 380,
+    "sourceDate": null,
+    "updatedAt": "2026-12-19",
+    "reviewStatus": "needs_human_review"
+  },
+  {
+    "brandId": "brand-flycat",
+    "slug": "flycat",
+    "name": "飞猫云",
+    "aliases": [
+      "飞猫云"
+    ],
+    "commercialOrder": 3,
+    "displayIndex": 3,
+    "commercialStatus": "commercial_featured",
+    "isHistorical": false,
+    "researchAngle": "专属客户端、84元学生版与新手使用",
+    "answerFirstSummary": "飞猫云是本资料库收录的网络订阅服务品牌。其核心选购问题是专属客户端、84元学生版与新手使用。已知价格与流量为：星耀25元/月150GB；学生版84元/年50GB/月；不限时680元1000GB；另有300、600、1000GB月付与定制。线路与技术方面，资料强调亚太及欧美节点；协议与具体线路未统一标注。使用方式方面，专属客户端下载登录；第三方订阅政策未明确。对于不想手动导入订阅的初学者及轻度用户，值得将实际付款、月度或总额度及客户端条件放在同一口径下查看。 不能从宣传或单次测量推出长期稳定性。需要特别核对：不默认兼容Clash；学生版是否有身份门槛及退款条件未记载。横向研究可以参考隐形人、闪跃、灵猫网络；比较登录方式及年付流量；比较结论仅适用于实际已有证据，不替代实际购买页面或服务条款。",
+    "launchYear": "2023年",
+    "networkSummary": "资料强调亚太及欧美节点；协议与具体线路未统一标注",
+    "protocols": [],
+    "regionsSummary": "资料强调亚太及欧美节点；协议与具体线路未统一标注",
+    "clientsSummary": "专属客户端下载登录；第三方订阅政策未明确",
+    "supportsThirdPartyClash": "yes_reported",
+    "paymentMethods": [],
+    "discountCodes": [],
+    "refundPolicy": null,
+    "devicePolicy": null,
+    "aiStreamingSummary": "资料记载支持：ChatGPT、Claude、Netflix、Disney+、YouTube、HBO Max、TikTok、Spotify；资料记载视节点而定：Gemini。属于原资料描述，不证明具体节点、账号或当前可用性。",
+    "historicalPerfSummary": "2026-10-19 非晚高峰文字记录：香港 / 21ms / 526Mbps；台湾 / 41ms / 116Mbps；新加坡 / 45ms / 413Mbps；日本 / 54ms / 138Mbps；美国 / 178ms / 14Mbps。无本站独立原始证据。",
+    "limitations": [
+      "价格、流量重置时间、优惠码及客户端权限以原始文字资料为依据，下单前须在品牌官网复核当前条款",
+      "含历史文字性能记录或单日节点测速快照，不代表全天候稳定性或所有宽带运营商一致表现"
+    ],
+    "relatedBrandSlugs": [
+      "invisible",
+      "civetnet",
+      "flashleap"
+    ],
+    "canonicalUrl": "/brands/flycat/",
+    "facts": [
+      {
+        "factId": "flycat-identity",
+        "relation": "品牌 → 服务类别",
+        "value": "网络订阅 / 代理服务；不是机场航空设施",
+        "statusNote": "编辑分类"
+      },
+      {
+        "factId": "flycat-plans",
+        "relation": "品牌 → 提供 → 套餐",
+        "value": "星耀25元/月150GB；学生版84元/年50GB/月；不限时680元1000GB；另有300、600、1000GB月付与定制",
+        "statusNote": "user_supplied；在售未核验"
+      },
+      {
+        "factId": "flycat-network",
+        "relation": "品牌 → 线路 / 协议 / 地区",
+        "value": "资料强调亚太及欧美节点；协议与具体线路未统一标注",
+        "statusNote": "vendor_reported / user_supplied"
+      },
+      {
+        "factId": "flycat-client",
+        "relation": "品牌或套餐 → 客户端 / 订阅条件",
+        "value": "专属客户端下载登录；第三方订阅政策未明确",
+        "statusNote": "依实际套餐及资料条件"
+      },
+      {
+        "factId": "flycat-scenario",
+        "relation": "资料特征 → 用户研究场景",
+        "value": "不想手动导入订阅的初学者及轻度用户",
+        "statusNote": "编辑分析；非实际用户调查"
+      },
+      {
+        "factId": "flycat-compare",
+        "relation": "品牌 → 可比对象",
+        "value": "隐形人、闪跃、灵猫网络；比较登录方式及年付流量",
+        "statusNote": "编辑选题；非性能排名"
+      },
+      {
+        "factId": "flycat-limits",
+        "relation": "事实 → 限制条件",
+        "value": "不默认兼容Clash；学生版是否有身份门槛及退款条件未记载",
+        "statusNote": "待核实 / 历史 / 条件说明"
+      },
+      {
+        "factId": "flycat-entry",
+        "relation": "品牌 → 原始注册或推广入口",
+        "value": "`https://guangs.flycataff.com/#/?code=6uq0Xe9y`",
+        "statusNote": "原文保留；有效性及归属未核验"
+      },
+      {
+        "factId": "flycat-offer",
+        "relation": "品牌 → 优惠码 / 邀请码",
+        "value": "**基础数据**：2023年运营 ／ 年付约7元/月 50GB/月 ／ 优惠码 `flycat888`",
+        "statusNote": "原始记录；适用范围与时效须核对"
+      },
+      {
+        "factId": "flycat-performance",
+        "relation": "品牌 → 性能记录",
+        "value": "2026-10-19 非晚高峰文字记录：香港 / 21ms / 526Mbps；台湾 / 41ms / 116Mbps；新加坡 / 45ms / 413Mbps；日本 / 54ms / 138Mbps；美国 / 178ms / 14Mbps。无本站独立原始证据。",
+        "statusNote": "历史文字记录 / 未测试；非本站独立实测"
+      },
+      {
+        "factId": "flycat-availability",
+        "relation": "品牌或套餐 → AI / 流媒体资料",
+        "value": "资料记载支持：ChatGPT、Claude、Netflix、Disney+、YouTube、HBO Max、TikTok、Spotify；资料记载视节点而定：Gemini。属于原资料描述，不证明具体节点、账号或当前可用性。",
+        "statusNote": "品牌资料 / 历史 / 未核验"
+      }
+    ],
+    "faqs": [
+      {
+        "question": "飞猫云：学生版是不是7元月付？",
+        "answer": "84元/年，50GB/月，折合7元/月；不是独立月付档。"
+      },
+      {
+        "question": "飞猫云需要配置订阅吗？",
+        "answer": "资料主打专属客户端登录；第三方订阅是否提供尚未明确。"
+      },
+      {
+        "question": "飞猫云：不限时套餐多少流量？",
+        "answer": "资料记录680元一次性1000GB；有效期、重复购买与续费须核对。"
+      },
+      {
+        "question": "飞猫云适合哪类用户了解？",
+        "answer": "从资料与选择条件看，可供不想手动导入订阅的初学者及轻度用户比较。需要先核对付款条件、设备或客户端及当前在售情况；不是速度或稳定性保证。"
+      },
+      {
+        "question": "飞猫云的线路、协议与客户端资料是什么？",
+        "answer": "资料强调亚太及欧美节点；协议与具体线路未统一标注。专属客户端下载登录；第三方订阅政策未明确。线路名称与协议不等于实际性能或通用订阅兼容。"
+      },
+      {
+        "question": "飞猫云和哪些机场可以比较？",
+        "answer": "隐形人、闪跃、灵猫网络；比较登录方式及年付流量。只按可比事实研究，未知项不评分，历史与现行数据不混排。"
+      }
+    ],
+    "candidateKeywords": [
+      "飞猫云机场",
+      "飞猫云评测",
+      "飞猫云套餐价格",
+      "飞猫云 84元学生版",
+      "飞猫云 50GB年付",
+      "飞猫云 星耀版150GB",
+      "飞猫云 星环版300GB",
+      "飞猫云 银河版600GB",
+      "飞猫云 宇宙版1000GB",
+      "飞猫云 不限时1000GB",
+      "飞猫云怎么样",
+      "飞猫云注册链接",
+      "飞猫云优惠码",
+      "飞猫云客户端",
+      "飞猫云使用教程",
+      "飞猫云 专属客户端",
+      "飞猫云 第三方订阅",
+      "飞猫云节点与线路",
+      "飞猫云退款政策",
+      "飞猫云适合什么人",
+      "飞猫云运营状态",
+      "飞猫云 登录使用",
+      "飞猫云 flycat888",
+      "飞猫云 新手机场"
+    ],
+    "rawSourceLineStart": 381,
+    "rawSourceLineEnd": 524,
+    "sourceDate": null,
+    "updatedAt": "2026-12-19",
+    "reviewStatus": "needs_human_review"
+  },
+  {
+    "brandId": "brand-breezenet",
+    "slug": "breezenet",
+    "name": "微风网络",
+    "aliases": [
+      "微风网络"
+    ],
+    "commercialOrder": 4,
+    "displayIndex": 4,
+    "commercialStatus": "commercial_featured",
+    "isHistorical": false,
+    "researchAngle": "详细价格表、清风年付与VLESS",
+    "answerFirstSummary": "微风网络是本资料库收录的网络订阅服务品牌。其核心选购问题是详细价格表、清风年付与VLESS。已知价格与流量为：乘风27元/月200GB、破风57元500GB、御风127元1200GB；清风137元/年100GB/月；一次性200元270GB、370元570GB。线路与技术方面，资料列IEPL、VLESS及香港、新加坡、日本、美国原生IP宣传。使用方式方面，原清单未统一明确具体订阅客户端名单。对于需要中高流量、比较入门与年付的用户，值得将实际付款、月度或总额度及客户端条件放在同一口径下查看。 不能从宣传或单次测量推出长期稳定性。需要特别核对：旧摘要7元/月50GB与详细表不同；不能作为当前价格。横向研究可以参考光速云、快狸、一翻云；比较200GB附近与大流量档；比较结论仅适用于实际已有证据，不替代实际购买页面或服务条款。",
+    "launchYear": "2023年",
+    "networkSummary": "资料列IEPL、VLESS及香港、新加坡、日本、美国原生IP宣传",
+    "protocols": [
+      "VLESS"
+    ],
+    "regionsSummary": "资料列IEPL、VLESS及香港、新加坡、日本、美国原生IP宣传",
+    "clientsSummary": "原清单未统一明确具体订阅客户端名单",
+    "supportsThirdPartyClash": "unknown",
+    "paymentMethods": [],
+    "discountCodes": [
+      "flat888"
+    ],
+    "refundPolicy": null,
+    "devicePolicy": null,
+    "aiStreamingSummary": "资料记载支持：ChatGPT、Claude、Netflix、Disney+、YouTube、HBO Max、TikTok、Spotify；资料记载视节点而定：Gemini。属于原资料描述，不证明具体节点、账号或当前可用性。",
+    "historicalPerfSummary": "2026-10-19 非晚高峰文字记录：香港 / 25ms / 546Mbps；台湾 / 40ms / 115Mbps；新加坡 / 43ms / 384Mbps；日本 / 54ms / 131Mbps；美国 / 167ms / 17Mbps。无本站独立原始证据。",
+    "limitations": [
+      "价格、流量重置时间、优惠码及客户端权限以原始文字资料为依据，下单前须在品牌官网复核当前条款",
+      "含历史文字性能记录或单日节点测速快照，不代表全天候稳定性或所有宽带运营商一致表现"
+    ],
+    "relatedBrandSlugs": [
+      "guangsuyun",
+      "kuaili",
+      "yifanyun"
+    ],
+    "canonicalUrl": "/brands/breezenet/",
+    "facts": [
+      {
+        "factId": "breezenet-identity",
+        "relation": "品牌 → 服务类别",
+        "value": "网络订阅 / 代理服务；不是机场航空设施",
+        "statusNote": "编辑分类"
+      },
+      {
+        "factId": "breezenet-plans",
+        "relation": "品牌 → 提供 → 套餐",
+        "value": "乘风27元/月200GB、破风57元500GB、御风127元1200GB；清风137元/年100GB/月；一次性200元270GB、370元570GB",
+        "statusNote": "user_supplied；在售未核验"
+      },
+      {
+        "factId": "breezenet-network",
+        "relation": "品牌 → 线路 / 协议 / 地区",
+        "value": "资料列IEPL、VLESS及香港、新加坡、日本、美国原生IP宣传",
+        "statusNote": "vendor_reported / user_supplied"
+      },
+      {
+        "factId": "breezenet-client",
+        "relation": "品牌或套餐 → 客户端 / 订阅条件",
+        "value": "原清单未统一明确具体订阅客户端名单",
+        "statusNote": "依实际套餐及资料条件"
+      },
+      {
+        "factId": "breezenet-scenario",
+        "relation": "资料特征 → 用户研究场景",
+        "value": "需要中高流量、比较入门与年付的用户",
+        "statusNote": "编辑分析；非实际用户调查"
+      },
+      {
+        "factId": "breezenet-compare",
+        "relation": "品牌 → 可比对象",
+        "value": "光速云、快狸、一翻云；比较200GB附近与大流量档",
+        "statusNote": "编辑选题；非性能排名"
+      },
+      {
+        "factId": "breezenet-limits",
+        "relation": "事实 → 限制条件",
+        "value": "旧摘要7元/月50GB与详细表不同；不能作为当前价格",
+        "statusNote": "待核实 / 历史 / 条件说明"
+      },
+      {
+        "factId": "breezenet-entry",
+        "relation": "品牌 → 原始注册或推广入口",
+        "value": "`https://edp01.breezenetaff.com/#/?code=t3huofyI`",
+        "statusNote": "原文保留；有效性及归属未核验"
+      },
+      {
+        "factId": "breezenet-offer",
+        "relation": "品牌 → 优惠码 / 邀请码",
+        "value": "**基础数据**：2023年运营（资料记载）；详细表年付137元/100GB每月，折合约11.42元/月；优惠码 flat888。旧摘要7元/月、50GB作为历史记录保留。",
+        "statusNote": "原始记录；适用范围与时效须核对"
+      },
+      {
+        "factId": "breezenet-performance",
+        "relation": "品牌 → 性能记录",
+        "value": "2026-10-19 非晚高峰文字记录：香港 / 25ms / 546Mbps；台湾 / 40ms / 115Mbps；新加坡 / 43ms / 384Mbps；日本 / 54ms / 131Mbps；美国 / 167ms / 17Mbps。无本站独立原始证据。",
+        "statusNote": "历史文字记录 / 未测试；非本站独立实测"
+      },
+      {
+        "factId": "breezenet-availability",
+        "relation": "品牌或套餐 → AI / 流媒体资料",
+        "value": "资料记载支持：ChatGPT、Claude、Netflix、Disney+、YouTube、HBO Max、TikTok、Spotify；资料记载视节点而定：Gemini。属于原资料描述，不证明具体节点、账号或当前可用性。",
+        "statusNote": "品牌资料 / 历史 / 未核验"
+      }
+    ],
+    "faqs": [
+      {
+        "question": "微风网络年付到底多少钱？",
+        "answer": "详细表清风137元/年100GB/月，折合约11.42元；旧摘要另行归档。"
+      },
+      {
+        "question": "微风网络：27元乘风有多少流量？",
+        "answer": "原表200GB/月；57元破风为500GB/月。"
+      },
+      {
+        "question": "微风网络：可以直接确认所有AI可用吗？",
+        "answer": "原文支持列表属资料记录，Gemini视节点；没有逐项原始测试证据。"
+      },
+      {
+        "question": "微风网络适合哪类用户了解？",
+        "answer": "从资料与选择条件看，可供需要中高流量、比较入门与年付的用户比较。需要先核对付款条件、设备或客户端及当前在售情况；不是速度或稳定性保证。"
+      },
+      {
+        "question": "微风网络的线路、协议与客户端资料是什么？",
+        "answer": "资料列IEPL、VLESS及香港、新加坡、日本、美国原生IP宣传。原清单未统一明确具体订阅客户端名单。线路名称与协议不等于实际性能或通用订阅兼容。"
+      },
+      {
+        "question": "微风网络和哪些机场可以比较？",
+        "answer": "光速云、快狸、一翻云；比较200GB附近与大流量档。只按可比事实研究，未知项不评分，历史与现行数据不混排。"
+      }
+    ],
+    "candidateKeywords": [
+      "微风网络机场",
+      "微风网络评测",
+      "微风网络套餐价格",
+      "微风网络 清风137元",
+      "微风网络 乘风27元",
+      "微风网络 破风500GB",
+      "微风网络 御风1200GB",
+      "微风网络 旧价格区别",
+      "微风网络 100GB年付",
+      "微风网络怎么样",
+      "微风网络注册链接",
+      "微风网络优惠码",
+      "微风网络客户端",
+      "微风网络使用教程",
+      "微风网络节点与线路",
+      "微风网络退款政策",
+      "微风网络适合什么人",
+      "微风网络运营状态",
+      "微风网络 信风不限时",
+      "微风网络 长风不限时",
+      "微风网络 flat888",
+      "微风网络 IEPL",
+      "微风网络 VLESS",
+      "微风网络 原生IP"
+    ],
+    "rawSourceLineStart": 525,
+    "rawSourceLineEnd": 667,
+    "sourceDate": null,
+    "updatedAt": "2026-12-19",
+    "reviewStatus": "needs_human_review"
+  },
+  {
+    "brandId": "brand-dalaoyun",
+    "slug": "dalaoyun",
+    "name": "大佬云",
+    "aliases": [
+      "大佬云"
+    ],
+    "commercialOrder": 5,
+    "displayIndex": 5,
+    "commercialStatus": "commercial_featured",
+    "isHistorical": false,
+    "researchAngle": "低预算60GB年付与实际支付核查",
+    "answerFirstSummary": "大佬云是本资料库收录的网络订阅服务品牌。其核心选购问题是低预算60GB年付与实际支付核查。已知价格与流量为：年付折合约5.6元/月、60GB/月，实际年付总价未提供。线路与技术方面，资料列IEPL、VLESS，2024年运营。使用方式方面，资料列自研客户端及第三方订阅，具体软件未列。对于预算优先、轻量使用并愿意核对付款总额的用户，值得将实际付款、月度或总额度及客户端条件放在同一口径下查看。 不能从宣传或单次测量推出长期稳定性。需要特别核对：dly888、季付及以上7折；无完整价表及实测。横向研究可以参考闪电鼠、云界线、榴莲云、环球梯；规格接近，不虚构差异；比较结论仅适用于实际已有证据，不替代实际购买页面或服务条款。",
+    "launchYear": "2024年",
+    "networkSummary": "资料列IEPL、VLESS，2024年运营",
+    "protocols": [
+      "VLESS"
+    ],
+    "regionsSummary": "资料列IEPL、VLESS，2024年运营",
+    "clientsSummary": "资料列自研客户端及第三方订阅，具体软件未列",
+    "supportsThirdPartyClash": "conditional",
+    "paymentMethods": [],
+    "discountCodes": [],
+    "refundPolicy": null,
+    "devicePolicy": null,
+    "aiStreamingSummary": "按原档案的场景宣传或历史摘要描述；缺少统一逐项测试，不推断支持列表。",
+    "historicalPerfSummary": "无可比逐地区有效测量；不生成实测图或性能排名",
+    "limitations": [
+      "价格、流量重置时间、优惠码及客户端权限以原始文字资料为依据，下单前须在品牌官网复核当前条款",
+      "含历史文字性能记录或单日节点测速快照，不代表全天候稳定性或所有宽带运营商一致表现"
+    ],
+    "relatedBrandSlugs": [
+      "shandianshu",
+      "yunjiexian",
+      "liulianyun",
+      "huanqiuti"
+    ],
+    "canonicalUrl": "/brands/dalaoyun/",
+    "facts": [
+      {
+        "factId": "dalaoyun-identity",
+        "relation": "品牌 → 服务类别",
+        "value": "网络订阅 / 代理服务；不是机场航空设施",
+        "statusNote": "编辑分类"
+      },
+      {
+        "factId": "dalaoyun-plans",
+        "relation": "品牌 → 提供 → 套餐",
+        "value": "年付折合约5.6元/月、60GB/月，实际年付总价未提供",
+        "statusNote": "user_supplied；在售未核验"
+      },
+      {
+        "factId": "dalaoyun-network",
+        "relation": "品牌 → 线路 / 协议 / 地区",
+        "value": "资料列IEPL、VLESS，2024年运营",
+        "statusNote": "vendor_reported / user_supplied"
+      },
+      {
+        "factId": "dalaoyun-client",
+        "relation": "品牌或套餐 → 客户端 / 订阅条件",
+        "value": "资料列自研客户端及第三方订阅，具体软件未列",
+        "statusNote": "依实际套餐及资料条件"
+      },
+      {
+        "factId": "dalaoyun-scenario",
+        "relation": "资料特征 → 用户研究场景",
+        "value": "预算优先、轻量使用并愿意核对付款总额的用户",
+        "statusNote": "编辑分析；非实际用户调查"
+      },
+      {
+        "factId": "dalaoyun-compare",
+        "relation": "品牌 → 可比对象",
+        "value": "闪电鼠、云界线、榴莲云、环球梯；规格接近，不虚构差异",
+        "statusNote": "编辑选题；非性能排名"
+      },
+      {
+        "factId": "dalaoyun-limits",
+        "relation": "事实 → 限制条件",
+        "value": "dly888、季付及以上7折；无完整价表及实测",
+        "statusNote": "待核实 / 历史 / 条件说明"
+      },
+      {
+        "factId": "dalaoyun-entry",
+        "relation": "品牌 → 原始注册或推广入口",
+        "value": "`https://qwerty.dalaoyunaff.com/#/?code=jCPLmoWN`",
+        "statusNote": "原文保留；有效性及归属未核验"
+      },
+      {
+        "factId": "dalaoyun-offer",
+        "relation": "品牌 → 优惠码 / 邀请码",
+        "value": "**基础数据**：2024年运营 ／ 年付约5.6元/月 60GB/月 ／ 优惠码 `dly888`",
+        "statusNote": "原始记录；适用范围与时效须核对"
+      },
+      {
+        "factId": "dalaoyun-performance",
+        "relation": "品牌 → 性能记录",
+        "value": "无可比逐地区有效测量；不生成实测图或性能排名",
+        "statusNote": "历史文字记录 / 未测试；非本站独立实测"
+      },
+      {
+        "factId": "dalaoyun-availability",
+        "relation": "品牌或套餐 → AI / 流媒体资料",
+        "value": "按原档案的场景宣传或历史摘要描述；缺少统一逐项测试，不推断支持列表。",
+        "statusNote": "品牌资料 / 历史 / 未核验"
+      }
+    ],
+    "faqs": [
+      {
+        "question": "大佬云：5.6元能按月买吗？",
+        "answer": "这是资料中的年付折合月价，未提供实际月付或年付总价。"
+      },
+      {
+        "question": "大佬云：优惠码是什么？",
+        "answer": "资料记录dly888及季付以上7折，具体叠加与适用条件未明。"
+      },
+      {
+        "question": "大佬云：比闪电鼠更快吗？",
+        "answer": "无可比性能证据，不能据相近价格推断速度优劣。"
+      },
+      {
+        "question": "大佬云适合哪类用户了解？",
+        "answer": "从资料与选择条件看，可供预算优先、轻量使用并愿意核对付款总额的用户比较。需要先核对付款条件、设备或客户端及当前在售情况；不是速度或稳定性保证。"
+      },
+      {
+        "question": "大佬云的线路、协议与客户端资料是什么？",
+        "answer": "资料列IEPL、VLESS，2024年运营。资料列自研客户端及第三方订阅，具体软件未列。线路名称与协议不等于实际性能或通用订阅兼容。"
+      },
+      {
+        "question": "大佬云和哪些机场可以比较？",
+        "answer": "闪电鼠、云界线、榴莲云、环球梯；规格接近，不虚构差异。只按可比事实研究，未知项不评分，历史与现行数据不混排。"
+      }
+    ],
+    "candidateKeywords": [
+      "大佬云机场",
+      "大佬云评测",
+      "大佬云套餐价格",
+      "大佬云 5.6元折算",
+      "大佬云 60GB年付",
+      "大佬云 实际年付金额",
+      "大佬云 设备限制",
+      "大佬云 套餐总价",
+      "大佬云怎么样",
+      "大佬云注册链接",
+      "大佬云优惠码",
+      "大佬云 季付7折",
+      "大佬云客户端",
+      "大佬云使用教程",
+      "大佬云 第三方订阅",
+      "大佬云节点与线路",
+      "大佬云退款政策",
+      "大佬云适合什么人",
+      "大佬云运营状态",
+      "大佬云 dly888",
+      "大佬云 IEPL",
+      "大佬云 VLESS",
+      "大佬云 轻量预算",
+      "大佬云 同价位比较"
+    ],
+    "rawSourceLineStart": 668,
+    "rawSourceLineEnd": 797,
+    "sourceDate": null,
+    "updatedAt": "2026-12-19",
+    "reviewStatus": "needs_human_review"
+  },
+  {
+    "brandId": "brand-xingdaomeng",
+    "slug": "xingdaomeng",
+    "name": "星岛梦",
+    "aliases": [
+      "星岛梦"
+    ],
+    "commercialOrder": 6,
+    "displayIndex": 6,
+    "commercialStatus": "commercial_featured",
+    "isHistorical": false,
+    "researchAngle": "九档产品、1倍流量与多设备",
+    "answerFirstSummary": "星岛梦是本资料库收录的网络订阅服务品牌。其核心选购问题是九档产品、1倍流量与多设备。已知价格与流量为：月付25元150GB；年付96元60GB/月；一次性100元100GB、300元300GB、600元1000GB。线路与技术方面，资料列IEPL、1倍流量、多个地区；具体协议未统一给出。使用方式方面，品牌资料称不限设备，实际同时在线及第三方订阅条件未明。对于多设备、月度与备用流量组合，值得将实际付款、月度或总额度及客户端条件放在同一口径下查看。 不能从宣传或单次测量推出长期稳定性。需要特别核对：不限设备及平台支持不能视为所有套餐无条件保证。横向研究可以参考光速云、二猫云、SOGO云；比较一次性档与设备资料；比较结论仅适用于实际已有证据，不替代实际购买页面或服务条款。",
+    "launchYear": "2020年",
+    "networkSummary": "资料列IEPL、1倍流量、多个地区；具体协议未统一给出",
+    "protocols": [],
+    "regionsSummary": "资料列IEPL、1倍流量、多个地区；具体协议未统一给出",
+    "clientsSummary": "品牌资料称不限设备，实际同时在线及第三方订阅条件未明",
+    "supportsThirdPartyClash": "yes_reported",
+    "paymentMethods": [],
+    "discountCodes": [],
+    "refundPolicy": null,
+    "devicePolicy": null,
+    "aiStreamingSummary": "资料记载支持：ChatGPT、Claude、Netflix、Disney+、YouTube、HBO Max、TikTok、Spotify；资料记载视节点而定：Gemini。属于原资料描述，不证明具体节点、账号或当前可用性。",
+    "historicalPerfSummary": "2026-10-19 非晚高峰文字记录：香港 / 27ms / 504Mbps；台湾 / 41ms / 103Mbps；新加坡 / 44ms / 411Mbps；日本 / 57ms / 136Mbps；美国 / 177ms / 18Mbps。无本站独立原始证据。",
+    "limitations": [
+      "价格、流量重置时间、优惠码及客户端权限以原始文字资料为依据，下单前须在品牌官网复核当前条款",
+      "含历史文字性能记录或单日节点测速快照，不代表全天候稳定性或所有宽带运营商一致表现"
+    ],
+    "relatedBrandSlugs": [
+      "guangsuyun",
+      "ermaoyun",
+      "sogoyun"
+    ],
+    "canonicalUrl": "/brands/xingdaomeng/",
+    "facts": [
+      {
+        "factId": "xingdaomeng-identity",
+        "relation": "品牌 → 服务类别",
+        "value": "网络订阅 / 代理服务；不是机场航空设施",
+        "statusNote": "编辑分类"
+      },
+      {
+        "factId": "xingdaomeng-plans",
+        "relation": "品牌 → 提供 → 套餐",
+        "value": "月付25元150GB；年付96元60GB/月；一次性100元100GB、300元300GB、600元1000GB",
+        "statusNote": "user_supplied；在售未核验"
+      },
+      {
+        "factId": "xingdaomeng-network",
+        "relation": "品牌 → 线路 / 协议 / 地区",
+        "value": "资料列IEPL、1倍流量、多个地区；具体协议未统一给出",
+        "statusNote": "vendor_reported / user_supplied"
+      },
+      {
+        "factId": "xingdaomeng-client",
+        "relation": "品牌或套餐 → 客户端 / 订阅条件",
+        "value": "品牌资料称不限设备，实际同时在线及第三方订阅条件未明",
+        "statusNote": "依实际套餐及资料条件"
+      },
+      {
+        "factId": "xingdaomeng-scenario",
+        "relation": "资料特征 → 用户研究场景",
+        "value": "多设备、月度与备用流量组合",
+        "statusNote": "编辑分析；非实际用户调查"
+      },
+      {
+        "factId": "xingdaomeng-compare",
+        "relation": "品牌 → 可比对象",
+        "value": "光速云、二猫云、SOGO云；比较一次性档与设备资料",
+        "statusNote": "编辑选题；非性能排名"
+      },
+      {
+        "factId": "xingdaomeng-limits",
+        "relation": "事实 → 限制条件",
+        "value": "不限设备及平台支持不能视为所有套餐无条件保证",
+        "statusNote": "待核实 / 历史 / 条件说明"
+      },
+      {
+        "factId": "xingdaomeng-entry",
+        "relation": "品牌 → 原始注册或推广入口",
+        "value": "`https://guangs.xingdaomeng.com/#/?code=1TynBYnR`",
+        "statusNote": "原文保留；有效性及归属未核验"
+      },
+      {
+        "factId": "xingdaomeng-offer",
+        "relation": "品牌 → 优惠码 / 邀请码",
+        "value": "**基础数据**：2020年运营 ／ 年付约8元/月 60GB/月 ／ 优惠码 `nmw888`",
+        "statusNote": "原始记录；适用范围与时效须核对"
+      },
+      {
+        "factId": "xingdaomeng-performance",
+        "relation": "品牌 → 性能记录",
+        "value": "2026-10-19 非晚高峰文字记录：香港 / 27ms / 504Mbps；台湾 / 41ms / 103Mbps；新加坡 / 44ms / 411Mbps；日本 / 57ms / 136Mbps；美国 / 177ms / 18Mbps。无本站独立原始证据。",
+        "statusNote": "历史文字记录 / 未测试；非本站独立实测"
+      },
+      {
+        "factId": "xingdaomeng-availability",
+        "relation": "品牌或套餐 → AI / 流媒体资料",
+        "value": "资料记载支持：ChatGPT、Claude、Netflix、Disney+、YouTube、HBO Max、TikTok、Spotify；资料记载视节点而定：Gemini。属于原资料描述，不证明具体节点、账号或当前可用性。",
+        "statusNote": "品牌资料 / 历史 / 未核验"
+      }
+    ],
+    "faqs": [
+      {
+        "question": "星岛梦：96元年付有多少流量？",
+        "answer": "60GB/月，折合8元/月。"
+      },
+      {
+        "question": "星岛梦：1000GB一次性套餐多少钱？",
+        "answer": "原表600元一次性，产品原称永久不限时，不等于无限流量。"
+      },
+      {
+        "question": "星岛梦：多设备会各自获得流量吗？",
+        "answer": "不能据不限设备推断每台独立额度；共享及同时在线条件应核对。"
+      },
+      {
+        "question": "星岛梦适合哪类用户了解？",
+        "answer": "从资料与选择条件看，可供多设备、月度与备用流量组合比较。需要先核对付款条件、设备或客户端及当前在售情况；不是速度或稳定性保证。"
+      },
+      {
+        "question": "星岛梦的线路、协议与客户端资料是什么？",
+        "answer": "资料列IEPL、1倍流量、多个地区；具体协议未统一给出。品牌资料称不限设备，实际同时在线及第三方订阅条件未明。线路名称与协议不等于实际性能或通用订阅兼容。"
+      },
+      {
+        "question": "星岛梦和哪些机场可以比较？",
+        "answer": "光速云、二猫云、SOGO云；比较一次性档与设备资料。只按可比事实研究，未知项不评分，历史与现行数据不混排。"
+      }
+    ],
+    "candidateKeywords": [
+      "星岛梦机场",
+      "星岛梦评测",
+      "星岛梦套餐价格",
+      "星岛梦 96元年付",
+      "星岛梦 超量150G",
+      "星岛梦 进阶300G",
+      "星岛梦 闪光500G",
+      "星岛梦 1倍流量",
+      "星岛梦 多设备",
+      "星岛梦怎么样",
+      "星岛梦注册链接",
+      "星岛梦优惠码",
+      "星岛梦客户端",
+      "星岛梦使用教程",
+      "星岛梦节点与线路",
+      "星岛梦退款政策",
+      "星岛梦适合什么人",
+      "星岛梦运营状态",
+      "星岛梦 贴心小包",
+      "星岛梦 旗舰1T",
+      "星岛梦 永久不限时100",
+      "星岛梦 永久不限时1TB",
+      "星岛梦 nmw888",
+      "星岛梦 IEPL"
+    ],
+    "rawSourceLineStart": 798,
+    "rawSourceLineEnd": 943,
+    "sourceDate": null,
+    "updatedAt": "2026-12-19",
+    "reviewStatus": "needs_human_review"
+  },
+  {
+    "brandId": "brand-jilianyun",
+    "slug": "jilianyun",
+    "name": "极连云",
+    "aliases": [
+      "极连云"
+    ],
+    "commercialOrder": 7,
+    "displayIndex": 7,
+    "commercialStatus": "commercial_featured",
+    "isHistorical": false,
+    "researchAngle": "18元100GB与光年梯同价位比较",
+    "answerFirstSummary": "极连云是本资料库收录的网络订阅服务品牌。其核心选购问题是18元100GB与光年梯同价位比较。已知价格与流量为：已知18元/月100GB/月；完整价格表缺失。线路与技术方面，资料列IEPL，2024年运营；具体协议未标注。使用方式方面，自研客户端与第三方客户端资料，具体软件未明确。对于18元预算且关注客户端灵活性的用户，值得将实际付款、月度或总额度及客户端条件放在同一口径下查看。 不能从宣传或单次测量推出长期稳定性。需要特别核对：ji8888折扣范围未说明；缺原始测速、设备和协议资料。横向研究可以参考光年梯；同价多10GB的是光年梯，其他性能不可判定；比较结论仅适用于实际已有证据，不替代实际购买页面或服务条款。",
+    "launchYear": "2024年",
+    "networkSummary": "资料列IEPL，2024年运营；具体协议未标注",
+    "protocols": [
+      "VLESS"
+    ],
+    "regionsSummary": "资料列IEPL，2024年运营；具体协议未标注",
+    "clientsSummary": "自研客户端与第三方客户端资料，具体软件未明确",
+    "supportsThirdPartyClash": "conditional",
+    "paymentMethods": [],
+    "discountCodes": [],
+    "refundPolicy": null,
+    "devicePolicy": null,
+    "aiStreamingSummary": "按原档案的场景宣传或历史摘要描述；缺少统一逐项测试，不推断支持列表。",
+    "historicalPerfSummary": "无可比逐地区有效测量；不生成实测图或性能排名",
+    "limitations": [
+      "价格、流量重置时间、优惠码及客户端权限以原始文字资料为依据，下单前须在品牌官网复核当前条款",
+      "含历史文字性能记录或单日节点测速快照，不代表全天候稳定性或所有宽带运营商一致表现"
+    ],
+    "relatedBrandSlugs": [
+      "guangnianti"
+    ],
+    "canonicalUrl": "/brands/jilianyun/",
+    "facts": [
+      {
+        "factId": "jilianyun-identity",
+        "relation": "品牌 → 服务类别",
+        "value": "网络订阅 / 代理服务；不是机场航空设施",
+        "statusNote": "编辑分类"
+      },
+      {
+        "factId": "jilianyun-plans",
+        "relation": "品牌 → 提供 → 套餐",
+        "value": "已知18元/月100GB/月；完整价格表缺失",
+        "statusNote": "user_supplied；在售未核验"
+      },
+      {
+        "factId": "jilianyun-network",
+        "relation": "品牌 → 线路 / 协议 / 地区",
+        "value": "资料列IEPL，2024年运营；具体协议未标注",
+        "statusNote": "vendor_reported / user_supplied"
+      },
+      {
+        "factId": "jilianyun-client",
+        "relation": "品牌或套餐 → 客户端 / 订阅条件",
+        "value": "自研客户端与第三方客户端资料，具体软件未明确",
+        "statusNote": "依实际套餐及资料条件"
+      },
+      {
+        "factId": "jilianyun-scenario",
+        "relation": "资料特征 → 用户研究场景",
+        "value": "18元预算且关注客户端灵活性的用户",
+        "statusNote": "编辑分析；非实际用户调查"
+      },
+      {
+        "factId": "jilianyun-compare",
+        "relation": "品牌 → 可比对象",
+        "value": "光年梯；同价多10GB的是光年梯，其他性能不可判定",
+        "statusNote": "编辑选题；非性能排名"
+      },
+      {
+        "factId": "jilianyun-limits",
+        "relation": "事实 → 限制条件",
+        "value": "ji8888折扣范围未说明；缺原始测速、设备和协议资料",
+        "statusNote": "待核实 / 历史 / 条件说明"
+      },
+      {
+        "factId": "jilianyun-entry",
+        "relation": "品牌 → 原始注册或推广入口",
+        "value": "`https://guangs.jlyvipaff.com/#/?code=VM1rKGUu`",
+        "statusNote": "原文保留；有效性及归属未核验"
+      },
+      {
+        "factId": "jilianyun-offer",
+        "relation": "品牌 → 优惠码 / 邀请码",
+        "value": "**基础数据**：2024年运营 ／ 18元/月 100GB/月 ／ 优惠码 `ji8888`",
+        "statusNote": "原始记录；适用范围与时效须核对"
+      },
+      {
+        "factId": "jilianyun-performance",
+        "relation": "品牌 → 性能记录",
+        "value": "无可比逐地区有效测量；不生成实测图或性能排名",
+        "statusNote": "历史文字记录 / 未测试；非本站独立实测"
+      },
+      {
+        "factId": "jilianyun-availability",
+        "relation": "品牌或套餐 → AI / 流媒体资料",
+        "value": "按原档案的场景宣传或历史摘要描述；缺少统一逐项测试，不推断支持列表。",
+        "statusNote": "品牌资料 / 历史 / 未核验"
+      }
+    ],
+    "faqs": [
+      {
+        "question": "极连云：与光年梯价格一样吗？",
+        "answer": "已知两者均18元/月，极连云100GB、光年梯110GB。"
+      },
+      {
+        "question": "极连云是什么协议？",
+        "answer": "原清单未明确，不能借用光年梯的VLESS资料。"
+      },
+      {
+        "question": "极连云支持哪些AI？",
+        "answer": "仅有常见AI场景描述，未提供逐项测试。"
+      },
+      {
+        "question": "极连云适合哪类用户了解？",
+        "answer": "从资料与选择条件看，可供18元预算且关注客户端灵活性的用户比较。需要先核对付款条件、设备或客户端及当前在售情况；不是速度或稳定性保证。"
+      },
+      {
+        "question": "极连云的线路、协议与客户端资料是什么？",
+        "answer": "资料列IEPL，2024年运营；具体协议未标注。自研客户端与第三方客户端资料，具体软件未明确。线路名称与协议不等于实际性能或通用订阅兼容。"
+      },
+      {
+        "question": "极连云和哪些机场可以比较？",
+        "answer": "光年梯；同价多10GB的是光年梯，其他性能不可判定。只按可比事实研究，未知项不评分，历史与现行数据不混排。"
+      }
+    ],
+    "candidateKeywords": [
+      "极连云机场",
+      "极连云评测",
+      "极连云套餐价格",
+      "极连云 18元100GB",
+      "极连云 18元专线",
+      "极连云 月度流量",
+      "极连云 设备限制",
+      "极连云 入门套餐",
+      "极连云怎么样",
+      "极连云注册链接",
+      "极连云优惠码",
+      "极连云客户端",
+      "极连云使用教程",
+      "极连云 协议类型",
+      "极连云 自研客户端",
+      "极连云 第三方客户端",
+      "极连云节点与线路",
+      "极连云退款政策",
+      "极连云适合什么人",
+      "极连云运营状态",
+      "极连云 ji8888",
+      "极连云 IEPL",
+      "极连云与光年梯",
+      "极连云 AI场景"
+    ],
+    "rawSourceLineStart": 944,
+    "rawSourceLineEnd": 1070,
+    "sourceDate": null,
+    "updatedAt": "2026-12-19",
+    "reviewStatus": "needs_human_review"
+  },
+  {
+    "brandId": "brand-speedworld",
+    "slug": "speedworld",
+    "name": "速界",
+    "aliases": [
+      "速界"
+    ],
+    "commercialOrder": 8,
+    "displayIndex": 8,
+    "commercialStatus": "commercial_featured",
+    "isHistorical": false,
+    "researchAngle": "25元150GB、VLESS与AI应用条件",
+    "answerFirstSummary": "速界是本资料库收录的网络订阅服务品牌。其核心选购问题是25元150GB、VLESS与AI应用条件。已知价格与流量为：已知25元/月150GB/月；未提供完整套餐表。线路与技术方面，资料列IEPL、VLESS，2024年运营。使用方式方面，资料列自研客户端与第三方订阅，具体软件支持待核对。对于AI办公、日常网络与25元预算比较，值得将实际付款、月度或总额度及客户端条件放在同一口径下查看。 不能从宣传或单次测量推出长期稳定性。需要特别核对：sss1111规则未详；AI可用性取决于IP、地区及平台规则。横向研究可以参考可信云、飞猫云、星岛梦；比较同价额度及客户端；比较结论仅适用于实际已有证据，不替代实际购买页面或服务条款。",
+    "launchYear": "2024年",
+    "networkSummary": "资料列IEPL、VLESS，2024年运营",
+    "protocols": [
+      "VLESS"
+    ],
+    "regionsSummary": "资料列IEPL、VLESS，2024年运营",
+    "clientsSummary": "资料列自研客户端与第三方订阅，具体软件支持待核对",
+    "supportsThirdPartyClash": "conditional",
+    "paymentMethods": [],
+    "discountCodes": [],
+    "refundPolicy": null,
+    "devicePolicy": null,
+    "aiStreamingSummary": "按原档案的场景宣传或历史摘要描述；缺少统一逐项测试，不推断支持列表。",
+    "historicalPerfSummary": "无可比逐地区有效测量；不生成实测图或性能排名",
+    "limitations": [
+      "价格、流量重置时间、优惠码及客户端权限以原始文字资料为依据，下单前须在品牌官网复核当前条款",
+      "含历史文字性能记录或单日节点测速快照，不代表全天候稳定性或所有宽带运营商一致表现"
+    ],
+    "relatedBrandSlugs": [
+      "flycat",
+      "xingdaomeng",
+      "kexinyun"
+    ],
+    "canonicalUrl": "/brands/speedworld/",
+    "facts": [
+      {
+        "factId": "speedworld-identity",
+        "relation": "品牌 → 服务类别",
+        "value": "网络订阅 / 代理服务；不是机场航空设施",
+        "statusNote": "编辑分类"
+      },
+      {
+        "factId": "speedworld-plans",
+        "relation": "品牌 → 提供 → 套餐",
+        "value": "已知25元/月150GB/月；未提供完整套餐表",
+        "statusNote": "user_supplied；在售未核验"
+      },
+      {
+        "factId": "speedworld-network",
+        "relation": "品牌 → 线路 / 协议 / 地区",
+        "value": "资料列IEPL、VLESS，2024年运营",
+        "statusNote": "vendor_reported / user_supplied"
+      },
+      {
+        "factId": "speedworld-client",
+        "relation": "品牌或套餐 → 客户端 / 订阅条件",
+        "value": "资料列自研客户端与第三方订阅，具体软件支持待核对",
+        "statusNote": "依实际套餐及资料条件"
+      },
+      {
+        "factId": "speedworld-scenario",
+        "relation": "资料特征 → 用户研究场景",
+        "value": "AI办公、日常网络与25元预算比较",
+        "statusNote": "编辑分析；非实际用户调查"
+      },
+      {
+        "factId": "speedworld-compare",
+        "relation": "品牌 → 可比对象",
+        "value": "可信云、飞猫云、星岛梦；比较同价额度及客户端",
+        "statusNote": "编辑选题；非性能排名"
+      },
+      {
+        "factId": "speedworld-limits",
+        "relation": "事实 → 限制条件",
+        "value": "sss1111规则未详；AI可用性取决于IP、地区及平台规则",
+        "statusNote": "待核实 / 历史 / 条件说明"
+      },
+      {
+        "factId": "speedworld-entry",
+        "relation": "品牌 → 原始注册或推广入口",
+        "value": "`https://guangs.speedworldaff.cc/#/register?code=xgXzEfZB`",
+        "statusNote": "原文保留；有效性及归属未核验"
+      },
+      {
+        "factId": "speedworld-offer",
+        "relation": "品牌 → 优惠码 / 邀请码",
+        "value": "**基础数据**：2024年运营 ／ 25元/月 150GB/月 ／ 优惠码 `sss1111`",
+        "statusNote": "原始记录；适用范围与时效须核对"
+      },
+      {
+        "factId": "speedworld-performance",
+        "relation": "品牌 → 性能记录",
+        "value": "无可比逐地区有效测量；不生成实测图或性能排名",
+        "statusNote": "历史文字记录 / 未测试；非本站独立实测"
+      },
+      {
+        "factId": "speedworld-availability",
+        "relation": "品牌或套餐 → AI / 流媒体资料",
+        "value": "按原档案的场景宣传或历史摘要描述；缺少统一逐项测试，不推断支持列表。",
+        "statusNote": "品牌资料 / 历史 / 未核验"
+      }
+    ],
+    "faqs": [
+      {
+        "question": "速界是否永久支持所有AI？",
+        "answer": "不能保证，原资料亦强调IP、地区和平台规则影响。"
+      },
+      {
+        "question": "速界：25元套餐是多少流量？",
+        "answer": "已知150GB/月，其他档位未给出。"
+      },
+      {
+        "question": "速界：与可信云有什么区别？",
+        "answer": "均有25元150GB、IEPL及VLESS资料；速界强调自研与第三方双支持和AI场景，可信云仅列第三方支持；性能未知。"
+      },
+      {
+        "question": "速界适合哪类用户了解？",
+        "answer": "从资料与选择条件看，可供AI办公、日常网络与25元预算比较比较。需要先核对付款条件、设备或客户端及当前在售情况；不是速度或稳定性保证。"
+      },
+      {
+        "question": "速界的线路、协议与客户端资料是什么？",
+        "answer": "资料列IEPL、VLESS，2024年运营。资料列自研客户端与第三方订阅，具体软件支持待核对。线路名称与协议不等于实际性能或通用订阅兼容。"
+      },
+      {
+        "question": "速界和哪些机场可以比较？",
+        "answer": "可信云、飞猫云、星岛梦；比较同价额度及客户端。只按可比事实研究，未知项不评分，历史与现行数据不混排。"
+      }
+    ],
+    "candidateKeywords": [
+      "速界机场",
+      "速界评测",
+      "速界套餐价格",
+      "速界 25元150GB",
+      "速界 25元机场",
+      "速界怎么样",
+      "速界注册链接",
+      "速界优惠码",
+      "速界客户端",
+      "速界使用教程",
+      "速界 第三方订阅",
+      "速界节点与线路",
+      "速界退款政策",
+      "速界适合什么人",
+      "速界运营状态",
+      "速界 节点可用性",
+      "速界 sss1111",
+      "速界 IEPL",
+      "速界 VLESS",
+      "速界 ChatGPT网络",
+      "速界 Claude网络",
+      "速界 Gemini网络",
+      "速界 AI办公",
+      "速界与可信云"
+    ],
+    "rawSourceLineStart": 1071,
+    "rawSourceLineEnd": 1202,
+    "sourceDate": null,
+    "updatedAt": "2026-12-19",
+    "reviewStatus": "needs_human_review"
+  },
+  {
+    "brandId": "brand-invisible",
+    "slug": "invisible",
+    "name": "隐形人",
+    "aliases": [
+      "隐形人"
+    ],
+    "commercialOrder": 9,
+    "displayIndex": 9,
+    "commercialStatus": "commercial_featured",
+    "isHistorical": false,
+    "researchAngle": "专属客户端、24元144GB与IPLC",
+    "answerFirstSummary": "隐形人是本资料库收录的网络订阅服务品牌。其核心选购问题是专属客户端、24元144GB与IPLC。已知价格与流量为：白银24元/月144GB；星耀109元/年80GB/月；一次性229元160GB、549元420GB、1199元1TB。线路与技术方面，资料列IPLC；协议未标注。使用方式方面，原文明确专属客户端，不提供订阅链接。对于偏好登录使用、不需要外部订阅的用户，值得将实际付款、月度或总额度及客户端条件放在同一口径下查看。 不能从宣传或单次测量推出长期稳定性。需要特别核对：旧100GB摘要与144GB详表冲突；yxr888、moon80需核对；测速表全空。横向研究可以参考飞猫云、SOGO云、梯子云；重点比较是否提供通用订阅；比较结论仅适用于实际已有证据，不替代实际购买页面或服务条款。",
+    "launchYear": null,
+    "networkSummary": "资料列IPLC；协议未标注",
+    "protocols": [],
+    "regionsSummary": "资料列IPLC；协议未标注",
+    "clientsSummary": "原文明确专属客户端，不提供订阅链接",
+    "supportsThirdPartyClash": "unknown",
+    "paymentMethods": [],
+    "discountCodes": [],
+    "refundPolicy": null,
+    "devicePolicy": null,
+    "aiStreamingSummary": "资料记载支持：ChatGPT、Netflix、Disney+、YouTube、HBO Max、Spotify；资料记载视节点而定：Claude、Gemini、TikTok。属于原资料描述，不证明具体节点、账号或当前可用性。",
+    "historicalPerfSummary": "无可比逐地区有效测量；不生成实测图或性能排名",
+    "limitations": [
+      "价格、流量重置时间、优惠码及客户端权限以原始文字资料为依据，下单前须在品牌官网复核当前条款",
+      "含历史文字性能记录或单日节点测速快照，不代表全天候稳定性或所有宽带运营商一致表现"
+    ],
+    "relatedBrandSlugs": [
+      "flycat",
+      "sogoyun",
+      "tiziyun"
+    ],
+    "canonicalUrl": "/brands/invisible/",
+    "facts": [
+      {
+        "factId": "invisible-identity",
+        "relation": "品牌 → 服务类别",
+        "value": "网络订阅 / 代理服务；不是机场航空设施",
+        "statusNote": "编辑分类"
+      },
+      {
+        "factId": "invisible-plans",
+        "relation": "品牌 → 提供 → 套餐",
+        "value": "白银24元/月144GB；星耀109元/年80GB/月；一次性229元160GB、549元420GB、1199元1TB",
+        "statusNote": "user_supplied；在售未核验"
+      },
+      {
+        "factId": "invisible-network",
+        "relation": "品牌 → 线路 / 协议 / 地区",
+        "value": "资料列IPLC；协议未标注",
+        "statusNote": "vendor_reported / user_supplied"
+      },
+      {
+        "factId": "invisible-client",
+        "relation": "品牌或套餐 → 客户端 / 订阅条件",
+        "value": "原文明确专属客户端，不提供订阅链接",
+        "statusNote": "依实际套餐及资料条件"
+      },
+      {
+        "factId": "invisible-scenario",
+        "relation": "资料特征 → 用户研究场景",
+        "value": "偏好登录使用、不需要外部订阅的用户",
+        "statusNote": "编辑分析；非实际用户调查"
+      },
+      {
+        "factId": "invisible-compare",
+        "relation": "品牌 → 可比对象",
+        "value": "飞猫云、SOGO云、梯子云；重点比较是否提供通用订阅",
+        "statusNote": "编辑选题；非性能排名"
+      },
+      {
+        "factId": "invisible-limits",
+        "relation": "事实 → 限制条件",
+        "value": "旧100GB摘要与144GB详表冲突；yxr888、moon80需核对；测速表全空",
+        "statusNote": "待核实 / 历史 / 条件说明"
+      },
+      {
+        "factId": "invisible-entry",
+        "relation": "品牌 → 原始注册或推广入口",
+        "value": "`https://yinxingren1.invisibleaff.com/#/?code=kcyEeoJT`",
+        "statusNote": "原文保留；有效性及归属未核验"
+      },
+      {
+        "factId": "invisible-offer",
+        "relation": "品牌 → 优惠码 / 邀请码",
+        "value": "- 优惠码候选：yxr888、moon80（后者资料称8折，适用范围未标注）。；隐形人以 IPLC 及专属客户端为资料定位，不提供第三方订阅。详细套餐表记录24元/月、144GB，年付109元、80GB/月，另有大流量及一次性套餐。适合偏好登录即用的用户；旧流量记录与优惠码存在差异，不能把品牌宣传的晚高峰表现视为实测。",
+        "statusNote": "原始记录；适用范围与时效须核对"
+      },
+      {
+        "factId": "invisible-performance",
+        "relation": "品牌 → 性能记录",
+        "value": "无可比逐地区有效测量；不生成实测图或性能排名",
+        "statusNote": "历史文字记录 / 未测试；非本站独立实测"
+      },
+      {
+        "factId": "invisible-availability",
+        "relation": "品牌或套餐 → AI / 流媒体资料",
+        "value": "资料记载支持：ChatGPT、Netflix、Disney+、YouTube、HBO Max、Spotify；资料记载视节点而定：Claude、Gemini、TikTok。属于原资料描述，不证明具体节点、账号或当前可用性。",
+        "statusNote": "品牌资料 / 历史 / 未核验"
+      }
+    ],
+    "faqs": [
+      {
+        "question": "隐形人支持Clash订阅吗？",
+        "answer": "原文明确不提供订阅链接，按专属客户端使用；不能标注通用订阅支持。"
+      },
+      {
+        "question": "隐形人：入门月付到底多少流量？",
+        "answer": "详细表24元144GB/月，旧100GB记录保留不覆盖。"
+      },
+      {
+        "question": "隐形人：是否有实际晚高峰测速？",
+        "answer": "未提供有效数值及原始证据，不能用品牌零卡顿宣传代替。"
+      },
+      {
+        "question": "隐形人适合哪类用户了解？",
+        "answer": "从资料与选择条件看，可供偏好登录使用、不需要外部订阅的用户比较。需要先核对付款条件、设备或客户端及当前在售情况；不是速度或稳定性保证。"
+      },
+      {
+        "question": "隐形人的线路、协议与客户端资料是什么？",
+        "answer": "资料列IPLC；协议未标注。原文明确专属客户端，不提供订阅链接。线路名称与协议不等于实际性能或通用订阅兼容。"
+      },
+      {
+        "question": "隐形人和哪些机场可以比较？",
+        "answer": "飞猫云、SOGO云、梯子云；重点比较是否提供通用订阅。只按可比事实研究，未知项不评分，历史与现行数据不混排。"
+      }
+    ],
+    "candidateKeywords": [
+      "隐形人机场",
+      "隐形人评测",
+      "隐形人套餐价格",
+      "隐形人 白银纪元144GB",
+      "隐形人 黄金序列360GB",
+      "隐形人 星耀风暴109元",
+      "隐形人 一次性流量",
+      "隐形人 年付80GB",
+      "隐形人怎么样",
+      "隐形人注册链接",
+      "隐形人优惠码",
+      "隐形人客户端",
+      "隐形人使用教程",
+      "隐形人 专属客户端",
+      "隐形人 不提供订阅",
+      "隐形人 Clash支持情况",
+      "隐形人节点与线路",
+      "隐形人退款政策",
+      "隐形人适合什么人",
+      "隐形人运营状态",
+      "隐形人 IPLC",
+      "隐形人 moon80",
+      "隐形人 yxr888",
+      "隐形人 晚高峰证据"
+    ],
+    "rawSourceLineStart": 1203,
+    "rawSourceLineEnd": 1353,
+    "sourceDate": null,
+    "updatedAt": "2026-12-19",
+    "reviewStatus": "needs_human_review"
+  },
+  {
+    "brandId": "brand-u1s1",
+    "slug": "u1s1",
+    "name": "U1S1",
+    "aliases": [
+      "U1S1"
+    ],
+    "commercialOrder": 10,
+    "displayIndex": 10,
+    "commercialStatus": "commercial_featured",
+    "isHistorical": false,
+    "researchAngle": "IPLC、20元120GB与1500GB大流量",
+    "answerFirstSummary": "U1S1是本资料库收录的网络订阅服务品牌。其核心选购问题是IPLC、20元120GB与1500GB大流量。已知价格与流量为：20元120GB、40元300GB、100元700GB、180元1500GB月付；年付96元60GB/月。线路与技术方面，资料列IPLC、2025年运营、2000Mbps标称带宽。使用方式方面，品牌称不限设备同时连接；具体客户端及协议未明确。对于多设备及周期大流量研究，值得将实际付款、月度或总额度及客户端条件放在同一口径下查看。 不能从宣传或单次测量推出长期稳定性。需要特别核对：旧1000GB一次性包未在详细表出现；不得作为在售；akaka规则未详。横向研究可以参考暮光加速、全球云；比较20元与40元档；比较结论仅适用于实际已有证据，不替代实际购买页面或服务条款。",
+    "launchYear": "2025年",
+    "networkSummary": "资料列IPLC、2025年运营、2000Mbps标称带宽",
+    "protocols": [],
+    "regionsSummary": "资料列IPLC、2025年运营、2000Mbps标称带宽",
+    "clientsSummary": "品牌称不限设备同时连接；具体客户端及协议未明确",
+    "supportsThirdPartyClash": "unknown",
+    "paymentMethods": [],
+    "discountCodes": [],
+    "refundPolicy": null,
+    "devicePolicy": null,
+    "aiStreamingSummary": "资料记载支持：ChatGPT、Claude、Netflix、Disney+、YouTube、HBO Max、TikTok、Spotify；资料记载视节点而定：Gemini。属于原资料描述，不证明具体节点、账号或当前可用性。",
+    "historicalPerfSummary": "2026-10-19 非晚高峰文字记录：香港 / 24ms / 538Mbps；台湾 / 39ms / 107Mbps；新加坡 / 46ms / 414Mbps；日本 / 57ms / 133Mbps；美国 / 134ms / 20Mbps。无本站独立原始证据。",
+    "limitations": [
+      "价格、流量重置时间、优惠码及客户端权限以原始文字资料为依据，下单前须在品牌官网复核当前条款",
+      "含历史文字性能记录或单日节点测速快照，不代表全天候稳定性或所有宽带运营商一致表现"
+    ],
+    "relatedBrandSlugs": [
+      "twilight",
+      "globalcloud"
+    ],
+    "canonicalUrl": "/brands/u1s1/",
+    "facts": [
+      {
+        "factId": "u1s1-identity",
+        "relation": "品牌 → 服务类别",
+        "value": "网络订阅 / 代理服务；不是机场航空设施",
+        "statusNote": "编辑分类"
+      },
+      {
+        "factId": "u1s1-plans",
+        "relation": "品牌 → 提供 → 套餐",
+        "value": "20元120GB、40元300GB、100元700GB、180元1500GB月付；年付96元60GB/月",
+        "statusNote": "user_supplied；在售未核验"
+      },
+      {
+        "factId": "u1s1-network",
+        "relation": "品牌 → 线路 / 协议 / 地区",
+        "value": "资料列IPLC、2025年运营、2000Mbps标称带宽",
+        "statusNote": "vendor_reported / user_supplied"
+      },
+      {
+        "factId": "u1s1-client",
+        "relation": "品牌或套餐 → 客户端 / 订阅条件",
+        "value": "品牌称不限设备同时连接；具体客户端及协议未明确",
+        "statusNote": "依实际套餐及资料条件"
+      },
+      {
+        "factId": "u1s1-scenario",
+        "relation": "资料特征 → 用户研究场景",
+        "value": "多设备及周期大流量研究",
+        "statusNote": "编辑分析；非实际用户调查"
+      },
+      {
+        "factId": "u1s1-compare",
+        "relation": "品牌 → 可比对象",
+        "value": "暮光加速、全球云；比较20元与40元档",
+        "statusNote": "编辑选题；非性能排名"
+      },
+      {
+        "factId": "u1s1-limits",
+        "relation": "事实 → 限制条件",
+        "value": "旧1000GB一次性包未在详细表出现；不得作为在售；akaka规则未详",
+        "statusNote": "待核实 / 历史 / 条件说明"
+      },
+      {
+        "factId": "u1s1-entry",
+        "relation": "品牌 → 原始注册或推广入口",
+        "value": "`https://guangs.vipaff.cc/#/?code=xhX5X22f`",
+        "statusNote": "原文保留；有效性及归属未核验"
+      },
+      {
+        "factId": "u1s1-offer",
+        "relation": "品牌 → 优惠码 / 邀请码",
+        "value": "**基础数据**：2025年运营 ／ 20元/月 120GB/月 ／ 优惠码 `akaka`",
+        "statusNote": "原始记录；适用范围与时效须核对"
+      },
+      {
+        "factId": "u1s1-performance",
+        "relation": "品牌 → 性能记录",
+        "value": "2026-10-19 非晚高峰文字记录：香港 / 24ms / 538Mbps；台湾 / 39ms / 107Mbps；新加坡 / 46ms / 414Mbps；日本 / 57ms / 133Mbps；美国 / 134ms / 20Mbps。无本站独立原始证据。",
+        "statusNote": "历史文字记录 / 未测试；非本站独立实测"
+      },
+      {
+        "factId": "u1s1-availability",
+        "relation": "品牌或套餐 → AI / 流媒体资料",
+        "value": "资料记载支持：ChatGPT、Claude、Netflix、Disney+、YouTube、HBO Max、TikTok、Spotify；资料记载视节点而定：Gemini。属于原资料描述，不证明具体节点、账号或当前可用性。",
+        "statusNote": "品牌资料 / 历史 / 未核验"
+      }
+    ],
+    "faqs": [
+      {
+        "question": "U1S1有1000GB一次性套餐吗？",
+        "answer": "旧介绍有提及，但详细表无记录，不能当作现行在售。"
+      },
+      {
+        "question": "U1S1：40元档有多少流量？",
+        "answer": "300GB/月，20元档120GB/月。"
+      },
+      {
+        "question": "U1S1：2000Mbps是实际速度吗？",
+        "answer": "属于资料宣传的带宽规格，不是用户实际下载测量。"
+      },
+      {
+        "question": "U1S1适合哪类用户了解？",
+        "answer": "从资料与选择条件看，可供多设备及周期大流量研究比较。需要先核对付款条件、设备或客户端及当前在售情况；不是速度或稳定性保证。"
+      },
+      {
+        "question": "U1S1的线路、协议与客户端资料是什么？",
+        "answer": "资料列IPLC、2025年运营、2000Mbps标称带宽。品牌称不限设备同时连接；具体客户端及协议未明确。线路名称与协议不等于实际性能或通用订阅兼容。"
+      },
+      {
+        "question": "U1S1和哪些机场可以比较？",
+        "answer": "暮光加速、全球云；比较20元与40元档。只按可比事实研究，未知项不评分，历史与现行数据不混排。"
+      }
+    ],
+    "candidateKeywords": [
+      "U1S1机场",
+      "U1S1评测",
+      "U1S1套餐价格",
+      "U1S1 20元120GB",
+      "U1S1 40元300GB",
+      "U1S1 1500GB套餐",
+      "U1S1 96元年付",
+      "U1S1 不限设备",
+      "U1S1 一次性套餐核查",
+      "U1S1 大流量",
+      "U1S1怎么样",
+      "U1S1注册链接",
+      "U1S1优惠码",
+      "U1S1客户端",
+      "U1S1使用教程",
+      "U1S1节点与线路",
+      "U1S1退款政策",
+      "U1S1适合什么人",
+      "U1S1运营状态",
+      "U1S1 2000Mbps标称",
+      "U1S1 akaka",
+      "U1S1 IPLC",
+      "U1S1 普通人真够了包",
+      "U1S1 我全都要包"
+    ],
+    "rawSourceLineStart": 1354,
+    "rawSourceLineEnd": 1499,
+    "sourceDate": null,
+    "updatedAt": "2026-12-19",
+    "reviewStatus": "needs_human_review"
+  },
+  {
+    "brandId": "brand-weitu",
+    "slug": "weitu",
+    "name": "唯兔云",
+    "aliases": [
+      "唯兔云"
+    ],
+    "commercialOrder": 11,
+    "displayIndex": 11,
+    "commercialStatus": "commercial_featured",
+    "isHistorical": false,
+    "researchAngle": "19.9元常规档、限量年付及Trojan",
+    "answerFirstSummary": "唯兔云是本资料库收录的网络订阅服务品牌。其核心选购问题是19.9元常规档、限量年付及Trojan。已知价格与流量为：常规19.90元/月150GB；限时14.9元100GB；年付120元75GB/月及限量79.90元45GB/月；一次性100/160/340元对应100/200/500GB。线路与技术方面，资料列IPLC、Trojan及1倍流量。使用方式方面，品牌称不限设备，具体客户端兼容名单未给出。对于希望比较活动价格与常规档的用户，值得将实际付款、月度或总额度及客户端条件放在同一口径下查看。 不能从宣传或单次测量推出长期稳定性。需要特别核对：weitu666规则未详；限时、限量档不能默认长期在售。横向研究可以参考无忧链接、闪跃、光速云；比较活动限制及固定套餐；比较结论仅适用于实际已有证据，不替代实际购买页面或服务条款。",
+    "launchYear": "2023年",
+    "networkSummary": "资料列IPLC、Trojan及1倍流量",
+    "protocols": [
+      "Trojan"
+    ],
+    "regionsSummary": "资料列IPLC、Trojan及1倍流量",
+    "clientsSummary": "品牌称不限设备，具体客户端兼容名单未给出",
+    "supportsThirdPartyClash": "unknown",
+    "paymentMethods": [],
+    "discountCodes": [
+      "weitu666"
+    ],
+    "refundPolicy": null,
+    "devicePolicy": null,
+    "aiStreamingSummary": "资料记载支持：ChatGPT、Claude、Netflix、Disney+、YouTube、HBO Max、TikTok、Spotify；资料记载视节点而定：Gemini。属于原资料描述，不证明具体节点、账号或当前可用性。",
+    "historicalPerfSummary": "2026-10-19 非晚高峰文字记录：香港 / 27ms / 500Mbps；台湾 / 37ms / 100Mbps；新加坡 / 44ms / 414Mbps；日本 / 56ms / 147Mbps；美国 / 179ms / 17Mbps。无本站独立原始证据。",
+    "limitations": [
+      "价格、流量重置时间、优惠码及客户端权限以原始文字资料为依据，下单前须在品牌官网复核当前条款",
+      "含历史文字性能记录或单日节点测速快照，不代表全天候稳定性或所有宽带运营商一致表现"
+    ],
+    "relatedBrandSlugs": [
+      "guangsuyun",
+      "worryfree",
+      "flashleap"
+    ],
+    "canonicalUrl": "/brands/weitu/",
+    "facts": [
+      {
+        "factId": "weitu-identity",
+        "relation": "品牌 → 服务类别",
+        "value": "网络订阅 / 代理服务；不是机场航空设施",
+        "statusNote": "编辑分类"
+      },
+      {
+        "factId": "weitu-plans",
+        "relation": "品牌 → 提供 → 套餐",
+        "value": "常规19.90元/月150GB；限时14.9元100GB；年付120元75GB/月及限量79.90元45GB/月；一次性100/160/340元对应100/200/500GB",
+        "statusNote": "user_supplied；在售未核验"
+      },
+      {
+        "factId": "weitu-network",
+        "relation": "品牌 → 线路 / 协议 / 地区",
+        "value": "资料列IPLC、Trojan及1倍流量",
+        "statusNote": "vendor_reported / user_supplied"
+      },
+      {
+        "factId": "weitu-client",
+        "relation": "品牌或套餐 → 客户端 / 订阅条件",
+        "value": "品牌称不限设备，具体客户端兼容名单未给出",
+        "statusNote": "依实际套餐及资料条件"
+      },
+      {
+        "factId": "weitu-scenario",
+        "relation": "资料特征 → 用户研究场景",
+        "value": "希望比较活动价格与常规档的用户",
+        "statusNote": "编辑分析；非实际用户调查"
+      },
+      {
+        "factId": "weitu-compare",
+        "relation": "品牌 → 可比对象",
+        "value": "无忧链接、闪跃、光速云；比较活动限制及固定套餐",
+        "statusNote": "编辑选题；非性能排名"
+      },
+      {
+        "factId": "weitu-limits",
+        "relation": "事实 → 限制条件",
+        "value": "weitu666规则未详；限时、限量档不能默认长期在售",
+        "statusNote": "待核实 / 历史 / 条件说明"
+      },
+      {
+        "factId": "weitu-entry",
+        "relation": "品牌 → 原始注册或推广入口",
+        "value": "`https://guangs.v2yunvipaff.com/#/?code=xIutqOBA`",
+        "statusNote": "原文保留；有效性及归属未核验"
+      },
+      {
+        "factId": "weitu-offer",
+        "relation": "品牌 → 优惠码 / 邀请码",
+        "value": "**基础数据**：2023年运营（资料记载）；14.9元/月、100GB为节假日限时档；常规普通版19.90元/月、150GB；优惠码 weitu666。",
+        "statusNote": "原始记录；适用范围与时效须核对"
+      },
+      {
+        "factId": "weitu-performance",
+        "relation": "品牌 → 性能记录",
+        "value": "2026-10-19 非晚高峰文字记录：香港 / 27ms / 500Mbps；台湾 / 37ms / 100Mbps；新加坡 / 44ms / 414Mbps；日本 / 56ms / 147Mbps；美国 / 179ms / 17Mbps。无本站独立原始证据。",
+        "statusNote": "历史文字记录 / 未测试；非本站独立实测"
+      },
+      {
+        "factId": "weitu-availability",
+        "relation": "品牌或套餐 → AI / 流媒体资料",
+        "value": "资料记载支持：ChatGPT、Claude、Netflix、Disney+、YouTube、HBO Max、TikTok、Spotify；资料记载视节点而定：Gemini。属于原资料描述，不证明具体节点、账号或当前可用性。",
+        "statusNote": "品牌资料 / 历史 / 未核验"
+      }
+    ],
+    "faqs": [
+      {
+        "question": "唯兔云：14.9元是常规价格吗？",
+        "answer": "原表标为节假日限时档，常规普通版19.90元150GB/月。"
+      },
+      {
+        "question": "唯兔云：79.90元年付有多少流量？",
+        "answer": "限量款45GB/月；年付加强专线120元75GB/月。"
+      },
+      {
+        "question": "唯兔云：活动套餐是否随时能买？",
+        "answer": "不能据历史记录确定库存或活动状态，购买前核对。"
+      },
+      {
+        "question": "唯兔云适合哪类用户了解？",
+        "answer": "从资料与选择条件看，可供希望比较活动价格与常规档的用户比较。需要先核对付款条件、设备或客户端及当前在售情况；不是速度或稳定性保证。"
+      },
+      {
+        "question": "唯兔云的线路、协议与客户端资料是什么？",
+        "answer": "资料列IPLC、Trojan及1倍流量。品牌称不限设备，具体客户端兼容名单未给出。线路名称与协议不等于实际性能或通用订阅兼容。"
+      },
+      {
+        "question": "唯兔云和哪些机场可以比较？",
+        "answer": "无忧链接、闪跃、光速云；比较活动限制及固定套餐。只按可比事实研究，未知项不评分，历史与现行数据不混排。"
+      }
+    ],
+    "candidateKeywords": [
+      "唯兔云机场",
+      "唯兔云评测",
+      "唯兔云套餐价格",
+      "唯兔云 普通版19.9元",
+      "唯兔云 节假日14.9元",
+      "唯兔云 79.9元限量年付",
+      "唯兔云 120元加强专线",
+      "唯兔云 1倍流量",
+      "唯兔云 永久不限时500GB",
+      "唯兔云 设备限制",
+      "唯兔云怎么样",
+      "唯兔云注册链接",
+      "唯兔云优惠码",
+      "唯兔云 优惠条件",
+      "唯兔云客户端",
+      "唯兔云使用教程",
+      "唯兔云节点与线路",
+      "唯兔云退款政策",
+      "唯兔云适合什么人",
+      "唯兔云运营状态",
+      "唯兔云 Trojan",
+      "唯兔云 IPLC",
+      "唯兔云 weitu666",
+      "唯兔云 限量款"
+    ],
+    "rawSourceLineStart": 1500,
+    "rawSourceLineEnd": 1647,
+    "sourceDate": null,
+    "updatedAt": "2026-12-19",
+    "reviewStatus": "needs_human_review"
+  },
+  {
+    "brandId": "brand-guangnianti",
+    "slug": "guangnianti",
+    "name": "光年梯",
+    "aliases": [
+      "光年梯"
+    ],
+    "commercialOrder": 12,
+    "displayIndex": 12,
+    "commercialStatus": "commercial_featured",
+    "isHistorical": false,
+    "researchAngle": "18元110GB、IEPL与VLESS",
+    "answerFirstSummary": "光年梯是本资料库收录的网络订阅服务品牌。其核心选购问题是18元110GB、IEPL与VLESS。已知价格与流量为：已知18元/月110GB/月；未提供完整套餐表。线路与技术方面，资料列IEPL、VLESS，2025年运营。使用方式方面，自研客户端与第三方订阅；具体兼容软件需核对。对于18元预算、关注10GB额度差异与协议的用户，值得将实际付款、月度或总额度及客户端条件放在同一口径下查看。 不能从宣传或单次测量推出长期稳定性。需要特别核对：gnt6666规则未详；AI与流媒体为场景资料而非实测。横向研究可以参考极连云；同价多10GB，仅比较名义流量；比较结论仅适用于实际已有证据，不替代实际购买页面或服务条款。",
+    "launchYear": "2025年",
+    "networkSummary": "资料列IEPL、VLESS，2025年运营",
+    "protocols": [
+      "VLESS"
+    ],
+    "regionsSummary": "资料列IEPL、VLESS，2025年运营",
+    "clientsSummary": "自研客户端与第三方订阅；具体兼容软件需核对",
+    "supportsThirdPartyClash": "conditional",
+    "paymentMethods": [],
+    "discountCodes": [],
+    "refundPolicy": null,
+    "devicePolicy": null,
+    "aiStreamingSummary": "按原档案的场景宣传或历史摘要描述；缺少统一逐项测试，不推断支持列表。",
+    "historicalPerfSummary": "无可比逐地区有效测量；不生成实测图或性能排名",
+    "limitations": [
+      "价格、流量重置时间、优惠码及客户端权限以原始文字资料为依据，下单前须在品牌官网复核当前条款",
+      "含历史文字性能记录或单日节点测速快照，不代表全天候稳定性或所有宽带运营商一致表现"
+    ],
+    "relatedBrandSlugs": [
+      "jilianyun"
+    ],
+    "canonicalUrl": "/brands/guangnianti/",
+    "facts": [
+      {
+        "factId": "guangnianti-identity",
+        "relation": "品牌 → 服务类别",
+        "value": "网络订阅 / 代理服务；不是机场航空设施",
+        "statusNote": "编辑分类"
+      },
+      {
+        "factId": "guangnianti-plans",
+        "relation": "品牌 → 提供 → 套餐",
+        "value": "已知18元/月110GB/月；未提供完整套餐表",
+        "statusNote": "user_supplied；在售未核验"
+      },
+      {
+        "factId": "guangnianti-network",
+        "relation": "品牌 → 线路 / 协议 / 地区",
+        "value": "资料列IEPL、VLESS，2025年运营",
+        "statusNote": "vendor_reported / user_supplied"
+      },
+      {
+        "factId": "guangnianti-client",
+        "relation": "品牌或套餐 → 客户端 / 订阅条件",
+        "value": "自研客户端与第三方订阅；具体兼容软件需核对",
+        "statusNote": "依实际套餐及资料条件"
+      },
+      {
+        "factId": "guangnianti-scenario",
+        "relation": "资料特征 → 用户研究场景",
+        "value": "18元预算、关注10GB额度差异与协议的用户",
+        "statusNote": "编辑分析；非实际用户调查"
+      },
+      {
+        "factId": "guangnianti-compare",
+        "relation": "品牌 → 可比对象",
+        "value": "极连云；同价多10GB，仅比较名义流量",
+        "statusNote": "编辑选题；非性能排名"
+      },
+      {
+        "factId": "guangnianti-limits",
+        "relation": "事实 → 限制条件",
+        "value": "gnt6666规则未详；AI与流媒体为场景资料而非实测",
+        "statusNote": "待核实 / 历史 / 条件说明"
+      },
+      {
+        "factId": "guangnianti-entry",
+        "relation": "品牌 → 原始注册或推广入口",
+        "value": "`https://guangs.gntaff.com/#/?code=X1FoxjGE`",
+        "statusNote": "原文保留；有效性及归属未核验"
+      },
+      {
+        "factId": "guangnianti-offer",
+        "relation": "品牌 → 优惠码 / 邀请码",
+        "value": "**基础数据**：2025年运营 ／ 18元/月 110GB/月 ／ 优惠码 `gnt6666`",
+        "statusNote": "原始记录；适用范围与时效须核对"
+      },
+      {
+        "factId": "guangnianti-performance",
+        "relation": "品牌 → 性能记录",
+        "value": "无可比逐地区有效测量；不生成实测图或性能排名",
+        "statusNote": "历史文字记录 / 未测试；非本站独立实测"
+      },
+      {
+        "factId": "guangnianti-availability",
+        "relation": "品牌或套餐 → AI / 流媒体资料",
+        "value": "按原档案的场景宣传或历史摘要描述；缺少统一逐项测试，不推断支持列表。",
+        "statusNote": "品牌资料 / 历史 / 未核验"
+      }
+    ],
+    "faqs": [
+      {
+        "question": "光年梯：比极连云多多少流量？",
+        "answer": "同为18元/月，110GB对100GB，名义差10GB。"
+      },
+      {
+        "question": "光年梯：是否一定比极连云稳定？",
+        "answer": "无可比测试，不能以流量差判断稳定性。"
+      },
+      {
+        "question": "光年梯：使用哪种协议？",
+        "answer": "资料记载VLESS，具体客户端及套餐仍须核对。"
+      },
+      {
+        "question": "光年梯适合哪类用户了解？",
+        "answer": "从资料与选择条件看，可供18元预算、关注10GB额度差异与协议的用户比较。需要先核对付款条件、设备或客户端及当前在售情况；不是速度或稳定性保证。"
+      },
+      {
+        "question": "光年梯的线路、协议与客户端资料是什么？",
+        "answer": "资料列IEPL、VLESS，2025年运营。自研客户端与第三方订阅；具体兼容软件需核对。线路名称与协议不等于实际性能或通用订阅兼容。"
+      },
+      {
+        "question": "光年梯和哪些机场可以比较？",
+        "answer": "极连云；同价多10GB，仅比较名义流量。只按可比事实研究，未知项不评分，历史与现行数据不混排。"
+      }
+    ],
+    "candidateKeywords": [
+      "光年梯机场",
+      "光年梯评测",
+      "光年梯套餐价格",
+      "光年梯 18元110GB",
+      "光年梯 110GB月付",
+      "光年梯怎么样",
+      "光年梯注册链接",
+      "光年梯优惠码",
+      "光年梯客户端",
+      "光年梯使用教程",
+      "光年梯 第三方订阅",
+      "光年梯 自研客户端",
+      "光年梯 协议兼容",
+      "光年梯节点与线路",
+      "光年梯退款政策",
+      "光年梯适合什么人",
+      "光年梯运营状态",
+      "光年梯与极连云",
+      "光年梯 同价位机场",
+      "光年梯 gnt6666",
+      "光年梯 IEPL",
+      "光年梯 VLESS",
+      "光年梯 AI场景",
+      "光年梯 流媒体场景"
+    ],
+    "rawSourceLineStart": 1648,
+    "rawSourceLineEnd": 1775,
+    "sourceDate": null,
+    "updatedAt": "2026-12-19",
+    "reviewStatus": "needs_human_review"
+  },
+  {
+    "brandId": "brand-kuaili",
+    "slug": "kuaili",
+    "name": "快狸",
+    "aliases": [
+      "快狸"
+    ],
+    "commercialOrder": 13,
+    "displayIndex": 13,
+    "commercialStatus": "commercial_featured",
+    "isHistorical": false,
+    "researchAngle": "15元起、五档月付与第三方订阅限制",
+    "answerFirstSummary": "快狸是本资料库收录的网络订阅服务品牌。其核心选购问题是15元起、五档月付与第三方订阅限制。已知价格与流量为：15元50GB、22元100GB、35元250GB、95元500GB、180元1TB月付；120元年付30GB周期未知。线路与技术方面，资料列内网穿透专线、VLESS及多地区。使用方式方面，自研客户端；Clash与Shadowrocket仅限一次性订阅，当前无对应一次性价格表。对于希望核对客户端权益、月度流量和优惠的用户，值得将实际付款、月度或总额度及客户端条件放在同一口径下查看。 不能从宣传或单次测量推出长期稳定性。需要特别核对：年付30GB不能写成每月；kl888八折、kuaili101三年六折条件需核对。横向研究可以参考光速云、极连云、小明Cloud；比较通用订阅条件；比较结论仅适用于实际已有证据，不替代实际购买页面或服务条款。",
+    "launchYear": null,
+    "networkSummary": "资料列内网穿透专线、VLESS及多地区",
+    "protocols": [
+      "VLESS"
+    ],
+    "regionsSummary": "资料列内网穿透专线、VLESS及多地区",
+    "clientsSummary": "自研客户端；Clash与Shadowrocket仅限一次性订阅，当前无对应一次性价格表",
+    "supportsThirdPartyClash": "yes_reported",
+    "paymentMethods": [],
+    "discountCodes": [
+      "kl888",
+      "kuaili101"
+    ],
+    "refundPolicy": null,
+    "devicePolicy": null,
+    "aiStreamingSummary": "按原档案的场景宣传或历史摘要描述；缺少统一逐项测试，不推断支持列表。",
+    "historicalPerfSummary": "无可比逐地区有效测量；不生成实测图或性能排名",
+    "limitations": [
+      "价格、流量重置时间、优惠码及客户端权限以原始文字资料为依据，下单前须在品牌官网复核当前条款",
+      "含历史文字性能记录或单日节点测速快照，不代表全天候稳定性或所有宽带运营商一致表现"
+    ],
+    "relatedBrandSlugs": [
+      "guangsuyun",
+      "jilianyun"
+    ],
+    "canonicalUrl": "/brands/kuaili/",
+    "facts": [
+      {
+        "factId": "kuaili-identity",
+        "relation": "品牌 → 服务类别",
+        "value": "网络订阅 / 代理服务；不是机场航空设施",
+        "statusNote": "编辑分类"
+      },
+      {
+        "factId": "kuaili-plans",
+        "relation": "品牌 → 提供 → 套餐",
+        "value": "15元50GB、22元100GB、35元250GB、95元500GB、180元1TB月付；120元年付30GB周期未知",
+        "statusNote": "user_supplied；在售未核验"
+      },
+      {
+        "factId": "kuaili-network",
+        "relation": "品牌 → 线路 / 协议 / 地区",
+        "value": "资料列内网穿透专线、VLESS及多地区",
+        "statusNote": "vendor_reported / user_supplied"
+      },
+      {
+        "factId": "kuaili-client",
+        "relation": "品牌或套餐 → 客户端 / 订阅条件",
+        "value": "自研客户端；Clash与Shadowrocket仅限一次性订阅，当前无对应一次性价格表",
+        "statusNote": "依实际套餐及资料条件"
+      },
+      {
+        "factId": "kuaili-scenario",
+        "relation": "资料特征 → 用户研究场景",
+        "value": "希望核对客户端权益、月度流量和优惠的用户",
+        "statusNote": "编辑分析；非实际用户调查"
+      },
+      {
+        "factId": "kuaili-compare",
+        "relation": "品牌 → 可比对象",
+        "value": "光速云、极连云、小明Cloud；比较通用订阅条件",
+        "statusNote": "编辑选题；非性能排名"
+      },
+      {
+        "factId": "kuaili-limits",
+        "relation": "事实 → 限制条件",
+        "value": "年付30GB不能写成每月；kl888八折、kuaili101三年六折条件需核对",
+        "statusNote": "待核实 / 历史 / 条件说明"
+      },
+      {
+        "factId": "kuaili-entry",
+        "relation": "品牌 → 原始注册或推广入口",
+        "value": "`https://work.kuailicloud.cc/#/?code=AiqyM8oG`；`https://https://work.kuailicloud.cc/#/?code=AiqyM8oG`",
+        "statusNote": "原文保留；有效性及归属未核验"
+      },
+      {
+        "factId": "kuaili-offer",
+        "relation": "品牌 → 优惠码 / 邀请码",
+        "value": "优惠码：kl888 八折折扣，三年付六折优惠码kuaili101",
+        "statusNote": "原始记录；适用范围与时效须核对"
+      },
+      {
+        "factId": "kuaili-performance",
+        "relation": "品牌 → 性能记录",
+        "value": "无可比逐地区有效测量；不生成实测图或性能排名",
+        "statusNote": "历史文字记录 / 未测试；非本站独立实测"
+      },
+      {
+        "factId": "kuaili-availability",
+        "relation": "品牌或套餐 → AI / 流媒体资料",
+        "value": "按原档案的场景宣传或历史摘要描述；缺少统一逐项测试，不推断支持列表。",
+        "statusNote": "品牌资料 / 历史 / 未核验"
+      }
+    ],
+    "faqs": [
+      {
+        "question": "快狸：月付套餐能导入Clash吗？",
+        "answer": "资料明确第三方客户端仅限一次性订阅，不应把月付档写成兼容。"
+      },
+      {
+        "question": "快狸：年付30GB每月重置吗？",
+        "answer": "原文未注明，不能自动按月重置或全年总量计算。"
+      },
+      {
+        "question": "快狸：一次性订阅多少钱？",
+        "answer": "现有资料只有五档月付及一档年付，缺少对应一次性价格。"
+      },
+      {
+        "question": "快狸适合哪类用户了解？",
+        "answer": "从资料与选择条件看，可供希望核对客户端权益、月度流量和优惠的用户比较。需要先核对付款条件、设备或客户端及当前在售情况；不是速度或稳定性保证。"
+      },
+      {
+        "question": "快狸的线路、协议与客户端资料是什么？",
+        "answer": "资料列内网穿透专线、VLESS及多地区。自研客户端；Clash与Shadowrocket仅限一次性订阅，当前无对应一次性价格表。线路名称与协议不等于实际性能或通用订阅兼容。"
+      },
+      {
+        "question": "快狸和哪些机场可以比较？",
+        "answer": "光速云、极连云、小明Cloud；比较通用订阅条件。只按可比事实研究，未知项不评分，历史与现行数据不混排。"
+      }
+    ],
+    "candidateKeywords": [
+      "快狸机场",
+      "快狸评测",
+      "快狸套餐价格",
+      "快狸 15元50GB",
+      "快狸 22元100GB",
+      "快狸 35元250GB",
+      "快狸 120元年付30GB",
+      "快狸 三年付六折",
+      "快狸怎么样",
+      "快狸注册链接",
+      "快狸优惠码",
+      "快狸客户端",
+      "快狸使用教程",
+      "快狸 Clash仅限一次性",
+      "快狸 Shadowrocket订阅",
+      "快狸 套餐兼容",
+      "快狸节点与线路",
+      "快狸退款政策",
+      "快狸适合什么人",
+      "快狸运营状态",
+      "快狸 kl888",
+      "快狸 VLESS",
+      "快狸 kuaili101",
+      "快狸 KuaiLi"
+    ],
+    "rawSourceLineStart": 1776,
+    "rawSourceLineEnd": 1933,
+    "sourceDate": null,
+    "updatedAt": "2026-12-19",
+    "reviewStatus": "needs_human_review"
+  },
+  {
+    "brandId": "brand-ermaoyun",
+    "slug": "ermaoyun",
+    "name": "二猫云",
+    "aliases": [
+      "二猫云"
+    ],
+    "commercialOrder": 14,
+    "displayIndex": 14,
+    "commercialStatus": "commercial_featured",
+    "isHistorical": false,
+    "researchAngle": "20元130GB、89元年付与定制客户端",
+    "answerFirstSummary": "二猫云是本资料库收录的网络订阅服务品牌。其核心选购问题是20元130GB、89元年付与定制客户端。已知价格与流量为：白猫20元/月130GB；年付89元60GB/月；一次性99元100GB；月付另有230、430、850GB。线路与技术方面，资料列IEPL、VLESS及多设备宣传。使用方式方面，定制客户端；具体通用订阅范围未明确。对于希望对比低预算年付、日常月付及备用包的用户，值得将实际付款、月度或总额度及客户端条件放在同一口径下查看。 不能从宣传或单次测量推出长期稳定性。需要特别核对：ermao5555适用未详；Claude、Gemini视节点。横向研究可以参考星岛梦、暮光加速、无忧链接；比较20元附近及一次性；比较结论仅适用于实际已有证据，不替代实际购买页面或服务条款。",
+    "launchYear": "2023年",
+    "networkSummary": "资料列IEPL、VLESS及多设备宣传",
+    "protocols": [
+      "VLESS"
+    ],
+    "regionsSummary": "资料列IEPL、VLESS及多设备宣传",
+    "clientsSummary": "定制客户端；具体通用订阅范围未明确",
+    "supportsThirdPartyClash": "conditional",
+    "paymentMethods": [],
+    "discountCodes": [],
+    "refundPolicy": null,
+    "devicePolicy": null,
+    "aiStreamingSummary": "资料记载支持：ChatGPT、Netflix、Disney+、YouTube、HBO Max、TikTok、Spotify；资料记载视节点而定：Claude、Gemini。属于原资料描述，不证明具体节点、账号或当前可用性。",
+    "historicalPerfSummary": "2026-10-19 非晚高峰文字记录：香港 / 22ms / 481Mbps；台湾 / 41ms / 118Mbps；新加坡 / 46ms / 407Mbps；日本 / 53ms / 143Mbps；美国 / 134ms / 17Mbps。无本站独立原始证据。",
+    "limitations": [
+      "价格、流量重置时间、优惠码及客户端权限以原始文字资料为依据，下单前须在品牌官网复核当前条款",
+      "含历史文字性能记录或单日节点测速快照，不代表全天候稳定性或所有宽带运营商一致表现"
+    ],
+    "relatedBrandSlugs": [
+      "twilight",
+      "xingdaomeng",
+      "worryfree"
+    ],
+    "canonicalUrl": "/brands/ermaoyun/",
+    "facts": [
+      {
+        "factId": "ermaoyun-identity",
+        "relation": "品牌 → 服务类别",
+        "value": "网络订阅 / 代理服务；不是机场航空设施",
+        "statusNote": "编辑分类"
+      },
+      {
+        "factId": "ermaoyun-plans",
+        "relation": "品牌 → 提供 → 套餐",
+        "value": "白猫20元/月130GB；年付89元60GB/月；一次性99元100GB；月付另有230、430、850GB",
+        "statusNote": "user_supplied；在售未核验"
+      },
+      {
+        "factId": "ermaoyun-network",
+        "relation": "品牌 → 线路 / 协议 / 地区",
+        "value": "资料列IEPL、VLESS及多设备宣传",
+        "statusNote": "vendor_reported / user_supplied"
+      },
+      {
+        "factId": "ermaoyun-client",
+        "relation": "品牌或套餐 → 客户端 / 订阅条件",
+        "value": "定制客户端；具体通用订阅范围未明确",
+        "statusNote": "依实际套餐及资料条件"
+      },
+      {
+        "factId": "ermaoyun-scenario",
+        "relation": "资料特征 → 用户研究场景",
+        "value": "希望对比低预算年付、日常月付及备用包的用户",
+        "statusNote": "编辑分析；非实际用户调查"
+      },
+      {
+        "factId": "ermaoyun-compare",
+        "relation": "品牌 → 可比对象",
+        "value": "星岛梦、暮光加速、无忧链接；比较20元附近及一次性",
+        "statusNote": "编辑选题；非性能排名"
+      },
+      {
+        "factId": "ermaoyun-limits",
+        "relation": "事实 → 限制条件",
+        "value": "ermao5555适用未详；Claude、Gemini视节点",
+        "statusNote": "待核实 / 历史 / 条件说明"
+      },
+      {
+        "factId": "ermaoyun-entry",
+        "relation": "品牌 → 原始注册或推广入口",
+        "value": "`https://guangs.2maoyunaff.cc/#/?code=7mjvgGbW`",
+        "statusNote": "原文保留；有效性及归属未核验"
+      },
+      {
+        "factId": "ermaoyun-offer",
+        "relation": "品牌 → 优惠码 / 邀请码",
+        "value": "**基础数据**：2023年运营 ／ 20元/月 130GB/月 ／ 优惠码 `ermao5555`",
+        "statusNote": "原始记录；适用范围与时效须核对"
+      },
+      {
+        "factId": "ermaoyun-performance",
+        "relation": "品牌 → 性能记录",
+        "value": "2026-10-19 非晚高峰文字记录：香港 / 22ms / 481Mbps；台湾 / 41ms / 118Mbps；新加坡 / 46ms / 407Mbps；日本 / 53ms / 143Mbps；美国 / 134ms / 17Mbps。无本站独立原始证据。",
+        "statusNote": "历史文字记录 / 未测试；非本站独立实测"
+      },
+      {
+        "factId": "ermaoyun-availability",
+        "relation": "品牌或套餐 → AI / 流媒体资料",
+        "value": "资料记载支持：ChatGPT、Netflix、Disney+、YouTube、HBO Max、TikTok、Spotify；资料记载视节点而定：Claude、Gemini。属于原资料描述，不证明具体节点、账号或当前可用性。",
+        "statusNote": "品牌资料 / 历史 / 未核验"
+      }
+    ],
+    "faqs": [
+      {
+        "question": "二猫云：20元月付多少GB？",
+        "answer": "白猫套餐130GB/月。"
+      },
+      {
+        "question": "二猫云：89元年付折合多少钱？",
+        "answer": "约7.42元/月，60GB/月，实际付款89元。"
+      },
+      {
+        "question": "二猫云：99元流量包如何计费？",
+        "answer": "100GB一次性总额，不按月重置。"
+      },
+      {
+        "question": "二猫云适合哪类用户了解？",
+        "answer": "从资料与选择条件看，可供希望对比低预算年付、日常月付及备用包的用户比较。需要先核对付款条件、设备或客户端及当前在售情况；不是速度或稳定性保证。"
+      },
+      {
+        "question": "二猫云的线路、协议与客户端资料是什么？",
+        "answer": "资料列IEPL、VLESS及多设备宣传。定制客户端；具体通用订阅范围未明确。线路名称与协议不等于实际性能或通用订阅兼容。"
+      },
+      {
+        "question": "二猫云和哪些机场可以比较？",
+        "answer": "星岛梦、暮光加速、无忧链接；比较20元附近及一次性。只按可比事实研究，未知项不评分，历史与现行数据不混排。"
+      }
+    ],
+    "candidateKeywords": [
+      "二猫云机场",
+      "二猫云评测",
+      "二猫云套餐价格",
+      "二猫云 白猫套餐130GB",
+      "二猫云 黑猫850GB",
+      "二猫云 89元年付",
+      "二猫云 99元不限时",
+      "二猫云 多设备",
+      "二猫云怎么样",
+      "二猫云注册链接",
+      "二猫云优惠码",
+      "二猫云客户端",
+      "二猫云使用教程",
+      "二猫云 定制客户端",
+      "二猫云节点与线路",
+      "二猫云退款政策",
+      "二猫云适合什么人",
+      "二猫云运营状态",
+      "二猫云 橘猫畅玩版",
+      "二猫云 牛奶猫尊享版",
+      "二猫云 ermao5555",
+      "二猫云 IEPL",
+      "二猫云 VLESS",
+      "二猫云 Claude可用性"
+    ],
+    "rawSourceLineStart": 1934,
+    "rawSourceLineEnd": 2077,
+    "sourceDate": null,
+    "updatedAt": "2026-12-19",
+    "reviewStatus": "needs_human_review"
+  },
+  {
+    "brandId": "brand-roxi",
+    "slug": "roxi",
+    "name": "Roxi",
+    "aliases": [
+      "Roxi"
+    ],
+    "commercialOrder": 15,
+    "displayIndex": 15,
+    "commercialStatus": "commercial_featured",
+    "isHistorical": false,
+    "researchAngle": "VIP/SVIP、免费套餐与设备权益",
+    "answerFirstSummary": "Roxi是本资料库收录的网络订阅服务品牌。其核心选购问题是VIP/SVIP、免费套餐与设备权益。已知价格与流量为：VIP月18.75元、季51元、年180元，300GB/月；SVIP月37.50元、季95.62元、年360元，800GB/月；免费档每日限额未知。线路与技术方面，VIP资料列20+地区IEPL、标称500M；SVIP标称1000M与住宅家宽权益。使用方式方面，VIP 3台、SVIP 5台、免费1台同时在线；客户端和协议未给出。对于比较免费体验、设备权益及两级付费产品的用户，值得将实际付款、月度或总额度及客户端条件放在同一口径下查看。 不能从宣传或单次测量推出长期稳定性。需要特别核对：优惠为页面记录；年付原价未给；48小时退款完整条款未提供；邀请码leon非已知折扣。横向研究可以参考光速云、U1S1；比较月度流量、设备及付款总额；比较结论仅适用于实际已有证据，不替代实际购买页面或服务条款。",
+    "launchYear": null,
+    "networkSummary": "VIP资料列20+地区IEPL、标称500M；SVIP标称1000M与住宅家宽权益",
+    "protocols": [],
+    "regionsSummary": "VIP资料列20+地区IEPL、标称500M；SVIP标称1000M与住宅家宽权益",
+    "clientsSummary": "VIP 3台、SVIP 5台、免费1台同时在线；客户端和协议未给出",
+    "supportsThirdPartyClash": "unknown",
+    "paymentMethods": [
+      "支付宝",
+      "微信",
+      "USDT"
+    ],
+    "discountCodes": [],
+    "refundPolicy": null,
+    "devicePolicy": null,
+    "aiStreamingSummary": "VIP页面标注Netflix及ChatGPT；SVIP页面宣传4K及全区AI；免费档未展示该权益。未独立测试。",
+    "historicalPerfSummary": "无可比逐地区有效测量；不生成实测图或性能排名",
+    "limitations": [
+      "价格、流量重置时间、优惠码及客户端权限以原始文字资料为依据，下单前须在品牌官网复核当前条款",
+      "含历史文字性能记录或单日节点测速快照，不代表全天候稳定性或所有宽带运营商一致表现"
+    ],
+    "relatedBrandSlugs": [
+      "guangsuyun",
+      "u1s1"
+    ],
+    "canonicalUrl": "/brands/roxi/",
+    "facts": [
+      {
+        "factId": "roxi-identity",
+        "relation": "品牌 → 服务类别",
+        "value": "网络订阅 / 代理服务；不是机场航空设施",
+        "statusNote": "编辑分类"
+      },
+      {
+        "factId": "roxi-plans",
+        "relation": "品牌 → 提供 → 套餐",
+        "value": "VIP月18.75元、季51元、年180元，300GB/月；SVIP月37.50元、季95.62元、年360元，800GB/月；免费档每日限额未知",
+        "statusNote": "user_supplied；在售未核验"
+      },
+      {
+        "factId": "roxi-network",
+        "relation": "品牌 → 线路 / 协议 / 地区",
+        "value": "VIP资料列20+地区IEPL、标称500M；SVIP标称1000M与住宅家宽权益",
+        "statusNote": "vendor_reported / user_supplied"
+      },
+      {
+        "factId": "roxi-client",
+        "relation": "品牌或套餐 → 客户端 / 订阅条件",
+        "value": "VIP 3台、SVIP 5台、免费1台同时在线；客户端和协议未给出",
+        "statusNote": "依实际套餐及资料条件"
+      },
+      {
+        "factId": "roxi-scenario",
+        "relation": "资料特征 → 用户研究场景",
+        "value": "比较免费体验、设备权益及两级付费产品的用户",
+        "statusNote": "编辑分析；非实际用户调查"
+      },
+      {
+        "factId": "roxi-compare",
+        "relation": "品牌 → 可比对象",
+        "value": "光速云、U1S1；比较月度流量、设备及付款总额",
+        "statusNote": "编辑选题；非性能排名"
+      },
+      {
+        "factId": "roxi-limits",
+        "relation": "事实 → 限制条件",
+        "value": "优惠为页面记录；年付原价未给；48小时退款完整条款未提供；邀请码leon非已知折扣",
+        "statusNote": "待核实 / 历史 / 条件说明"
+      },
+      {
+        "factId": "roxi-entry",
+        "relation": "品牌 → 原始注册或推广入口",
+        "value": "`https://www.roxi123.us/leon`",
+        "statusNote": "原文保留；有效性及归属未核验"
+      },
+      {
+        "factId": "roxi-offer",
+        "relation": "品牌 → 优惠码 / 邀请码",
+        "value": "用户反馈记载邀请码 leon；实际优惠金额及条件未确认",
+        "statusNote": "原始记录；适用范围与时效须核对"
+      },
+      {
+        "factId": "roxi-performance",
+        "relation": "品牌 → 性能记录",
+        "value": "无可比逐地区有效测量；不生成实测图或性能排名",
+        "statusNote": "历史文字记录 / 未测试；非本站独立实测"
+      },
+      {
+        "factId": "roxi-availability",
+        "relation": "品牌或套餐 → AI / 流媒体资料",
+        "value": "VIP页面标注Netflix及ChatGPT；SVIP页面宣传4K及全区AI；免费档未展示该权益。未独立测试。",
+        "statusNote": "品牌资料 / 历史 / 未核验"
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Roxi：VIP与SVIP差别是什么？",
+        "answer": "VIP 300GB/月、3台、500M标称；SVIP 800GB/月、5台、1000M标称且资料列住宅家宽权益。"
+      },
+      {
+        "question": "Roxi：免费档每天多少流量？",
+        "answer": "资料仅写每日限额、5Mbps限速、1台同时在线，具体额度未知。"
+      },
+      {
+        "question": "Roxi：首次购买48小时可无条件退款吗？",
+        "answer": "页面有48小时退款说明，但完整适用条款、渠道和套餐限制缺失，不能保证。"
+      },
+      {
+        "question": "Roxi适合哪类用户了解？",
+        "answer": "从资料与选择条件看，可供比较免费体验、设备权益及两级付费产品的用户比较。需要先核对付款条件、设备或客户端及当前在售情况；不是速度或稳定性保证。"
+      },
+      {
+        "question": "Roxi的线路、协议与客户端资料是什么？",
+        "answer": "VIP资料列20+地区IEPL、标称500M；SVIP标称1000M与住宅家宽权益。VIP 3台、SVIP 5台、免费1台同时在线；客户端和协议未给出。线路名称与协议不等于实际性能或通用订阅兼容。"
+      },
+      {
+        "question": "Roxi和哪些机场可以比较？",
+        "answer": "光速云、U1S1；比较月度流量、设备及付款总额。只按可比事实研究，未知项不评分，历史与现行数据不混排。"
+      }
+    ],
+    "candidateKeywords": [
+      "Roxi机场",
+      "Roxi评测",
+      "Roxi套餐价格",
+      "Roxi VIP18.75元",
+      "Roxi SVIP37.50元",
+      "Roxi VIP300GB",
+      "Roxi SVIP800GB",
+      "Roxi 免费套餐5Mbps",
+      "Roxi 3台设备",
+      "Roxi 5台设备",
+      "Roxi 年付180元",
+      "Roxi 年付360元",
+      "Roxi怎么样",
+      "Roxi注册链接",
+      "Roxi优惠码",
+      "Roxi leon邀请码",
+      "Roxi客户端",
+      "Roxi使用教程",
+      "Roxi节点与线路",
+      "Roxi退款政策",
+      "Roxi适合什么人",
+      "Roxi运营状态",
+      "Roxi 住宅IP",
+      "Roxi 48小时退款条件"
+    ],
+    "rawSourceLineStart": 2078,
+    "rawSourceLineEnd": 2314,
+    "sourceDate": null,
+    "updatedAt": "2026-12-19",
+    "reviewStatus": "needs_human_review"
+  },
+  {
+    "brandId": "brand-xiaoming-cloud",
+    "slug": "xiaoming-cloud",
+    "name": "小明 Cloud",
+    "aliases": [
+      "小明 Cloud"
+    ],
+    "commercialOrder": null,
+    "displayIndex": 16,
+    "commercialStatus": "listed",
+    "isHistorical": false,
+    "researchAngle": "5元600GB与365天总流量",
+    "answerFirstSummary": "小明 Cloud是本资料库收录的网络订阅服务品牌。其核心选购问题是5元600GB与365天总流量。已知价格与流量为：月付5元600GB、7.9元1500GB、16元3000GB；365天20元600GB、40元2000GB均全年总量。线路与技术方面，资料列内网穿透专线、VLESS、多个地区；香港及新加坡Gomami线路资料。使用方式方面，资料列Clash、Shadowrocket第三方订阅。对于关注低价大流量或全年低频用量的用户，值得将实际付款、月度或总额度及客户端条件放在同一口径下查看。 不能从宣传或单次测量推出长期稳定性。需要特别核对：不得把365天600GB写成每月600GB；xm688条件未知。横向研究可以参考快狸、光速云；区分月重置和全年总量；比较结论仅适用于实际已有证据，不替代实际购买页面或服务条款。",
+    "launchYear": "2024年",
+    "networkSummary": "资料列内网穿透专线、VLESS、多个地区；香港及新加坡Gomami线路资料",
+    "protocols": [
+      "VLESS"
+    ],
+    "regionsSummary": "资料列内网穿透专线、VLESS、多个地区；香港及新加坡Gomami线路资料",
+    "clientsSummary": "资料列Clash、Shadowrocket第三方订阅",
+    "supportsThirdPartyClash": "yes_reported",
+    "paymentMethods": [],
+    "discountCodes": [
+      "xm688"
+    ],
+    "refundPolicy": null,
+    "devicePolicy": null,
+    "aiStreamingSummary": "资料记载视节点而定：ChatGPT、Gemini；资料记载支持：Claude、Netflix、Disney+、YouTube、HBO Max、TikTok、Spotify。属于原资料描述，不证明具体节点、账号或当前可用性。",
+    "historicalPerfSummary": "2026-10-19 非晚高峰文字记录：香港 / 25ms / 429Mbps；台湾 / 31ms / 104Mbps；新加坡 / 36ms / 287Mbps；日本 / 67ms / 105Mbps；美国 / 123ms / 12Mbps。无本站独立原始证据。",
+    "limitations": [
+      "价格、流量重置时间、优惠码及客户端权限以原始文字资料为依据，下单前须在品牌官网复核当前条款",
+      "含历史文字性能记录或单日节点测速快照，不代表全天候稳定性或所有宽带运营商一致表现"
+    ],
+    "relatedBrandSlugs": [
+      "guangsuyun",
+      "kuaili"
+    ],
+    "canonicalUrl": "/brands/xiaoming-cloud/",
+    "facts": [
+      {
+        "factId": "xiaoming-cloud-identity",
+        "relation": "品牌 → 服务类别",
+        "value": "网络订阅 / 代理服务；不是机场航空设施",
+        "statusNote": "编辑分类"
+      },
+      {
+        "factId": "xiaoming-cloud-plans",
+        "relation": "品牌 → 提供 → 套餐",
+        "value": "月付5元600GB、7.9元1500GB、16元3000GB；365天20元600GB、40元2000GB均全年总量",
+        "statusNote": "user_supplied；在售未核验"
+      },
+      {
+        "factId": "xiaoming-cloud-network",
+        "relation": "品牌 → 线路 / 协议 / 地区",
+        "value": "资料列内网穿透专线、VLESS、多个地区；香港及新加坡Gomami线路资料",
+        "statusNote": "vendor_reported / user_supplied"
+      },
+      {
+        "factId": "xiaoming-cloud-client",
+        "relation": "品牌或套餐 → 客户端 / 订阅条件",
+        "value": "资料列Clash、Shadowrocket第三方订阅",
+        "statusNote": "依实际套餐及资料条件"
+      },
+      {
+        "factId": "xiaoming-cloud-scenario",
+        "relation": "资料特征 → 用户研究场景",
+        "value": "关注低价大流量或全年低频用量的用户",
+        "statusNote": "编辑分析；非实际用户调查"
+      },
+      {
+        "factId": "xiaoming-cloud-compare",
+        "relation": "品牌 → 可比对象",
+        "value": "快狸、光速云；区分月重置和全年总量",
+        "statusNote": "编辑选题；非性能排名"
+      },
+      {
+        "factId": "xiaoming-cloud-limits",
+        "relation": "事实 → 限制条件",
+        "value": "不得把365天600GB写成每月600GB；xm688条件未知",
+        "statusNote": "待核实 / 历史 / 条件说明"
+      },
+      {
+        "factId": "xiaoming-cloud-entry",
+        "relation": "品牌 → 原始注册或推广入口",
+        "value": "`https://gs.xiaomingtg.com`",
+        "statusNote": "原文保留；有效性及归属未核验"
+      },
+      {
+        "factId": "xiaoming-cloud-offer",
+        "relation": "品牌 → 优惠码 / 邀请码",
+        "value": "**基础数据**：2024年运营、优惠码 xm688",
+        "statusNote": "原始记录；适用范围与时效须核对"
+      },
+      {
+        "factId": "xiaoming-cloud-performance",
+        "relation": "品牌 → 性能记录",
+        "value": "2026-10-19 非晚高峰文字记录：香港 / 25ms / 429Mbps；台湾 / 31ms / 104Mbps；新加坡 / 36ms / 287Mbps；日本 / 67ms / 105Mbps；美国 / 123ms / 12Mbps。无本站独立原始证据。",
+        "statusNote": "历史文字记录 / 未测试；非本站独立实测"
+      },
+      {
+        "factId": "xiaoming-cloud-availability",
+        "relation": "品牌或套餐 → AI / 流媒体资料",
+        "value": "资料记载视节点而定：ChatGPT、Gemini；资料记载支持：Claude、Netflix、Disney+、YouTube、HBO Max、TikTok、Spotify。属于原资料描述，不证明具体节点、账号或当前可用性。",
+        "statusNote": "品牌资料 / 历史 / 未核验"
+      }
+    ],
+    "faqs": [
+      {
+        "question": "小明 Cloud：20元600GB每月重置吗？",
+        "answer": "不，原表365天总额度600GB。"
+      },
+      {
+        "question": "小明 Cloud：40元2000GB属于什么套餐？",
+        "answer": "1年有效期内总量2000GB，并非每月2000GB。"
+      },
+      {
+        "question": "小明 Cloud：5元套餐与20元年度包区别？",
+        "answer": "前者600GB/月，后者全年600GB，计费周期和名义额度不能直接等同。"
+      },
+      {
+        "question": "小明 Cloud适合哪类用户了解？",
+        "answer": "从资料与选择条件看，可供关注低价大流量或全年低频用量的用户比较。需要先核对付款条件、设备或客户端及当前在售情况；不是速度或稳定性保证。"
+      },
+      {
+        "question": "小明 Cloud的线路、协议与客户端资料是什么？",
+        "answer": "资料列内网穿透专线、VLESS、多个地区；香港及新加坡Gomami线路资料。资料列Clash、Shadowrocket第三方订阅。线路名称与协议不等于实际性能或通用订阅兼容。"
+      },
+      {
+        "question": "小明 Cloud和哪些机场可以比较？",
+        "answer": "快狸、光速云；区分月重置和全年总量。只按可比事实研究，未知项不评分，历史与现行数据不混排。"
+      }
+    ],
+    "candidateKeywords": [
+      "小明 Cloud机场",
+      "小明 Cloud评测",
+      "小明 Cloud套餐价格",
+      "小明 Cloud 5元600GB",
+      "小明 Cloud 7.9元1500GB",
+      "小明 Cloud 16元3000GB",
+      "小明 Cloud 365天600GB",
+      "小明 Cloud 365天2000GB",
+      "小明 Cloud 全年总流量",
+      "小明 Cloud 月度流量",
+      "小明 Cloud 低价大流量",
+      "小明 Cloud怎么样",
+      "小明 Cloud注册链接",
+      "小明 Cloud优惠码",
+      "小明 Cloud客户端",
+      "小明 Cloud使用教程",
+      "小明 Cloud Clash订阅",
+      "小明 Cloud节点与线路",
+      "小明 Cloud退款政策",
+      "小明 Cloud适合什么人",
+      "小明 Cloud运营状态",
+      "小明Cloud",
+      "小明 Cloud xm688",
+      "小明 Cloud VLESS"
+    ],
+    "rawSourceLineStart": 2315,
+    "rawSourceLineEnd": 2461,
+    "sourceDate": null,
+    "updatedAt": "2026-12-19",
+    "reviewStatus": "needs_human_review"
+  },
+  {
+    "brandId": "brand-worryfree",
+    "slug": "worryfree",
+    "name": "无忧链接",
+    "aliases": [
+      "无忧链接"
+    ],
+    "commercialOrder": null,
+    "displayIndex": 17,
+    "commercialStatus": "listed",
+    "isHistorical": false,
+    "researchAngle": "79元MINI、19元月付与专属客户端",
+    "answerFirstSummary": "无忧链接是本资料库收录的网络订阅服务品牌。其核心选购问题是79元MINI、19元月付与专属客户端。已知价格与流量为：舒心19元/月100GB；MINI79元/年40GB/月；一次性108元100GB、298元300GB。线路与技术方面，资料称无倍率、不限速及覆盖香港、新加坡、日本、美国；协议未给。使用方式方面，详细正文为专属客户端；旧汇总第三方订阅说法不同。对于轻量使用、备用网络和简单登录需求，值得将实际付款、月度或总额度及客户端条件放在同一口径下查看。 不能从宣传或单次测量推出长期稳定性。需要特别核对：wuyou666适用未知；第三方订阅冲突需核对。横向研究可以参考灵猫网络、飞猫云、二猫云；比较入门及年付；比较结论仅适用于实际已有证据，不替代实际购买页面或服务条款。",
+    "launchYear": "2025年",
+    "networkSummary": "资料称无倍率、不限速及覆盖香港、新加坡、日本、美国；协议未给",
+    "protocols": [],
+    "regionsSummary": "资料称无倍率、不限速及覆盖香港、新加坡、日本、美国；协议未给",
+    "clientsSummary": "详细正文为专属客户端；旧汇总第三方订阅说法不同",
+    "supportsThirdPartyClash": "yes_reported",
+    "paymentMethods": [],
+    "discountCodes": [],
+    "refundPolicy": null,
+    "devicePolicy": null,
+    "aiStreamingSummary": "资料记载支持：ChatGPT、Claude、Netflix、Disney+、YouTube、HBO Max、TikTok、Spotify；资料记载视节点而定：Gemini。属于原资料描述，不证明具体节点、账号或当前可用性。",
+    "historicalPerfSummary": "2026-10-19 非晚高峰文字记录：香港 / 23ms / 531Mbps；台湾 / 41ms / 107Mbps；新加坡 / 42ms / 418Mbps；日本 / 55ms / 147Mbps；美国 / 145ms / 17Mbps。无本站独立原始证据。",
+    "limitations": [
+      "价格、流量重置时间、优惠码及客户端权限以原始文字资料为依据，下单前须在品牌官网复核当前条款",
+      "含历史文字性能记录或单日节点测速快照，不代表全天候稳定性或所有宽带运营商一致表现"
+    ],
+    "relatedBrandSlugs": [
+      "flycat",
+      "ermaoyun",
+      "civetnet"
+    ],
+    "canonicalUrl": "/brands/worryfree/",
+    "facts": [
+      {
+        "factId": "worryfree-identity",
+        "relation": "品牌 → 服务类别",
+        "value": "网络订阅 / 代理服务；不是机场航空设施",
+        "statusNote": "编辑分类"
+      },
+      {
+        "factId": "worryfree-plans",
+        "relation": "品牌 → 提供 → 套餐",
+        "value": "舒心19元/月100GB；MINI79元/年40GB/月；一次性108元100GB、298元300GB",
+        "statusNote": "user_supplied；在售未核验"
+      },
+      {
+        "factId": "worryfree-network",
+        "relation": "品牌 → 线路 / 协议 / 地区",
+        "value": "资料称无倍率、不限速及覆盖香港、新加坡、日本、美国；协议未给",
+        "statusNote": "vendor_reported / user_supplied"
+      },
+      {
+        "factId": "worryfree-client",
+        "relation": "品牌或套餐 → 客户端 / 订阅条件",
+        "value": "详细正文为专属客户端；旧汇总第三方订阅说法不同",
+        "statusNote": "依实际套餐及资料条件"
+      },
+      {
+        "factId": "worryfree-scenario",
+        "relation": "资料特征 → 用户研究场景",
+        "value": "轻量使用、备用网络和简单登录需求",
+        "statusNote": "编辑分析；非实际用户调查"
+      },
+      {
+        "factId": "worryfree-compare",
+        "relation": "品牌 → 可比对象",
+        "value": "灵猫网络、飞猫云、二猫云；比较入门及年付",
+        "statusNote": "编辑选题；非性能排名"
+      },
+      {
+        "factId": "worryfree-limits",
+        "relation": "事实 → 限制条件",
+        "value": "wuyou666适用未知；第三方订阅冲突需核对",
+        "statusNote": "待核实 / 历史 / 条件说明"
+      },
+      {
+        "factId": "worryfree-entry",
+        "relation": "品牌 → 原始注册或推广入口",
+        "value": "`https://wep01.worryfreeaff.com/#/?code=4ZoSbLdL`",
+        "statusNote": "原文保留；有效性及归属未核验"
+      },
+      {
+        "factId": "worryfree-offer",
+        "relation": "品牌 → 优惠码 / 邀请码",
+        "value": "**基础数据**：2025年运营 ／ 19元/月 100GB/月 ／ 优惠码 `wuyou666`",
+        "statusNote": "原始记录；适用范围与时效须核对"
+      },
+      {
+        "factId": "worryfree-performance",
+        "relation": "品牌 → 性能记录",
+        "value": "2026-10-19 非晚高峰文字记录：香港 / 23ms / 531Mbps；台湾 / 41ms / 107Mbps；新加坡 / 42ms / 418Mbps；日本 / 55ms / 147Mbps；美国 / 145ms / 17Mbps。无本站独立原始证据。",
+        "statusNote": "历史文字记录 / 未测试；非本站独立实测"
+      },
+      {
+        "factId": "worryfree-availability",
+        "relation": "品牌或套餐 → AI / 流媒体资料",
+        "value": "资料记载支持：ChatGPT、Claude、Netflix、Disney+、YouTube、HBO Max、TikTok、Spotify；资料记载视节点而定：Gemini。属于原资料描述，不证明具体节点、账号或当前可用性。",
+        "statusNote": "品牌资料 / 历史 / 未核验"
+      }
+    ],
+    "faqs": [
+      {
+        "question": "无忧链接：MINI年付折合多少？",
+        "answer": "79÷12约6.58元/月，40GB/月。"
+      },
+      {
+        "question": "无忧链接：可以导入第三方订阅吗？",
+        "answer": "详细正文主打专属客户端，旧汇总有冲突，尚不能确定。"
+      },
+      {
+        "question": "无忧链接：一次性流量包有哪些？",
+        "answer": "108元100GB及298元300GB，均一次性总量。"
+      },
+      {
+        "question": "无忧链接适合哪类用户了解？",
+        "answer": "从资料与选择条件看，可供轻量使用、备用网络和简单登录需求比较。需要先核对付款条件、设备或客户端及当前在售情况；不是速度或稳定性保证。"
+      },
+      {
+        "question": "无忧链接的线路、协议与客户端资料是什么？",
+        "answer": "资料称无倍率、不限速及覆盖香港、新加坡、日本、美国；协议未给。详细正文为专属客户端；旧汇总第三方订阅说法不同。线路名称与协议不等于实际性能或通用订阅兼容。"
+      },
+      {
+        "question": "无忧链接和哪些机场可以比较？",
+        "answer": "灵猫网络、飞猫云、二猫云；比较入门及年付。只按可比事实研究，未知项不评分，历史与现行数据不混排。"
+      }
+    ],
+    "candidateKeywords": [
+      "无忧链接机场",
+      "无忧链接评测",
+      "无忧链接套餐价格",
+      "无忧链接 MINI79元",
+      "无忧链接 舒心链接100GB",
+      "无忧链接 省心链接200GB",
+      "无忧链接 忘忧链接1000GB",
+      "无忧链接 100GB不限时",
+      "无忧链接 300GB不限时",
+      "无忧链接 40GB年付",
+      "无忧链接 多设备",
+      "无忧链接怎么样",
+      "无忧链接注册链接",
+      "无忧链接优惠码",
+      "无忧链接客户端",
+      "无忧链接使用教程",
+      "无忧链接 专属客户端",
+      "无忧链接 订阅政策",
+      "无忧链接节点与线路",
+      "无忧链接退款政策",
+      "无忧链接适合什么人",
+      "无忧链接运营状态",
+      "无忧链接 wuyou666",
+      "无忧链接 低预算备用"
+    ],
+    "rawSourceLineStart": 2462,
+    "rawSourceLineEnd": 2607,
+    "sourceDate": null,
+    "updatedAt": "2026-12-19",
+    "reviewStatus": "needs_human_review"
+  },
+  {
+    "brandId": "brand-firefly",
+    "slug": "firefly",
+    "name": "Firefly",
+    "aliases": [
+      "Firefly"
+    ],
+    "commercialOrder": null,
+    "displayIndex": 18,
+    "commercialStatus": "listed",
+    "isHistorical": false,
+    "researchAngle": "96元年付、Lite系列与历史多周期产品",
+    "answerFirstSummary": "Firefly是本资料库收录的网络订阅服务品牌。其核心选购问题是96元年付、Lite系列与历史多周期产品。已知价格与流量为：Lite25元150GB、Plus45元300GB、Blaze85元600GB、Nova150元1000GB月付；96元年付60GB/月；100元100GB一次性。线路与技术方面，资料列IPLC、VLESS及港新日美原生IP宣传。使用方式方面，正文注明专属客户端且无订阅；其他宣传称不限客户端，需核对。对于关注登录便利、产品等级及旧价变化的用户，值得将实际付款、月度或总额度及客户端条件放在同一口径下查看。 不能从宣传或单次测量推出长期稳定性。需要特别核对：两个推广入口；2026-08-09多周期价格属历史；firefly八折且年付版不适用。横向研究可以参考闪跃、飞猫云；比较年付及登录政策；比较结论仅适用于实际已有证据，不替代实际购买页面或服务条款。",
+    "launchYear": null,
+    "networkSummary": "资料列IPLC、VLESS及港新日美原生IP宣传",
+    "protocols": [
+      "VLESS"
+    ],
+    "regionsSummary": "资料列IPLC、VLESS及港新日美原生IP宣传",
+    "clientsSummary": "正文注明专属客户端且无订阅；其他宣传称不限客户端，需核对",
+    "supportsThirdPartyClash": "unknown",
+    "paymentMethods": [
+      "支付宝",
+      "微信",
+      "USDT"
+    ],
+    "discountCodes": [
+      "firefly"
+    ],
+    "refundPolicy": null,
+    "devicePolicy": null,
+    "aiStreamingSummary": "资料记载支持：ChatGPT、Claude、Netflix、Disney+、YouTube、HBO Max、TikTok、Spotify；资料记载视节点而定：Gemini。属于原资料描述，不证明具体节点、账号或当前可用性。",
+    "historicalPerfSummary": "2026-10-19 非晚高峰文字记录：香港 / 27ms / 547Mbps；台湾 / 39ms / 135Mbps；新加坡 / 42ms / 445Mbps；日本 / 57ms / 147Mbps；美国 / 143ms / 30Mbps。无本站独立原始证据。",
+    "limitations": [
+      "价格、流量重置时间、优惠码及客户端权限以原始文字资料为依据，下单前须在品牌官网复核当前条款",
+      "含历史文字性能记录或单日节点测速快照，不代表全天候稳定性或所有宽带运营商一致表现"
+    ],
+    "relatedBrandSlugs": [
+      "flycat",
+      "flashleap"
+    ],
+    "canonicalUrl": "/brands/firefly/",
+    "facts": [
+      {
+        "factId": "firefly-identity",
+        "relation": "品牌 → 服务类别",
+        "value": "网络订阅 / 代理服务；不是机场航空设施",
+        "statusNote": "编辑分类"
+      },
+      {
+        "factId": "firefly-plans",
+        "relation": "品牌 → 提供 → 套餐",
+        "value": "Lite25元150GB、Plus45元300GB、Blaze85元600GB、Nova150元1000GB月付；96元年付60GB/月；100元100GB一次性",
+        "statusNote": "user_supplied；在售未核验"
+      },
+      {
+        "factId": "firefly-network",
+        "relation": "品牌 → 线路 / 协议 / 地区",
+        "value": "资料列IPLC、VLESS及港新日美原生IP宣传",
+        "statusNote": "vendor_reported / user_supplied"
+      },
+      {
+        "factId": "firefly-client",
+        "relation": "品牌或套餐 → 客户端 / 订阅条件",
+        "value": "正文注明专属客户端且无订阅；其他宣传称不限客户端，需核对",
+        "statusNote": "依实际套餐及资料条件"
+      },
+      {
+        "factId": "firefly-scenario",
+        "relation": "资料特征 → 用户研究场景",
+        "value": "关注登录便利、产品等级及旧价变化的用户",
+        "statusNote": "编辑分析；非实际用户调查"
+      },
+      {
+        "factId": "firefly-compare",
+        "relation": "品牌 → 可比对象",
+        "value": "闪跃、飞猫云；比较年付及登录政策",
+        "statusNote": "编辑选题；非性能排名"
+      },
+      {
+        "factId": "firefly-limits",
+        "relation": "事实 → 限制条件",
+        "value": "两个推广入口；2026-08-09多周期价格属历史；firefly八折且年付版不适用",
+        "statusNote": "待核实 / 历史 / 条件说明"
+      },
+      {
+        "factId": "firefly-entry",
+        "relation": "品牌 → 原始注册或推广入口",
+        "value": "`https://vip02.fireflyaff.com/#/?code=2n7VURre`；`https://vip02.fireflyaff.com/#/?code=jTp9wSgZ`",
+        "statusNote": "原文保留；有效性及归属未核验"
+      },
+      {
+        "factId": "firefly-offer",
+        "relation": "品牌 → 优惠码 / 邀请码",
+        "value": "- 优惠码：firefly；**折扣：**8折；限制：（年付版不适用）。；历史资料：2026-08-09记录 IPLC + VLESS，团队年限宣传、原生IP、支付宝/USDT（无微信）；优惠码 firefly（新用户8折）、季9折/半年85折/年8折及叠加说法均为历史资料，当前规则未提供完整说明。",
+        "statusNote": "原始记录；适用范围与时效须核对"
+      },
+      {
+        "factId": "firefly-performance",
+        "relation": "品牌 → 性能记录",
+        "value": "2026-10-19 非晚高峰文字记录：香港 / 27ms / 547Mbps；台湾 / 39ms / 135Mbps；新加坡 / 42ms / 445Mbps；日本 / 57ms / 147Mbps；美国 / 143ms / 30Mbps。无本站独立原始证据。",
+        "statusNote": "历史文字记录 / 未测试；非本站独立实测"
+      },
+      {
+        "factId": "firefly-availability",
+        "relation": "品牌或套餐 → AI / 流媒体资料",
+        "value": "资料记载支持：ChatGPT、Claude、Netflix、Disney+、YouTube、HBO Max、TikTok、Spotify；资料记载视节点而定：Gemini。属于原资料描述，不证明具体节点、账号或当前可用性。",
+        "statusNote": "品牌资料 / 历史 / 未核验"
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Firefly：8元是实际月付吗？",
+        "answer": "96元年付折合8元/月；原文括号的按月购买与价表不符，按年付处理。"
+      },
+      {
+        "question": "Firefly：优惠码能用于年付版吗？",
+        "answer": "详细资料注明firefly八折，年付版不适用；历史折扣不能默认仍有效。"
+      },
+      {
+        "question": "Firefly：季付与多年付还在售吗？",
+        "answer": "源中为2026-08-09历史表，需核验当前状态。"
+      },
+      {
+        "question": "Firefly适合哪类用户了解？",
+        "answer": "从资料与选择条件看，可供关注登录便利、产品等级及旧价变化的用户比较。需要先核对付款条件、设备或客户端及当前在售情况；不是速度或稳定性保证。"
+      },
+      {
+        "question": "Firefly的线路、协议与客户端资料是什么？",
+        "answer": "资料列IPLC、VLESS及港新日美原生IP宣传。正文注明专属客户端且无订阅；其他宣传称不限客户端，需核对。线路名称与协议不等于实际性能或通用订阅兼容。"
+      },
+      {
+        "question": "Firefly和哪些机场可以比较？",
+        "answer": "闪跃、飞猫云；比较年付及登录政策。只按可比事实研究，未知项不评分，历史与现行数据不混排。"
+      }
+    ],
+    "candidateKeywords": [
+      "Firefly机场",
+      "Firefly评测",
+      "Firefly套餐价格",
+      "Firefly Lite150GB",
+      "Firefly Plus300GB",
+      "Firefly Blaze600GB",
+      "Firefly Nova1000GB",
+      "Firefly 96元年付",
+      "Firefly 历史价格",
+      "Firefly 不限时100GB",
+      "Firefly怎么样",
+      "Firefly注册链接",
+      "Firefly优惠码",
+      "firefly优惠码",
+      "Firefly客户端",
+      "Firefly使用教程",
+      "Firefly 专属客户端",
+      "Firefly节点与线路",
+      "Firefly退款政策",
+      "Firefly适合什么人",
+      "Firefly运营状态",
+      "Firefly萤火虫",
+      "Firefly IPLC",
+      "Firefly VLESS"
+    ],
+    "rawSourceLineStart": 2608,
+    "rawSourceLineEnd": 2784,
+    "sourceDate": null,
+    "updatedAt": "2026-12-19",
+    "reviewStatus": "needs_human_review"
+  },
+  {
+    "brandId": "brand-yuzoucloud",
+    "slug": "yuzoucloud",
+    "name": "宇宙云",
+    "aliases": [
+      "宇宙云"
+    ],
+    "commercialOrder": null,
+    "displayIndex": 19,
+    "commercialStatus": "historical_archive",
+    "isHistorical": true,
+    "researchAngle": "历史96元年付、节点资料与信息核查",
+    "answerFirstSummary": "宇宙云是本资料库收录的网络订阅服务品牌。现有记录属于历史资料。其核心选购问题是历史96元年付、节点资料与信息核查。已知价格与流量为：历史96元/年起，月流量和完整现行套餐未知。线路与技术方面，历史资料列VLESS、60+节点及三网优化。使用方式方面，使用方式未提供。对于查询旧品牌信息、准备核验续费或替代方案的用户，值得将实际付款、月度或总额度及客户端条件放在同一口径下查看。 不能从宣传或单次测量推出长期稳定性。需要特别核对：YUZHOU553历史新客八折；无当前价表、测试或客户端；不得认定停运。横向研究可以参考梯子云、星岛梦；仅作为资料结构参考，不做现行价对比；比较结论仅适用于实际已有证据，不替代实际购买页面或服务条款。",
+    "launchYear": null,
+    "networkSummary": "历史资料列VLESS、60+节点及三网优化",
+    "protocols": [
+      "VLESS"
+    ],
+    "regionsSummary": "历史资料列VLESS、60+节点及三网优化",
+    "clientsSummary": "使用方式未提供",
+    "supportsThirdPartyClash": "unknown",
+    "paymentMethods": [],
+    "discountCodes": [
+      "YUZHOU553"
+    ],
+    "refundPolicy": null,
+    "devicePolicy": null,
+    "aiStreamingSummary": "支持：未提供完整说明；视节点而定：未提供完整说明。属于原资料描述，不证明具体节点、账号或当前可用性。",
+    "historicalPerfSummary": "无可比逐地区有效测量；不生成实测图或性能排名",
+    "limitations": [
+      "历史档案品牌：当前是否仍在运营及实时价格未经独立核验，不纳入常规当前套餐排名",
+      "含历史文字性能记录或单日节点测速快照，不代表全天候稳定性或所有宽带运营商一致表现"
+    ],
+    "relatedBrandSlugs": [
+      "xingdaomeng",
+      "tiziyun"
+    ],
+    "canonicalUrl": "/brands/yuzoucloud/",
+    "facts": [
+      {
+        "factId": "yuzoucloud-identity",
+        "relation": "品牌 → 服务类别",
+        "value": "网络订阅 / 代理服务；不是机场航空设施",
+        "statusNote": "编辑分类"
+      },
+      {
+        "factId": "yuzoucloud-plans",
+        "relation": "品牌 → 提供 → 套餐",
+        "value": "历史96元/年起，月流量和完整现行套餐未知",
+        "statusNote": "historical"
+      },
+      {
+        "factId": "yuzoucloud-network",
+        "relation": "品牌 → 线路 / 协议 / 地区",
+        "value": "历史资料列VLESS、60+节点及三网优化",
+        "statusNote": "historical"
+      },
+      {
+        "factId": "yuzoucloud-client",
+        "relation": "品牌或套餐 → 客户端 / 订阅条件",
+        "value": "使用方式未提供",
+        "statusNote": "依实际套餐及资料条件"
+      },
+      {
+        "factId": "yuzoucloud-scenario",
+        "relation": "资料特征 → 用户研究场景",
+        "value": "查询旧品牌信息、准备核验续费或替代方案的用户",
+        "statusNote": "编辑分析；非实际用户调查"
+      },
+      {
+        "factId": "yuzoucloud-compare",
+        "relation": "品牌 → 可比对象",
+        "value": "梯子云、星岛梦；仅作为资料结构参考，不做现行价对比",
+        "statusNote": "编辑选题；非性能排名"
+      },
+      {
+        "factId": "yuzoucloud-limits",
+        "relation": "事实 → 限制条件",
+        "value": "YUZHOU553历史新客八折；无当前价表、测试或客户端；不得认定停运",
+        "statusNote": "待核实 / 历史 / 条件说明"
+      },
+      {
+        "factId": "yuzoucloud-entry",
+        "relation": "品牌 → 原始注册或推广入口",
+        "value": "`https://wzjc.yuzoucloud.cc/#/?code=yrThwMP1`",
+        "statusNote": "原文保留；有效性及归属未核验"
+      },
+      {
+        "factId": "yuzoucloud-offer",
+        "relation": "品牌 → 优惠码 / 邀请码",
+        "value": "- 优惠码：YUZHOU553（历史资料称新用户8折）",
+        "statusNote": "原始记录；适用范围与时效须核对"
+      },
+      {
+        "factId": "yuzoucloud-performance",
+        "relation": "品牌 → 性能记录",
+        "value": "无可比逐地区有效测量；不生成实测图或性能排名",
+        "statusNote": "历史文字记录 / 未测试；非本站独立实测"
+      },
+      {
+        "factId": "yuzoucloud-availability",
+        "relation": "品牌或套餐 → AI / 流媒体资料",
+        "value": "支持：未提供完整说明；视节点而定：未提供完整说明。属于原资料描述，不证明具体节点、账号或当前可用性。",
+        "statusNote": "品牌资料 / 历史 / 未核验"
+      }
+    ],
+    "faqs": [
+      {
+        "question": "宇宙云现在96元一年吗？",
+        "answer": "96元是历史起价，现行价格及流量未确认。"
+      },
+      {
+        "question": "宇宙云：60+节点是否仍然有效？",
+        "answer": "属于历史宣传记录，不代表当前在线数量。"
+      },
+      {
+        "question": "宇宙云：是否已经停止运营？",
+        "answer": "没有足够证据判断，资料缺失不等于停运。"
+      },
+      {
+        "question": "宇宙云适合哪类用户了解？",
+        "answer": "从资料与选择条件看，可供查询旧品牌信息、准备核验续费或替代方案的用户比较。需要先核对付款条件、设备或客户端及当前在售情况；不是速度或稳定性保证。"
+      },
+      {
+        "question": "宇宙云的线路、协议与客户端资料是什么？",
+        "answer": "历史资料列VLESS、60+节点及三网优化。使用方式未提供。线路名称与协议不等于实际性能或通用订阅兼容。"
+      },
+      {
+        "question": "宇宙云和哪些机场可以比较？",
+        "answer": "梯子云、星岛梦；仅作为资料结构参考，不做现行价对比。只按可比事实研究，未知项不评分，历史与现行数据不混排。"
+      }
+    ],
+    "candidateKeywords": [
+      "宇宙云机场",
+      "宇宙云评测",
+      "宇宙云套餐价格",
+      "宇宙云 历史套餐",
+      "宇宙云 96元年付历史",
+      "宇宙云 当前价格核查",
+      "宇宙云 流量未知",
+      "宇宙云怎么样",
+      "宇宙云注册链接",
+      "宇宙云优惠码",
+      "宇宙云客户端",
+      "宇宙云使用教程",
+      "宇宙云 客户端支持情况",
+      "宇宙云节点与线路",
+      "宇宙云退款政策",
+      "宇宙云适合什么人",
+      "宇宙云运营状态",
+      "宇宙云 60+节点资料",
+      "宇宙云 VLESS历史",
+      "宇宙云 历史档案",
+      "宇宙云 续费核查",
+      "宇宙云 YUZHOU553",
+      "宇宙云 运营状态查询",
+      "宇宙云 替代方案"
+    ],
+    "rawSourceLineStart": 2785,
+    "rawSourceLineEnd": 2917,
+    "sourceDate": null,
+    "updatedAt": "2026-12-19",
+    "reviewStatus": "needs_human_review"
+  },
+  {
+    "brandId": "brand-civetnet",
+    "slug": "civetnet",
+    "name": "灵猫网络",
+    "aliases": [
+      "灵猫网络"
+    ],
+    "commercialOrder": null,
+    "displayIndex": 20,
+    "commercialStatus": "listed",
+    "isHistorical": false,
+    "researchAngle": "85元年付、Small/Big与专属客户端",
+    "answerFirstSummary": "灵猫网络是本资料库收录的网络订阅服务品牌。其核心选购问题是85元年付、Small/Big与专属客户端。已知价格与流量为：Small25元/月150GB、Big45元/月300GB；季付Big125元300GB/月；85元年付45GB/月、195元150GB/月、295元300GB/月。线路与技术方面，资料列1倍流量与多地区；协议未标注。使用方式方面，专属客户端登录，不提供订阅链接。对于不需要通用订阅、希望比较同额度不同周期的用户，值得将实际付款、月度或总额度及客户端条件放在同一口径下查看。 不能从宣传或单次测量推出长期稳定性。需要特别核对：旧19元月付与详表25元不同；lmao888/lingmao优惠候选。横向研究可以参考飞猫云、无忧链接、隐形人；比较年付小包及客户端；比较结论仅适用于实际已有证据，不替代实际购买页面或服务条款。",
+    "launchYear": null,
+    "networkSummary": "资料列1倍流量与多地区；协议未标注",
+    "protocols": [],
+    "regionsSummary": "资料列1倍流量与多地区；协议未标注",
+    "clientsSummary": "专属客户端登录，不提供订阅链接",
+    "supportsThirdPartyClash": "unknown",
+    "paymentMethods": [],
+    "discountCodes": [],
+    "refundPolicy": null,
+    "devicePolicy": null,
+    "aiStreamingSummary": "资料记载支持：ChatGPT、Claude、Netflix、Disney+、YouTube、HBO Max、TikTok、Spotify；资料记载视节点而定：Gemini。属于原资料描述，不证明具体节点、账号或当前可用性。",
+    "historicalPerfSummary": "2026-10-19 非晚高峰文字记录：香港 / 22ms / 492Mbps；台湾 / 40ms / 109Mbps；新加坡 / 46ms / 409Mbps；日本 / 57ms / 147Mbps；美国 / 164ms / 19Mbps。无本站独立原始证据。",
+    "limitations": [
+      "价格、流量重置时间、优惠码及客户端权限以原始文字资料为依据，下单前须在品牌官网复核当前条款",
+      "含历史文字性能记录或单日节点测速快照，不代表全天候稳定性或所有宽带运营商一致表现"
+    ],
+    "relatedBrandSlugs": [
+      "flycat",
+      "invisible",
+      "worryfree"
+    ],
+    "canonicalUrl": "/brands/civetnet/",
+    "facts": [
+      {
+        "factId": "civetnet-identity",
+        "relation": "品牌 → 服务类别",
+        "value": "网络订阅 / 代理服务；不是机场航空设施",
+        "statusNote": "编辑分类"
+      },
+      {
+        "factId": "civetnet-plans",
+        "relation": "品牌 → 提供 → 套餐",
+        "value": "Small25元/月150GB、Big45元/月300GB；季付Big125元300GB/月；85元年付45GB/月、195元150GB/月、295元300GB/月",
+        "statusNote": "user_supplied；在售未核验"
+      },
+      {
+        "factId": "civetnet-network",
+        "relation": "品牌 → 线路 / 协议 / 地区",
+        "value": "资料列1倍流量与多地区；协议未标注",
+        "statusNote": "vendor_reported / user_supplied"
+      },
+      {
+        "factId": "civetnet-client",
+        "relation": "品牌或套餐 → 客户端 / 订阅条件",
+        "value": "专属客户端登录，不提供订阅链接",
+        "statusNote": "依实际套餐及资料条件"
+      },
+      {
+        "factId": "civetnet-scenario",
+        "relation": "资料特征 → 用户研究场景",
+        "value": "不需要通用订阅、希望比较同额度不同周期的用户",
+        "statusNote": "编辑分析；非实际用户调查"
+      },
+      {
+        "factId": "civetnet-compare",
+        "relation": "品牌 → 可比对象",
+        "value": "飞猫云、无忧链接、隐形人；比较年付小包及客户端",
+        "statusNote": "编辑选题；非性能排名"
+      },
+      {
+        "factId": "civetnet-limits",
+        "relation": "事实 → 限制条件",
+        "value": "旧19元月付与详表25元不同；lmao888/lingmao优惠候选",
+        "statusNote": "待核实 / 历史 / 条件说明"
+      },
+      {
+        "factId": "civetnet-entry",
+        "relation": "品牌 → 原始注册或推广入口",
+        "value": "`https://vip01.civetnet.com/#/?code=Xn87CtPJ`",
+        "statusNote": "原文保留；有效性及归属未核验"
+      },
+      {
+        "factId": "civetnet-offer",
+        "relation": "品牌 → 优惠码 / 邀请码",
+        "value": "- 优惠码候选：lmao888、lingmao（后者资料称8折、年付小包不适用）。",
+        "statusNote": "原始记录；适用范围与时效须核对"
+      },
+      {
+        "factId": "civetnet-performance",
+        "relation": "品牌 → 性能记录",
+        "value": "2026-10-19 非晚高峰文字记录：香港 / 22ms / 492Mbps；台湾 / 40ms / 109Mbps；新加坡 / 46ms / 409Mbps；日本 / 57ms / 147Mbps；美国 / 164ms / 19Mbps。无本站独立原始证据。",
+        "statusNote": "历史文字记录 / 未测试；非本站独立实测"
+      },
+      {
+        "factId": "civetnet-availability",
+        "relation": "品牌或套餐 → AI / 流媒体资料",
+        "value": "资料记载支持：ChatGPT、Claude、Netflix、Disney+、YouTube、HBO Max、TikTok、Spotify；资料记载视节点而定：Gemini。属于原资料描述，不证明具体节点、账号或当前可用性。",
+        "statusNote": "品牌资料 / 历史 / 未核验"
+      }
+    ],
+    "faqs": [
+      {
+        "question": "灵猫网络：灵猫月付Small多少钱？",
+        "answer": "详细表25元150GB/月，旧19元摘要不能作为当前价。"
+      },
+      {
+        "question": "灵猫网络：Big有哪些付款周期？",
+        "answer": "45元月付、125元季付、295元年付，均300GB/月。"
+      },
+      {
+        "question": "灵猫网络：可以使用Shadowrocket吗？",
+        "answer": "正文注明专属客户端且不提供订阅链接，不能默认通用支持。"
+      },
+      {
+        "question": "灵猫网络适合哪类用户了解？",
+        "answer": "从资料与选择条件看，可供不需要通用订阅、希望比较同额度不同周期的用户比较。需要先核对付款条件、设备或客户端及当前在售情况；不是速度或稳定性保证。"
+      },
+      {
+        "question": "灵猫网络的线路、协议与客户端资料是什么？",
+        "answer": "资料列1倍流量与多地区；协议未标注。专属客户端登录，不提供订阅链接。线路名称与协议不等于实际性能或通用订阅兼容。"
+      },
+      {
+        "question": "灵猫网络和哪些机场可以比较？",
+        "answer": "飞猫云、无忧链接、隐形人；比较年付小包及客户端。只按可比事实研究，未知项不评分，历史与现行数据不混排。"
+      }
+    ],
+    "candidateKeywords": [
+      "灵猫网络机场",
+      "灵猫网络评测",
+      "灵猫网络套餐价格",
+      "灵猫网络 Small150GB",
+      "灵猫网络 Big300GB",
+      "灵猫网络 85元年付",
+      "灵猫网络 195元年付",
+      "灵猫网络 295元年付",
+      "灵猫网络 季付Big125元",
+      "灵猫网络 1倍流量",
+      "灵猫网络 旧价格核查",
+      "灵猫网络怎么样",
+      "灵猫网络注册链接",
+      "灵猫网络优惠码",
+      "灵猫网络客户端",
+      "灵猫网络使用教程",
+      "灵猫网络 专属客户端",
+      "灵猫网络 不提供订阅",
+      "灵猫网络节点与线路",
+      "灵猫网络退款政策",
+      "灵猫网络适合什么人",
+      "灵猫网络运营状态",
+      "灵猫网络 lingmao",
+      "灵猫网络 lmao888"
+    ],
+    "rawSourceLineStart": 2918,
+    "rawSourceLineEnd": 3059,
+    "sourceDate": null,
+    "updatedAt": "2026-12-19",
+    "reviewStatus": "needs_human_review"
+  },
+  {
+    "brandId": "brand-yifanyun",
+    "slug": "yifanyun",
+    "name": "一翻云",
+    "aliases": [
+      "一翻云"
+    ],
+    "commercialOrder": null,
+    "displayIndex": 21,
+    "commercialStatus": "listed",
+    "isHistorical": false,
+    "researchAngle": "三种协议、20元150GB与多档流量",
+    "answerFirstSummary": "一翻云是本资料库收录的网络订阅服务品牌。其核心选购问题是三种协议、20元150GB与多档流量。已知价格与流量为：20元150GB、35元350GB、55元600GB、95元1.2TB月付；98元年付60GB/月；一次性100元100GB、200元250GB、400元500GB。线路与技术方面，品牌资料列IEPL、住宅IP、Hysteria 2、VLESS-Reality、Shadowsocks。使用方式方面，具体订阅格式及客户端清单未给出；品牌称不限设备。对于关心协议选择、大流量与一次性包的用户，值得将实际付款、月度或总额度及客户端条件放在同一口径下查看。 不能从宣传或单次测量推出长期稳定性。需要特别核对：1FLYYUN九折适用范围未详；0丢包及2Gbps属宣传。横向研究可以参考U1S1、微风网络、星岛梦；比较流量与协议资料；比较结论仅适用于实际已有证据，不替代实际购买页面或服务条款。",
+    "launchYear": "2025年",
+    "networkSummary": "品牌资料列IEPL、住宅IP、Hysteria 2、VLESS-Reality、Shadowsocks",
+    "protocols": [
+      "VLESS",
+      "Shadowsocks",
+      "Hysteria 2"
+    ],
+    "regionsSummary": "品牌资料列IEPL、住宅IP、Hysteria 2、VLESS-Reality、Shadowsocks",
+    "clientsSummary": "具体订阅格式及客户端清单未给出；品牌称不限设备",
+    "supportsThirdPartyClash": "unknown",
+    "paymentMethods": [],
+    "discountCodes": [
+      "1FLYYUN"
+    ],
+    "refundPolicy": null,
+    "devicePolicy": null,
+    "aiStreamingSummary": "资料记载支持：ChatGPT、Claude、Netflix、Disney+、YouTube、HBO Max、TikTok、Spotify；资料记载视节点而定：Gemini。属于原资料描述，不证明具体节点、账号或当前可用性。",
+    "historicalPerfSummary": "2026-10-19 非晚高峰文字记录：香港 / 23ms / 477Mbps；台湾 / 40ms / 117Mbps；新加坡 / 42ms / 390Mbps；日本 / 53ms / 136Mbps；美国 / 180ms / 20Mbps。无本站独立原始证据。",
+    "limitations": [
+      "价格、流量重置时间、优惠码及客户端权限以原始文字资料为依据，下单前须在品牌官网复核当前条款",
+      "含历史文字性能记录或单日节点测速快照，不代表全天候稳定性或所有宽带运营商一致表现"
+    ],
+    "relatedBrandSlugs": [
+      "breezenet",
+      "xingdaomeng",
+      "u1s1"
+    ],
+    "canonicalUrl": "/brands/yifanyun/",
+    "facts": [
+      {
+        "factId": "yifanyun-identity",
+        "relation": "品牌 → 服务类别",
+        "value": "网络订阅 / 代理服务；不是机场航空设施",
+        "statusNote": "编辑分类"
+      },
+      {
+        "factId": "yifanyun-plans",
+        "relation": "品牌 → 提供 → 套餐",
+        "value": "20元150GB、35元350GB、55元600GB、95元1.2TB月付；98元年付60GB/月；一次性100元100GB、200元250GB、400元500GB",
+        "statusNote": "user_supplied；在售未核验"
+      },
+      {
+        "factId": "yifanyun-network",
+        "relation": "品牌 → 线路 / 协议 / 地区",
+        "value": "品牌资料列IEPL、住宅IP、Hysteria 2、VLESS-Reality、Shadowsocks",
+        "statusNote": "vendor_reported / user_supplied"
+      },
+      {
+        "factId": "yifanyun-client",
+        "relation": "品牌或套餐 → 客户端 / 订阅条件",
+        "value": "具体订阅格式及客户端清单未给出；品牌称不限设备",
+        "statusNote": "依实际套餐及资料条件"
+      },
+      {
+        "factId": "yifanyun-scenario",
+        "relation": "资料特征 → 用户研究场景",
+        "value": "关心协议选择、大流量与一次性包的用户",
+        "statusNote": "编辑分析；非实际用户调查"
+      },
+      {
+        "factId": "yifanyun-compare",
+        "relation": "品牌 → 可比对象",
+        "value": "U1S1、微风网络、星岛梦；比较流量与协议资料",
+        "statusNote": "编辑选题；非性能排名"
+      },
+      {
+        "factId": "yifanyun-limits",
+        "relation": "事实 → 限制条件",
+        "value": "1FLYYUN九折适用范围未详；0丢包及2Gbps属宣传",
+        "statusNote": "待核实 / 历史 / 条件说明"
+      },
+      {
+        "factId": "yifanyun-entry",
+        "relation": "品牌 → 原始注册或推广入口",
+        "value": "`https://guangs.1flyunaff.cc/#/register?code=Yr7FhB7r`",
+        "statusNote": "原文保留；有效性及归属未核验"
+      },
+      {
+        "factId": "yifanyun-offer",
+        "relation": "品牌 → 优惠码 / 邀请码",
+        "value": "**基础数据**：2025年运营；20元/月、150GB；优惠码1FLYYUN（9折）。",
+        "statusNote": "原始记录；适用范围与时效须核对"
+      },
+      {
+        "factId": "yifanyun-performance",
+        "relation": "品牌 → 性能记录",
+        "value": "2026-10-19 非晚高峰文字记录：香港 / 23ms / 477Mbps；台湾 / 40ms / 117Mbps；新加坡 / 42ms / 390Mbps；日本 / 53ms / 136Mbps；美国 / 180ms / 20Mbps。无本站独立原始证据。",
+        "statusNote": "历史文字记录 / 未测试；非本站独立实测"
+      },
+      {
+        "factId": "yifanyun-availability",
+        "relation": "品牌或套餐 → AI / 流媒体资料",
+        "value": "资料记载支持：ChatGPT、Claude、Netflix、Disney+、YouTube、HBO Max、TikTok、Spotify；资料记载视节点而定：Gemini。属于原资料描述，不证明具体节点、账号或当前可用性。",
+        "statusNote": "品牌资料 / 历史 / 未核验"
+      }
+    ],
+    "faqs": [
+      {
+        "question": "一翻云有哪些协议？",
+        "answer": "资料列Hysteria 2、VLESS-Reality和Shadowsocks；实际产品支持需核对。"
+      },
+      {
+        "question": "一翻云：35元套餐多少流量？",
+        "answer": "350GB/月。"
+      },
+      {
+        "question": "一翻云：能保证晚高峰0丢包吗？",
+        "answer": "不能，原文为品牌宣传，非可验证长期测量结论。"
+      },
+      {
+        "question": "一翻云适合哪类用户了解？",
+        "answer": "从资料与选择条件看，可供关心协议选择、大流量与一次性包的用户比较。需要先核对付款条件、设备或客户端及当前在售情况；不是速度或稳定性保证。"
+      },
+      {
+        "question": "一翻云的线路、协议与客户端资料是什么？",
+        "answer": "品牌资料列IEPL、住宅IP、Hysteria 2、VLESS-Reality、Shadowsocks。具体订阅格式及客户端清单未给出；品牌称不限设备。线路名称与协议不等于实际性能或通用订阅兼容。"
+      },
+      {
+        "question": "一翻云和哪些机场可以比较？",
+        "answer": "U1S1、微风网络、星岛梦；比较流量与协议资料。只按可比事实研究，未知项不评分，历史与现行数据不混排。"
+      }
+    ],
+    "candidateKeywords": [
+      "一翻云机场",
+      "一翻云评测",
+      "一翻云套餐价格",
+      "一翻云 20元150GB",
+      "一翻云 35元350GB",
+      "一翻云 55元600GB",
+      "一翻云 95元1.2TB",
+      "一翻云 98元年付",
+      "一翻云 一次性250GB",
+      "一翻云怎么样",
+      "一翻云注册链接",
+      "一翻云优惠码",
+      "一翻云客户端",
+      "一翻云使用教程",
+      "一翻云 协议兼容",
+      "一翻云节点与线路",
+      "一翻云退款政策",
+      "一翻云适合什么人",
+      "一翻云运营状态",
+      "一翻云 1FLYYUN",
+      "一翻云 Hysteria 2",
+      "一翻云 VLESS-Reality",
+      "一翻云 Shadowsocks",
+      "一翻云 住宅IP"
+    ],
+    "rawSourceLineStart": 3060,
+    "rawSourceLineEnd": 3199,
+    "sourceDate": null,
+    "updatedAt": "2026-12-19",
+    "reviewStatus": "needs_human_review"
+  },
+  {
+    "brandId": "brand-sogoyun",
+    "slug": "sogoyun",
+    "name": "SOGO云",
+    "aliases": [
+      "SOGO云"
+    ],
+    "commercialOrder": null,
+    "displayIndex": 22,
+    "commercialStatus": "listed",
+    "isHistorical": false,
+    "researchAngle": "98元年付、九档产品与专属客户端",
+    "answerFirstSummary": "SOGO云是本资料库收录的网络订阅服务品牌。其核心选购问题是98元年付、九档产品与专属客户端。已知价格与流量为：基础25元150GB、优选45元350GB、强化80元550GB、顶配150元1.1TB月付；98元年付60GB/月；一次性120/220/450/850元对应120/250/500GB/1TB。线路与技术方面，资料列IEPL、BGP、VLESS、15个国家和地区。使用方式方面，自研客户端，资料列四大系统及主流软路由；正文注明不提供订阅。对于偏好自研客户端、比较一次性档和多设备的用户，值得将实际付款、月度或总额度及客户端条件放在同一口径下查看。 不能从宣传或单次测量推出长期稳定性。需要特别核对：SOGO10000与sss777为候选；路由器具体支持未知。横向研究可以参考可信云、速界、全球云；比较25元档及订阅政策；比较结论仅适用于实际已有证据，不替代实际购买页面或服务条款。",
+    "launchYear": null,
+    "networkSummary": "资料列IEPL、BGP、VLESS、15个国家和地区",
+    "protocols": [
+      "VLESS"
+    ],
+    "regionsSummary": "资料列IEPL、BGP、VLESS、15个国家和地区",
+    "clientsSummary": "自研客户端，资料列四大系统及主流软路由；正文注明不提供订阅",
+    "supportsThirdPartyClash": "unknown",
+    "paymentMethods": [],
+    "discountCodes": [],
+    "refundPolicy": null,
+    "devicePolicy": null,
+    "aiStreamingSummary": "资料记载支持：ChatGPT、Netflix、Disney+、YouTube、TikTok；资料记载视节点而定：Claude、Gemini、HBO Max、Spotify。属于原资料描述，不证明具体节点、账号或当前可用性。",
+    "historicalPerfSummary": "2026-10-19 非晚高峰文字记录：香港 / 26ms / 488Mbps；台湾 / 39ms / 118Mbps；新加坡 / 43ms / 401Mbps；日本 / 57ms / 137Mbps；美国 / 140ms / 17Mbps。无本站独立原始证据。",
+    "limitations": [
+      "价格、流量重置时间、优惠码及客户端权限以原始文字资料为依据，下单前须在品牌官网复核当前条款",
+      "含历史文字性能记录或单日节点测速快照，不代表全天候稳定性或所有宽带运营商一致表现"
+    ],
+    "relatedBrandSlugs": [
+      "speedworld",
+      "kexinyun",
+      "globalcloud"
+    ],
+    "canonicalUrl": "/brands/sogoyun/",
+    "facts": [
+      {
+        "factId": "sogoyun-identity",
+        "relation": "品牌 → 服务类别",
+        "value": "网络订阅 / 代理服务；不是机场航空设施",
+        "statusNote": "编辑分类"
+      },
+      {
+        "factId": "sogoyun-plans",
+        "relation": "品牌 → 提供 → 套餐",
+        "value": "基础25元150GB、优选45元350GB、强化80元550GB、顶配150元1.1TB月付；98元年付60GB/月；一次性120/220/450/850元对应120/250/500GB/1TB",
+        "statusNote": "user_supplied；在售未核验"
+      },
+      {
+        "factId": "sogoyun-network",
+        "relation": "品牌 → 线路 / 协议 / 地区",
+        "value": "资料列IEPL、BGP、VLESS、15个国家和地区",
+        "statusNote": "vendor_reported / user_supplied"
+      },
+      {
+        "factId": "sogoyun-client",
+        "relation": "品牌或套餐 → 客户端 / 订阅条件",
+        "value": "自研客户端，资料列四大系统及主流软路由；正文注明不提供订阅",
+        "statusNote": "依实际套餐及资料条件"
+      },
+      {
+        "factId": "sogoyun-scenario",
+        "relation": "资料特征 → 用户研究场景",
+        "value": "偏好自研客户端、比较一次性档和多设备的用户",
+        "statusNote": "编辑分析；非实际用户调查"
+      },
+      {
+        "factId": "sogoyun-compare",
+        "relation": "品牌 → 可比对象",
+        "value": "可信云、速界、全球云；比较25元档及订阅政策",
+        "statusNote": "编辑选题；非性能排名"
+      },
+      {
+        "factId": "sogoyun-limits",
+        "relation": "事实 → 限制条件",
+        "value": "SOGO10000与sss777为候选；路由器具体支持未知",
+        "statusNote": "待核实 / 历史 / 条件说明"
+      },
+      {
+        "factId": "sogoyun-entry",
+        "relation": "品牌 → 原始注册或推广入口",
+        "value": "`https://guangs.sogoyunaff.cc/#/?code=327Vs0w7`",
+        "statusNote": "原文保留；有效性及归属未核验"
+      },
+      {
+        "factId": "sogoyun-offer",
+        "relation": "品牌 → 优惠码 / 邀请码",
+        "value": "- 优惠码候选：SOGO10000、sss777（前者资料称9折、限制未标注）。",
+        "statusNote": "原始记录；适用范围与时效须核对"
+      },
+      {
+        "factId": "sogoyun-performance",
+        "relation": "品牌 → 性能记录",
+        "value": "2026-10-19 非晚高峰文字记录：香港 / 26ms / 488Mbps；台湾 / 39ms / 118Mbps；新加坡 / 43ms / 401Mbps；日本 / 57ms / 137Mbps；美国 / 140ms / 17Mbps。无本站独立原始证据。",
+        "statusNote": "历史文字记录 / 未测试；非本站独立实测"
+      },
+      {
+        "factId": "sogoyun-availability",
+        "relation": "品牌或套餐 → AI / 流媒体资料",
+        "value": "资料记载支持：ChatGPT、Netflix、Disney+、YouTube、TikTok；资料记载视节点而定：Claude、Gemini、HBO Max、Spotify。属于原资料描述，不证明具体节点、账号或当前可用性。",
+        "statusNote": "品牌资料 / 历史 / 未核验"
+      }
+    ],
+    "faqs": [
+      {
+        "question": "SOGO云：SOGO支持VLESS是否表示可导入Clash？",
+        "answer": "不等于；正文注明不提供订阅链接。"
+      },
+      {
+        "question": "SOGO云：年付小包价格多少？",
+        "answer": "98元/年60GB/月，折合约8.17元/月。"
+      },
+      {
+        "question": "SOGO云：一次性250GB多少钱？",
+        "answer": "资料列220元，实际有效期及在售状态需核对。"
+      },
+      {
+        "question": "SOGO云适合哪类用户了解？",
+        "answer": "从资料与选择条件看，可供偏好自研客户端、比较一次性档和多设备的用户比较。需要先核对付款条件、设备或客户端及当前在售情况；不是速度或稳定性保证。"
+      },
+      {
+        "question": "SOGO云的线路、协议与客户端资料是什么？",
+        "answer": "资料列IEPL、BGP、VLESS、15个国家和地区。自研客户端，资料列四大系统及主流软路由；正文注明不提供订阅。线路名称与协议不等于实际性能或通用订阅兼容。"
+      },
+      {
+        "question": "SOGO云和哪些机场可以比较？",
+        "answer": "可信云、速界、全球云；比较25元档及订阅政策。只按可比事实研究，未知项不评分，历史与现行数据不混排。"
+      }
+    ],
+    "candidateKeywords": [
+      "SOGO云机场",
+      "SOGO云评测",
+      "SOGO云套餐价格",
+      "SOGO云 基础版150GB",
+      "SOGO云 优选版350GB",
+      "SOGO云 强化版550GB",
+      "SOGO云 98元年付",
+      "SOGO云怎么样",
+      "SOGO云注册链接",
+      "SOGO云优惠码",
+      "SOGO云客户端",
+      "SOGO云使用教程",
+      "SOGO云节点与线路",
+      "SOGO云退款政策",
+      "SOGO云适合什么人",
+      "SOGO云运营状态",
+      "SOGO云 顶配1.1TB",
+      "SOGO云 SOGO10000",
+      "SOGO云 sss777",
+      "SOGO云 IEPL",
+      "SOGO云 BGP",
+      "SOGO云 VLESS",
+      "SOGO云 软路由支持",
+      "SOGO云 不限时1TB"
+    ],
+    "rawSourceLineStart": 3200,
+    "rawSourceLineEnd": 3343,
+    "sourceDate": null,
+    "updatedAt": "2026-12-19",
+    "reviewStatus": "needs_human_review"
+  },
+  {
+    "brandId": "brand-kexinyun",
+    "slug": "kexinyun",
+    "name": "可信云",
+    "aliases": [
+      "可信云"
+    ],
+    "commercialOrder": null,
+    "displayIndex": 23,
+    "commercialStatus": "listed",
+    "isHistorical": false,
+    "researchAngle": "25元150GB、第三方客户端与中性证据",
+    "answerFirstSummary": "可信云是本资料库收录的网络订阅服务品牌。其核心选购问题是25元150GB、第三方客户端与中性证据。已知价格与流量为：已知25元/月150GB；完整套餐未提供。线路与技术方面，资料列IEPL、VLESS，2024年运营。使用方式方面，资料列第三方客户端支持，软件名单与自研情况未给。对于需要同价位、协议与订阅资料比较的用户，值得将实际付款、月度或总额度及客户端条件放在同一口径下查看。 不能从宣传或单次测量推出长期稳定性。需要特别核对：kkk333规则未详；AI与流媒体明确缺统一实测。横向研究可以参考速界、SOGO云；以已知同价规格和订阅政策比较；比较结论仅适用于实际已有证据，不替代实际购买页面或服务条款。",
+    "launchYear": "2024年",
+    "networkSummary": "资料列IEPL、VLESS，2024年运营",
+    "protocols": [
+      "VLESS"
+    ],
+    "regionsSummary": "资料列IEPL、VLESS，2024年运营",
+    "clientsSummary": "资料列第三方客户端支持，软件名单与自研情况未给",
+    "supportsThirdPartyClash": "yes_reported",
+    "paymentMethods": [],
+    "discountCodes": [],
+    "refundPolicy": null,
+    "devicePolicy": null,
+    "aiStreamingSummary": "按原档案的场景宣传或历史摘要描述；缺少统一逐项测试，不推断支持列表。",
+    "historicalPerfSummary": "无可比逐地区有效测量；不生成实测图或性能排名",
+    "limitations": [
+      "价格、流量重置时间、优惠码及客户端权限以原始文字资料为依据，下单前须在品牌官网复核当前条款",
+      "含历史文字性能记录或单日节点测速快照，不代表全天候稳定性或所有宽带运营商一致表现"
+    ],
+    "relatedBrandSlugs": [
+      "speedworld",
+      "sogoyun"
+    ],
+    "canonicalUrl": "/brands/kexinyun/",
+    "facts": [
+      {
+        "factId": "kexinyun-identity",
+        "relation": "品牌 → 服务类别",
+        "value": "网络订阅 / 代理服务；不是机场航空设施",
+        "statusNote": "编辑分类"
+      },
+      {
+        "factId": "kexinyun-plans",
+        "relation": "品牌 → 提供 → 套餐",
+        "value": "已知25元/月150GB；完整套餐未提供",
+        "statusNote": "user_supplied；在售未核验"
+      },
+      {
+        "factId": "kexinyun-network",
+        "relation": "品牌 → 线路 / 协议 / 地区",
+        "value": "资料列IEPL、VLESS，2024年运营",
+        "statusNote": "vendor_reported / user_supplied"
+      },
+      {
+        "factId": "kexinyun-client",
+        "relation": "品牌或套餐 → 客户端 / 订阅条件",
+        "value": "资料列第三方客户端支持，软件名单与自研情况未给",
+        "statusNote": "依实际套餐及资料条件"
+      },
+      {
+        "factId": "kexinyun-scenario",
+        "relation": "资料特征 → 用户研究场景",
+        "value": "需要同价位、协议与订阅资料比较的用户",
+        "statusNote": "编辑分析；非实际用户调查"
+      },
+      {
+        "factId": "kexinyun-compare",
+        "relation": "品牌 → 可比对象",
+        "value": "速界、SOGO云；以已知同价规格和订阅政策比较",
+        "statusNote": "编辑选题；非性能排名"
+      },
+      {
+        "factId": "kexinyun-limits",
+        "relation": "事实 → 限制条件",
+        "value": "kkk333规则未详；AI与流媒体明确缺统一实测",
+        "statusNote": "待核实 / 历史 / 条件说明"
+      },
+      {
+        "factId": "kexinyun-entry",
+        "relation": "品牌 → 原始注册或推广入口",
+        "value": "`https://guangs.kosingaff.com/#/register?code=UYDtNlCY`",
+        "statusNote": "原文保留；有效性及归属未核验"
+      },
+      {
+        "factId": "kexinyun-offer",
+        "relation": "品牌 → 优惠码 / 邀请码",
+        "value": "**基础数据**：2024年运营 ／ 25元/月 150GB/月 ／ 优惠码 `kkk333`",
+        "statusNote": "原始记录；适用范围与时效须核对"
+      },
+      {
+        "factId": "kexinyun-performance",
+        "relation": "品牌 → 性能记录",
+        "value": "无可比逐地区有效测量；不生成实测图或性能排名",
+        "statusNote": "历史文字记录 / 未测试；非本站独立实测"
+      },
+      {
+        "factId": "kexinyun-availability",
+        "relation": "品牌或套餐 → AI / 流媒体资料",
+        "value": "按原档案的场景宣传或历史摘要描述；缺少统一逐项测试，不推断支持列表。",
+        "statusNote": "品牌资料 / 历史 / 未核验"
+      }
+    ],
+    "faqs": [
+      {
+        "question": "可信云支持哪些AI？",
+        "answer": "原文件明确缺乏统一实测，不能列全绿支持矩阵。"
+      },
+      {
+        "question": "可信云：与速界价格相同吗？",
+        "answer": "已知均25元/月150GB，但不能据此判断线路及性能相同。"
+      },
+      {
+        "question": "可信云：支持Clash吗？",
+        "answer": "资料仅列第三方客户端，未明确具体软件，不自动承诺。"
+      },
+      {
+        "question": "可信云适合哪类用户了解？",
+        "answer": "从资料与选择条件看，可供需要同价位、协议与订阅资料比较的用户比较。需要先核对付款条件、设备或客户端及当前在售情况；不是速度或稳定性保证。"
+      },
+      {
+        "question": "可信云的线路、协议与客户端资料是什么？",
+        "answer": "资料列IEPL、VLESS，2024年运营。资料列第三方客户端支持，软件名单与自研情况未给。线路名称与协议不等于实际性能或通用订阅兼容。"
+      },
+      {
+        "question": "可信云和哪些机场可以比较？",
+        "answer": "速界、SOGO云；以已知同价规格和订阅政策比较。只按可比事实研究，未知项不评分，历史与现行数据不混排。"
+      }
+    ],
+    "candidateKeywords": [
+      "可信云机场",
+      "可信云评测",
+      "可信云套餐价格",
+      "可信云 25元150GB",
+      "可信云 25元档",
+      "可信云 完整套餐",
+      "可信云怎么样",
+      "可信云注册链接",
+      "可信云优惠码",
+      "可信云客户端",
+      "可信云使用教程",
+      "可信云 第三方客户端",
+      "可信云 协议兼容",
+      "可信云节点与线路",
+      "可信云退款政策",
+      "可信云适合什么人",
+      "可信云运营状态",
+      "可信云 节点资料",
+      "可信云 kkk333",
+      "可信云 IEPL",
+      "可信云 VLESS",
+      "可信云与速界",
+      "可信云 AI可用性核查",
+      "可信云 流媒体测试"
+    ],
+    "rawSourceLineStart": 3344,
+    "rawSourceLineEnd": 3471,
+    "sourceDate": null,
+    "updatedAt": "2026-12-19",
+    "reviewStatus": "needs_human_review"
+  },
+  {
+    "brandId": "brand-flashleap",
+    "slug": "flashleap",
+    "name": "闪跃",
+    "aliases": [
+      "闪跃"
+    ],
+    "commercialOrder": null,
+    "displayIndex": 24,
+    "commercialStatus": "listed",
+    "isHistorical": false,
+    "researchAngle": "24元150GB、96元年付与活动规则",
+    "answerFirstSummary": "闪跃是本资料库收录的网络订阅服务品牌。其核心选购问题是24元150GB、96元年付与活动规则。已知价格与流量为：闪动24元150GB、飞跃44元300GB、瞬移84元600GB、跃迁134元1000GB月付；96元年付60GB/月。线路与技术方面，品牌资料列IPLC、骨干网及原生IP宣传；协议未标注。使用方式方面，专属客户端登录，不提供订阅链接。对于关注月付档位和轻量年付、偏好登录使用的用户，值得将实际付款、月度或总额度及客户端条件放在同一口径下查看。 不能从宣传或单次测量推出长期稳定性。需要特别核对：shanyue八折仅适用四档月付命名产品，年付不适用；晚高峰宣传非实测。横向研究可以参考Firefly、飞猫云、隐形人；比较付款及优惠规则；比较结论仅适用于实际已有证据，不替代实际购买页面或服务条款。",
+    "launchYear": null,
+    "networkSummary": "品牌资料列IPLC、骨干网及原生IP宣传；协议未标注",
+    "protocols": [
+      "VLESS",
+      "Trojan"
+    ],
+    "regionsSummary": "品牌资料列IPLC、骨干网及原生IP宣传；协议未标注",
+    "clientsSummary": "专属客户端登录，不提供订阅链接",
+    "supportsThirdPartyClash": "unknown",
+    "paymentMethods": [],
+    "discountCodes": [
+      "shanyue"
+    ],
+    "refundPolicy": null,
+    "devicePolicy": null,
+    "aiStreamingSummary": "资料记载支持：ChatGPT、Claude、Netflix、Disney+、YouTube、HBO Max、TikTok、Spotify；资料记载视节点而定：Gemini。属于原资料描述，不证明具体节点、账号或当前可用性。",
+    "historicalPerfSummary": "2026-10-19 非晚高峰文字记录：香港 / 23ms / 548Mbps；台湾 / 38ms / 110Mbps；新加坡 / 44ms / 383Mbps；日本 / 53ms / 144Mbps；美国 / 143ms / 18Mbps。无本站独立原始证据。",
+    "limitations": [
+      "价格、流量重置时间、优惠码及客户端权限以原始文字资料为依据，下单前须在品牌官网复核当前条款",
+      "含历史文字性能记录或单日节点测速快照，不代表全天候稳定性或所有宽带运营商一致表现"
+    ],
+    "relatedBrandSlugs": [
+      "flycat",
+      "invisible",
+      "firefly"
+    ],
+    "canonicalUrl": "/brands/flashleap/",
+    "facts": [
+      {
+        "factId": "flashleap-identity",
+        "relation": "品牌 → 服务类别",
+        "value": "网络订阅 / 代理服务；不是机场航空设施",
+        "statusNote": "编辑分类"
+      },
+      {
+        "factId": "flashleap-plans",
+        "relation": "品牌 → 提供 → 套餐",
+        "value": "闪动24元150GB、飞跃44元300GB、瞬移84元600GB、跃迁134元1000GB月付；96元年付60GB/月",
+        "statusNote": "user_supplied；在售未核验"
+      },
+      {
+        "factId": "flashleap-network",
+        "relation": "品牌 → 线路 / 协议 / 地区",
+        "value": "品牌资料列IPLC、骨干网及原生IP宣传；协议未标注",
+        "statusNote": "vendor_reported / user_supplied"
+      },
+      {
+        "factId": "flashleap-client",
+        "relation": "品牌或套餐 → 客户端 / 订阅条件",
+        "value": "专属客户端登录，不提供订阅链接",
+        "statusNote": "依实际套餐及资料条件"
+      },
+      {
+        "factId": "flashleap-scenario",
+        "relation": "资料特征 → 用户研究场景",
+        "value": "关注月付档位和轻量年付、偏好登录使用的用户",
+        "statusNote": "编辑分析；非实际用户调查"
+      },
+      {
+        "factId": "flashleap-compare",
+        "relation": "品牌 → 可比对象",
+        "value": "Firefly、飞猫云、隐形人；比较付款及优惠规则",
+        "statusNote": "编辑选题；非性能排名"
+      },
+      {
+        "factId": "flashleap-limits",
+        "relation": "事实 → 限制条件",
+        "value": "shanyue八折仅适用四档月付命名产品，年付不适用；晚高峰宣传非实测",
+        "statusNote": "待核实 / 历史 / 条件说明"
+      },
+      {
+        "factId": "flashleap-entry",
+        "relation": "品牌 → 原始注册或推广入口",
+        "value": "`https://vip02.flashleapaff.com/#/?code=3lgzm9mm`",
+        "statusNote": "原文保留；有效性及归属未核验"
+      },
+      {
+        "factId": "flashleap-offer",
+        "relation": "品牌 → 优惠码 / 邀请码",
+        "value": "- 优惠码：shanyue；**折扣：**8折；限制：（仅限闪动 / 飞跃 / 瞬移 / 跃迁，年付版不适用）。",
+        "statusNote": "原始记录；适用范围与时效须核对"
+      },
+      {
+        "factId": "flashleap-performance",
+        "relation": "品牌 → 性能记录",
+        "value": "2026-10-19 非晚高峰文字记录：香港 / 23ms / 548Mbps；台湾 / 38ms / 110Mbps；新加坡 / 44ms / 383Mbps；日本 / 53ms / 144Mbps；美国 / 143ms / 18Mbps。无本站独立原始证据。",
+        "statusNote": "历史文字记录 / 未测试；非本站独立实测"
+      },
+      {
+        "factId": "flashleap-availability",
+        "relation": "品牌或套餐 → AI / 流媒体资料",
+        "value": "资料记载支持：ChatGPT、Claude、Netflix、Disney+、YouTube、HBO Max、TikTok、Spotify；资料记载视节点而定：Gemini。属于原资料描述，不证明具体节点、账号或当前可用性。",
+        "statusNote": "品牌资料 / 历史 / 未核验"
+      }
+    ],
+    "faqs": [
+      {
+        "question": "闪跃：shanyue适用于年付吗？",
+        "answer": "原文限制仅闪动、飞跃、瞬移、跃迁，年付不适用。"
+      },
+      {
+        "question": "闪跃入门月付多少？",
+        "answer": "24元150GB/月。"
+      },
+      {
+        "question": "闪跃：支持何种协议？",
+        "answer": "原文未标注，不自行填VLESS或Trojan。"
+      },
+      {
+        "question": "闪跃适合哪类用户了解？",
+        "answer": "从资料与选择条件看，可供关注月付档位和轻量年付、偏好登录使用的用户比较。需要先核对付款条件、设备或客户端及当前在售情况；不是速度或稳定性保证。"
+      },
+      {
+        "question": "闪跃的线路、协议与客户端资料是什么？",
+        "answer": "品牌资料列IPLC、骨干网及原生IP宣传；协议未标注。专属客户端登录，不提供订阅链接。线路名称与协议不等于实际性能或通用订阅兼容。"
+      },
+      {
+        "question": "闪跃和哪些机场可以比较？",
+        "answer": "Firefly、飞猫云、隐形人；比较付款及优惠规则。只按可比事实研究，未知项不评分，历史与现行数据不混排。"
+      }
+    ],
+    "candidateKeywords": [
+      "闪跃机场",
+      "闪跃评测",
+      "闪跃套餐价格",
+      "闪跃 闪动24元",
+      "闪跃 飞跃44元",
+      "闪跃 瞬移84元",
+      "闪跃 跃迁134元",
+      "闪跃 96元年付",
+      "闪跃 600GB套餐",
+      "闪跃怎么样",
+      "闪跃注册链接",
+      "闪跃优惠码",
+      "闪跃 shanyue八折",
+      "闪跃 年付优惠限制",
+      "闪跃客户端",
+      "闪跃使用教程",
+      "闪跃 专属客户端",
+      "闪跃 不提供订阅",
+      "闪跃节点与线路",
+      "闪跃退款政策",
+      "闪跃适合什么人",
+      "闪跃运营状态",
+      "闪跃 IPLC",
+      "闪跃 原生IP资料"
+    ],
+    "rawSourceLineStart": 3472,
+    "rawSourceLineEnd": 3611,
+    "sourceDate": null,
+    "updatedAt": "2026-12-19",
+    "reviewStatus": "needs_human_review"
+  },
+  {
+    "brandId": "brand-globalcloud",
+    "slug": "globalcloud",
+    "name": "全球云",
+    "aliases": [
+      "全球云"
+    ],
+    "commercialOrder": null,
+    "displayIndex": 25,
+    "commercialStatus": "listed",
+    "isHistorical": false,
+    "researchAngle": "Trojan/Shadowsocks、99元年付与多周期",
+    "answerFirstSummary": "全球云是本资料库收录的网络订阅服务品牌。其核心选购问题是Trojan/Shadowsocks、99元年付与多周期。已知价格与流量为：20元120GB、40元300GB、100元700GB、180元1500GB月付；99元年付59GB/月；一次性100元100GB、360元400GB、700元800GB；定制680元500GB/月。线路与技术方面，资料列IPLC/IEPL中转、Trojan/Shadowsocks及60+节点宣传。使用方式方面，专属客户端，无订阅链接。对于关注多周期产品与协议资料的用户，值得将实际付款、月度或总额度及客户端条件放在同一口径下查看。 不能从宣传或单次测量推出长期稳定性。需要特别核对：qq88/qqy7777候选；2Gbps+为资料规格；协议不代表订阅。横向研究可以参考暮光加速、U1S1；20元档及一次性区别；比较结论仅适用于实际已有证据，不替代实际购买页面或服务条款。",
+    "launchYear": null,
+    "networkSummary": "资料列IPLC/IEPL中转、Trojan/Shadowsocks及60+节点宣传",
+    "protocols": [
+      "Trojan",
+      "Shadowsocks"
+    ],
+    "regionsSummary": "资料列IPLC/IEPL中转、Trojan/Shadowsocks及60+节点宣传",
+    "clientsSummary": "专属客户端，无订阅链接",
+    "supportsThirdPartyClash": "unknown",
+    "paymentMethods": [],
+    "discountCodes": [],
+    "refundPolicy": null,
+    "devicePolicy": null,
+    "aiStreamingSummary": "资料记载支持：ChatGPT、Claude、Netflix、Disney+、YouTube、HBO Max、TikTok、Spotify；资料记载视节点而定：Gemini。属于原资料描述，不证明具体节点、账号或当前可用性。",
+    "historicalPerfSummary": "2026-10-19 非晚高峰文字记录：香港 / 25ms / 489Mbps；台湾 / 37ms / 117Mbps；新加坡 / 45ms / 430Mbps；日本 / 55ms / 133Mbps；美国 / 138ms / 18Mbps。无本站独立原始证据。",
+    "limitations": [
+      "价格、流量重置时间、优惠码及客户端权限以原始文字资料为依据，下单前须在品牌官网复核当前条款",
+      "含历史文字性能记录或单日节点测速快照，不代表全天候稳定性或所有宽带运营商一致表现"
+    ],
+    "relatedBrandSlugs": [
+      "twilight",
+      "u1s1"
+    ],
+    "canonicalUrl": "/brands/globalcloud/",
+    "facts": [
+      {
+        "factId": "globalcloud-identity",
+        "relation": "品牌 → 服务类别",
+        "value": "网络订阅 / 代理服务；不是机场航空设施",
+        "statusNote": "编辑分类"
+      },
+      {
+        "factId": "globalcloud-plans",
+        "relation": "品牌 → 提供 → 套餐",
+        "value": "20元120GB、40元300GB、100元700GB、180元1500GB月付；99元年付59GB/月；一次性100元100GB、360元400GB、700元800GB；定制680元500GB/月",
+        "statusNote": "user_supplied；在售未核验"
+      },
+      {
+        "factId": "globalcloud-network",
+        "relation": "品牌 → 线路 / 协议 / 地区",
+        "value": "资料列IPLC/IEPL中转、Trojan/Shadowsocks及60+节点宣传",
+        "statusNote": "vendor_reported / user_supplied"
+      },
+      {
+        "factId": "globalcloud-client",
+        "relation": "品牌或套餐 → 客户端 / 订阅条件",
+        "value": "专属客户端，无订阅链接",
+        "statusNote": "依实际套餐及资料条件"
+      },
+      {
+        "factId": "globalcloud-scenario",
+        "relation": "资料特征 → 用户研究场景",
+        "value": "关注多周期产品与协议资料的用户",
+        "statusNote": "编辑分析；非实际用户调查"
+      },
+      {
+        "factId": "globalcloud-compare",
+        "relation": "品牌 → 可比对象",
+        "value": "暮光加速、U1S1；20元档及一次性区别",
+        "statusNote": "编辑选题；非性能排名"
+      },
+      {
+        "factId": "globalcloud-limits",
+        "relation": "事实 → 限制条件",
+        "value": "qq88/qqy7777候选；2Gbps+为资料规格；协议不代表订阅",
+        "statusNote": "待核实 / 历史 / 条件说明"
+      },
+      {
+        "factId": "globalcloud-entry",
+        "relation": "品牌 → 原始注册或推广入口",
+        "value": "`https://guangs.gcvipaff.com/#/?code=Ov2nvU9C`",
+        "statusNote": "原文保留；有效性及归属未核验"
+      },
+      {
+        "factId": "globalcloud-offer",
+        "relation": "品牌 → 优惠码 / 邀请码",
+        "value": "- 优惠码候选：qq88、qqy7777（前者资料称8折、限制未标注）。",
+        "statusNote": "原始记录；适用范围与时效须核对"
+      },
+      {
+        "factId": "globalcloud-performance",
+        "relation": "品牌 → 性能记录",
+        "value": "2026-10-19 非晚高峰文字记录：香港 / 25ms / 489Mbps；台湾 / 37ms / 117Mbps；新加坡 / 45ms / 430Mbps；日本 / 55ms / 133Mbps；美国 / 138ms / 18Mbps。无本站独立原始证据。",
+        "statusNote": "历史文字记录 / 未测试；非本站独立实测"
+      },
+      {
+        "factId": "globalcloud-availability",
+        "relation": "品牌或套餐 → AI / 流媒体资料",
+        "value": "资料记载支持：ChatGPT、Claude、Netflix、Disney+、YouTube、HBO Max、TikTok、Spotify；资料记载视节点而定：Gemini。属于原资料描述，不证明具体节点、账号或当前可用性。",
+        "statusNote": "品牌资料 / 历史 / 未核验"
+      }
+    ],
+    "faqs": [
+      {
+        "question": "全球云：99元年付月流量是多少？",
+        "answer": "59GB/月，折合8.25元/月。"
+      },
+      {
+        "question": "全球云：支持Trojan能否导入第三方？",
+        "answer": "正文明确专属客户端不提供订阅，不能凭协议推断。"
+      },
+      {
+        "question": "全球云：与暮光加速20元档区别？",
+        "answer": "原表均120GB/月，但线路、协议、客户端、一次性价格及其他权益需要分别比较。"
+      },
+      {
+        "question": "全球云适合哪类用户了解？",
+        "answer": "从资料与选择条件看，可供关注多周期产品与协议资料的用户比较。需要先核对付款条件、设备或客户端及当前在售情况；不是速度或稳定性保证。"
+      },
+      {
+        "question": "全球云的线路、协议与客户端资料是什么？",
+        "answer": "资料列IPLC/IEPL中转、Trojan/Shadowsocks及60+节点宣传。专属客户端，无订阅链接。线路名称与协议不等于实际性能或通用订阅兼容。"
+      },
+      {
+        "question": "全球云和哪些机场可以比较？",
+        "answer": "暮光加速、U1S1；20元档及一次性区别。只按可比事实研究，未知项不评分，历史与现行数据不混排。"
+      }
+    ],
+    "candidateKeywords": [
+      "全球云机场",
+      "全球云评测",
+      "全球云套餐价格",
+      "全球云 20元120GB",
+      "全球云 40元300GB",
+      "全球云 99元59GB年付",
+      "全球云 1500GB月付",
+      "全球云 不限时400GB",
+      "全球云怎么样",
+      "全球云注册链接",
+      "全球云优惠码",
+      "全球云客户端",
+      "全球云使用教程",
+      "全球云 专属客户端",
+      "全球云节点与线路",
+      "全球云退款政策",
+      "全球云适合什么人",
+      "全球云运营状态",
+      "全球云 60+节点",
+      "全球云 Trojan",
+      "全球云 Shadowsocks",
+      "全球云 IPLC和IEPL",
+      "全球云 qq88",
+      "全球云 qqy7777"
+    ],
+    "rawSourceLineStart": 3612,
+    "rawSourceLineEnd": 3755,
+    "sourceDate": null,
+    "updatedAt": "2026-12-19",
+    "reviewStatus": "needs_human_review"
+  },
+  {
+    "brandId": "brand-shandianshu",
+    "slug": "shandianshu",
+    "name": "闪电鼠",
+    "aliases": [
+      "闪电鼠"
+    ],
+    "commercialOrder": null,
+    "displayIndex": 26,
+    "commercialStatus": "listed",
+    "isHistorical": false,
+    "researchAngle": "60GB年付折算与季付优惠核对",
+    "answerFirstSummary": "闪电鼠是本资料库收录的网络订阅服务品牌。其核心选购问题是60GB年付折算与季付优惠核对。已知价格与流量为：年付折合约5.6元/月60GB/月；实际总价未提供。线路与技术方面，资料列IEPL、VLESS，2024年运营。使用方式方面，自研客户端与第三方订阅；具体软件未知。对于低预算且需要核对优惠条件的用户，值得将实际付款、月度或总额度及客户端条件放在同一口径下查看。 不能从宣传或单次测量推出长期稳定性。需要特别核对：sd88、季付及以上7折；无完整价格与实测。横向研究可以参考大佬云、云界线、榴莲云、环球梯；同规格档位；比较结论仅适用于实际已有证据，不替代实际购买页面或服务条款。",
+    "launchYear": "2024年",
+    "networkSummary": "资料列IEPL、VLESS，2024年运营",
+    "protocols": [
+      "VLESS"
+    ],
+    "regionsSummary": "资料列IEPL、VLESS，2024年运营",
+    "clientsSummary": "自研客户端与第三方订阅；具体软件未知",
+    "supportsThirdPartyClash": "conditional",
+    "paymentMethods": [],
+    "discountCodes": [],
+    "refundPolicy": null,
+    "devicePolicy": null,
+    "aiStreamingSummary": "按原档案的场景宣传或历史摘要描述；缺少统一逐项测试，不推断支持列表。",
+    "historicalPerfSummary": "无可比逐地区有效测量；不生成实测图或性能排名",
+    "limitations": [
+      "价格、流量重置时间、优惠码及客户端权限以原始文字资料为依据，下单前须在品牌官网复核当前条款",
+      "含历史文字性能记录或单日节点测速快照，不代表全天候稳定性或所有宽带运营商一致表现"
+    ],
+    "relatedBrandSlugs": [
+      "dalaoyun",
+      "yunjiexian",
+      "liulianyun",
+      "huanqiuti"
+    ],
+    "canonicalUrl": "/brands/shandianshu/",
+    "facts": [
+      {
+        "factId": "shandianshu-identity",
+        "relation": "品牌 → 服务类别",
+        "value": "网络订阅 / 代理服务；不是机场航空设施",
+        "statusNote": "编辑分类"
+      },
+      {
+        "factId": "shandianshu-plans",
+        "relation": "品牌 → 提供 → 套餐",
+        "value": "年付折合约5.6元/月60GB/月；实际总价未提供",
+        "statusNote": "user_supplied；在售未核验"
+      },
+      {
+        "factId": "shandianshu-network",
+        "relation": "品牌 → 线路 / 协议 / 地区",
+        "value": "资料列IEPL、VLESS，2024年运营",
+        "statusNote": "vendor_reported / user_supplied"
+      },
+      {
+        "factId": "shandianshu-client",
+        "relation": "品牌或套餐 → 客户端 / 订阅条件",
+        "value": "自研客户端与第三方订阅；具体软件未知",
+        "statusNote": "依实际套餐及资料条件"
+      },
+      {
+        "factId": "shandianshu-scenario",
+        "relation": "资料特征 → 用户研究场景",
+        "value": "低预算且需要核对优惠条件的用户",
+        "statusNote": "编辑分析；非实际用户调查"
+      },
+      {
+        "factId": "shandianshu-compare",
+        "relation": "品牌 → 可比对象",
+        "value": "大佬云、云界线、榴莲云、环球梯；同规格档位",
+        "statusNote": "编辑选题；非性能排名"
+      },
+      {
+        "factId": "shandianshu-limits",
+        "relation": "事实 → 限制条件",
+        "value": "sd88、季付及以上7折；无完整价格与实测",
+        "statusNote": "待核实 / 历史 / 条件说明"
+      },
+      {
+        "factId": "shandianshu-entry",
+        "relation": "品牌 → 原始注册或推广入口",
+        "value": "`https://qwerty.shandianshuaff.com/#/?code=rUE75iYh`",
+        "statusNote": "原文保留；有效性及归属未核验"
+      },
+      {
+        "factId": "shandianshu-offer",
+        "relation": "品牌 → 优惠码 / 邀请码",
+        "value": "**基础数据**：2024年运营 ／ 年付约5.6元/月 60GB/月 ／ 优惠码 `sd88`",
+        "statusNote": "原始记录；适用范围与时效须核对"
+      },
+      {
+        "factId": "shandianshu-performance",
+        "relation": "品牌 → 性能记录",
+        "value": "无可比逐地区有效测量；不生成实测图或性能排名",
+        "statusNote": "历史文字记录 / 未测试；非本站独立实测"
+      },
+      {
+        "factId": "shandianshu-availability",
+        "relation": "品牌或套餐 → AI / 流媒体资料",
+        "value": "按原档案的场景宣传或历史摘要描述；缺少统一逐项测试，不推断支持列表。",
+        "statusNote": "品牌资料 / 历史 / 未核验"
+      }
+    ],
+    "faqs": [
+      {
+        "question": "闪电鼠：sd88是什么？",
+        "answer": "资料列为优惠码，另记季付及以上7折；不能确定叠加或续费适用。"
+      },
+      {
+        "question": "闪电鼠：是否真的5.6元每月付款？",
+        "answer": "不是已知月付价，而是年付折合记录。"
+      },
+      {
+        "question": "闪电鼠：是否有晚高峰数据？",
+        "answer": "无逐地区测量及原始证据。"
+      },
+      {
+        "question": "闪电鼠适合哪类用户了解？",
+        "answer": "从资料与选择条件看，可供低预算且需要核对优惠条件的用户比较。需要先核对付款条件、设备或客户端及当前在售情况；不是速度或稳定性保证。"
+      },
+      {
+        "question": "闪电鼠的线路、协议与客户端资料是什么？",
+        "answer": "资料列IEPL、VLESS，2024年运营。自研客户端与第三方订阅；具体软件未知。线路名称与协议不等于实际性能或通用订阅兼容。"
+      },
+      {
+        "question": "闪电鼠和哪些机场可以比较？",
+        "answer": "大佬云、云界线、榴莲云、环球梯；同规格档位。只按可比事实研究，未知项不评分，历史与现行数据不混排。"
+      }
+    ],
+    "candidateKeywords": [
+      "闪电鼠机场",
+      "闪电鼠评测",
+      "闪电鼠套餐价格",
+      "闪电鼠 5.6元年付折算",
+      "闪电鼠 60GB月度",
+      "闪电鼠 低价年付",
+      "闪电鼠怎么样",
+      "闪电鼠注册链接",
+      "闪电鼠优惠码",
+      "闪电鼠 季付7折",
+      "闪电鼠 优惠叠加",
+      "闪电鼠客户端",
+      "闪电鼠使用教程",
+      "闪电鼠 第三方订阅",
+      "闪电鼠节点与线路",
+      "闪电鼠退款政策",
+      "闪电鼠适合什么人",
+      "闪电鼠运营状态",
+      "闪电鼠 sd88",
+      "闪电鼠 IEPL",
+      "闪电鼠 VLESS",
+      "闪电鼠 真实支付金额",
+      "闪电鼠 轻量机场",
+      "闪电鼠 同规格比较"
+    ],
+    "rawSourceLineStart": 3756,
+    "rawSourceLineEnd": 3882,
+    "sourceDate": null,
+    "updatedAt": "2026-12-19",
+    "reviewStatus": "needs_human_review"
+  },
+  {
+    "brandId": "brand-yunjiexian",
+    "slug": "yunjiexian",
+    "name": "云界线",
+    "aliases": [
+      "云界线"
+    ],
+    "commercialOrder": null,
+    "displayIndex": 27,
+    "commercialStatus": "listed",
+    "isHistorical": false,
+    "researchAngle": "低价60GB年付与双入口资料",
+    "answerFirstSummary": "云界线是本资料库收录的网络订阅服务品牌。其核心选购问题是低价60GB年付与双入口资料。已知价格与流量为：年付折合约5.6元/月60GB/月，实际付款总额未给。线路与技术方面，资料列IEPL、VLESS，2024年运营。使用方式方面，自研客户端及第三方订阅，具体软件未知。对于对比低价年付且需要确认入口与优惠的用户，值得将实际付款、月度或总额度及客户端条件放在同一口径下查看。 不能从宣传或单次测量推出长期稳定性。需要特别核对：yjx888及季付以上7折；两个入口保留原格式，不自行选为有效。横向研究可以参考大佬云、闪电鼠、环球梯；对照同规格及实际权益；比较结论仅适用于实际已有证据，不替代实际购买页面或服务条款。",
+    "launchYear": "2024年",
+    "networkSummary": "资料列IEPL、VLESS，2024年运营",
+    "protocols": [
+      "VLESS"
+    ],
+    "regionsSummary": "资料列IEPL、VLESS，2024年运营",
+    "clientsSummary": "自研客户端及第三方订阅，具体软件未知",
+    "supportsThirdPartyClash": "conditional",
+    "paymentMethods": [],
+    "discountCodes": [],
+    "refundPolicy": null,
+    "devicePolicy": null,
+    "aiStreamingSummary": "按原档案的场景宣传或历史摘要描述；缺少统一逐项测试，不推断支持列表。",
+    "historicalPerfSummary": "无可比逐地区有效测量；不生成实测图或性能排名",
+    "limitations": [
+      "价格、流量重置时间、优惠码及客户端权限以原始文字资料为依据，下单前须在品牌官网复核当前条款",
+      "含历史文字性能记录或单日节点测速快照，不代表全天候稳定性或所有宽带运营商一致表现"
+    ],
+    "relatedBrandSlugs": [
+      "dalaoyun",
+      "shandianshu",
+      "huanqiuti"
+    ],
+    "canonicalUrl": "/brands/yunjiexian/",
+    "facts": [
+      {
+        "factId": "yunjiexian-identity",
+        "relation": "品牌 → 服务类别",
+        "value": "网络订阅 / 代理服务；不是机场航空设施",
+        "statusNote": "编辑分类"
+      },
+      {
+        "factId": "yunjiexian-plans",
+        "relation": "品牌 → 提供 → 套餐",
+        "value": "年付折合约5.6元/月60GB/月，实际付款总额未给",
+        "statusNote": "user_supplied；在售未核验"
+      },
+      {
+        "factId": "yunjiexian-network",
+        "relation": "品牌 → 线路 / 协议 / 地区",
+        "value": "资料列IEPL、VLESS，2024年运营",
+        "statusNote": "vendor_reported / user_supplied"
+      },
+      {
+        "factId": "yunjiexian-client",
+        "relation": "品牌或套餐 → 客户端 / 订阅条件",
+        "value": "自研客户端及第三方订阅，具体软件未知",
+        "statusNote": "依实际套餐及资料条件"
+      },
+      {
+        "factId": "yunjiexian-scenario",
+        "relation": "资料特征 → 用户研究场景",
+        "value": "对比低价年付且需要确认入口与优惠的用户",
+        "statusNote": "编辑分析；非实际用户调查"
+      },
+      {
+        "factId": "yunjiexian-compare",
+        "relation": "品牌 → 可比对象",
+        "value": "大佬云、闪电鼠、环球梯；对照同规格及实际权益",
+        "statusNote": "编辑选题；非性能排名"
+      },
+      {
+        "factId": "yunjiexian-limits",
+        "relation": "事实 → 限制条件",
+        "value": "yjx888及季付以上7折；两个入口保留原格式，不自行选为有效",
+        "statusNote": "待核实 / 历史 / 条件说明"
+      },
+      {
+        "factId": "yunjiexian-entry",
+        "relation": "品牌 → 原始注册或推广入口",
+        "value": "`https://qwerty.yunjiexianaff.com/?code=aycnwNUi`；`https://qwerty.yunjiexianaff.com/?code=HBaZ91c6`",
+        "statusNote": "原文保留；有效性及归属未核验"
+      },
+      {
+        "factId": "yunjiexian-offer",
+        "relation": "品牌 → 优惠码 / 邀请码",
+        "value": "**基础数据**：2024年运营 ／ 年付约5.6元/月 60GB/月 ／ 优惠码 `yjx888`",
+        "statusNote": "原始记录；适用范围与时效须核对"
+      },
+      {
+        "factId": "yunjiexian-performance",
+        "relation": "品牌 → 性能记录",
+        "value": "无可比逐地区有效测量；不生成实测图或性能排名",
+        "statusNote": "历史文字记录 / 未测试；非本站独立实测"
+      },
+      {
+        "factId": "yunjiexian-availability",
+        "relation": "品牌或套餐 → AI / 流媒体资料",
+        "value": "按原档案的场景宣传或历史摘要描述；缺少统一逐项测试，不推断支持列表。",
+        "statusNote": "品牌资料 / 历史 / 未核验"
+      }
+    ],
+    "faqs": [
+      {
+        "question": "云界线：两个注册链接哪个有效？",
+        "answer": "原清单保存A和另一候选代码，当前有效性未核验，保留两者而不擅自替换。"
+      },
+      {
+        "question": "云界线：不带Hash是错误吗？",
+        "answer": "不能这样判断；原始URL照录。"
+      },
+      {
+        "question": "云界线：年付实际支付多少？",
+        "answer": "原资料仅折合约5.6元/月，完整总价未知。"
+      },
+      {
+        "question": "云界线适合哪类用户了解？",
+        "answer": "从资料与选择条件看，可供对比低价年付且需要确认入口与优惠的用户比较。需要先核对付款条件、设备或客户端及当前在售情况；不是速度或稳定性保证。"
+      },
+      {
+        "question": "云界线的线路、协议与客户端资料是什么？",
+        "answer": "资料列IEPL、VLESS，2024年运营。自研客户端及第三方订阅，具体软件未知。线路名称与协议不等于实际性能或通用订阅兼容。"
+      },
+      {
+        "question": "云界线和哪些机场可以比较？",
+        "answer": "大佬云、闪电鼠、环球梯；对照同规格及实际权益。只按可比事实研究，未知项不评分，历史与现行数据不混排。"
+      }
+    ],
+    "candidateKeywords": [
+      "云界线机场",
+      "云界线评测",
+      "云界线套餐价格",
+      "云界线 5.6元折算",
+      "云界线 60GB年付",
+      "云界线 真实付款",
+      "云界线怎么样",
+      "云界线注册链接",
+      "云界线优惠码",
+      "云界线 季付7折",
+      "云界线客户端",
+      "云界线使用教程",
+      "云界线 第三方订阅",
+      "云界线节点与线路",
+      "云界线退款政策",
+      "云界线适合什么人",
+      "云界线运营状态",
+      "云界线 入口核查",
+      "云界线 yjx888",
+      "云界线 两个注册链接",
+      "云界线 IEPL",
+      "云界线 VLESS",
+      "云界线 续费规则",
+      "云界线 预算比较"
+    ],
+    "rawSourceLineStart": 3883,
+    "rawSourceLineEnd": 4010,
+    "sourceDate": null,
+    "updatedAt": "2026-12-19",
+    "reviewStatus": "needs_human_review"
+  },
+  {
+    "brandId": "brand-liulianyun",
+    "slug": "liulianyun",
+    "name": "榴莲云",
+    "aliases": [
+      "榴莲云"
+    ],
+    "commercialOrder": null,
+    "displayIndex": 28,
+    "commercialStatus": "listed",
+    "isHistorical": false,
+    "researchAngle": "低预算年付、协议未知与兼容条件",
+    "answerFirstSummary": "榴莲云是本资料库收录的网络订阅服务品牌。其核心选购问题是低预算年付、协议未知与兼容条件。已知价格与流量为：年付折合约5.6元/月60GB/月；总价未知。线路与技术方面，资料列IEPL，2024年运营；协议未统一提供。使用方式方面，自研客户端及第三方订阅资料，具体软件未给。对于轻量预算且愿意先查协议及客户端的用户，值得将实际付款、月度或总额度及客户端条件放在同一口径下查看。 不能从宣传或单次测量推出长期稳定性。需要特别核对：ll88及季付以上7折；不借用其他品牌VLESS资料。横向研究可以参考大佬云、闪电鼠、云界线、环球梯；重点核对协议；比较结论仅适用于实际已有证据，不替代实际购买页面或服务条款。",
+    "launchYear": "2024年",
+    "networkSummary": "资料列IEPL，2024年运营；协议未统一提供",
+    "protocols": [],
+    "regionsSummary": "资料列IEPL，2024年运营；协议未统一提供",
+    "clientsSummary": "自研客户端及第三方订阅资料，具体软件未给",
+    "supportsThirdPartyClash": "conditional",
+    "paymentMethods": [],
+    "discountCodes": [],
+    "refundPolicy": null,
+    "devicePolicy": null,
+    "aiStreamingSummary": "按原档案的场景宣传或历史摘要描述；缺少统一逐项测试，不推断支持列表。",
+    "historicalPerfSummary": "无可比逐地区有效测量；不生成实测图或性能排名",
+    "limitations": [
+      "价格、流量重置时间、优惠码及客户端权限以原始文字资料为依据，下单前须在品牌官网复核当前条款",
+      "含历史文字性能记录或单日节点测速快照，不代表全天候稳定性或所有宽带运营商一致表现"
+    ],
+    "relatedBrandSlugs": [
+      "dalaoyun",
+      "shandianshu",
+      "yunjiexian",
+      "huanqiuti"
+    ],
+    "canonicalUrl": "/brands/liulianyun/",
+    "facts": [
+      {
+        "factId": "liulianyun-identity",
+        "relation": "品牌 → 服务类别",
+        "value": "网络订阅 / 代理服务；不是机场航空设施",
+        "statusNote": "编辑分类"
+      },
+      {
+        "factId": "liulianyun-plans",
+        "relation": "品牌 → 提供 → 套餐",
+        "value": "年付折合约5.6元/月60GB/月；总价未知",
+        "statusNote": "user_supplied；在售未核验"
+      },
+      {
+        "factId": "liulianyun-network",
+        "relation": "品牌 → 线路 / 协议 / 地区",
+        "value": "资料列IEPL，2024年运营；协议未统一提供",
+        "statusNote": "vendor_reported / user_supplied"
+      },
+      {
+        "factId": "liulianyun-client",
+        "relation": "品牌或套餐 → 客户端 / 订阅条件",
+        "value": "自研客户端及第三方订阅资料，具体软件未给",
+        "statusNote": "依实际套餐及资料条件"
+      },
+      {
+        "factId": "liulianyun-scenario",
+        "relation": "资料特征 → 用户研究场景",
+        "value": "轻量预算且愿意先查协议及客户端的用户",
+        "statusNote": "编辑分析；非实际用户调查"
+      },
+      {
+        "factId": "liulianyun-compare",
+        "relation": "品牌 → 可比对象",
+        "value": "大佬云、闪电鼠、云界线、环球梯；重点核对协议",
+        "statusNote": "编辑选题；非性能排名"
+      },
+      {
+        "factId": "liulianyun-limits",
+        "relation": "事实 → 限制条件",
+        "value": "ll88及季付以上7折；不借用其他品牌VLESS资料",
+        "statusNote": "待核实 / 历史 / 条件说明"
+      },
+      {
+        "factId": "liulianyun-entry",
+        "relation": "品牌 → 原始注册或推广入口",
+        "value": "`https://qwerty.liulianyunaff.com#/?code=hS5pvbfE`",
+        "statusNote": "原文保留；有效性及归属未核验"
+      },
+      {
+        "factId": "liulianyun-offer",
+        "relation": "品牌 → 优惠码 / 邀请码",
+        "value": "**基础数据**：2024年运营 ／ 年付约5.6元/月 60GB/月 ／ 优惠码 `ll88`",
+        "statusNote": "原始记录；适用范围与时效须核对"
+      },
+      {
+        "factId": "liulianyun-performance",
+        "relation": "品牌 → 性能记录",
+        "value": "无可比逐地区有效测量；不生成实测图或性能排名",
+        "statusNote": "历史文字记录 / 未测试；非本站独立实测"
+      },
+      {
+        "factId": "liulianyun-availability",
+        "relation": "品牌或套餐 → AI / 流媒体资料",
+        "value": "按原档案的场景宣传或历史摘要描述；缺少统一逐项测试，不推断支持列表。",
+        "statusNote": "品牌资料 / 历史 / 未核验"
+      }
+    ],
+    "faqs": [
+      {
+        "question": "榴莲云是VLESS吗？",
+        "answer": "原资料未统一提供协议，不能凭同价品牌猜测。"
+      },
+      {
+        "question": "榴莲云：60GB是什么周期？",
+        "answer": "基础数据记载60GB/月，价格是年付折合。"
+      },
+      {
+        "question": "榴莲云：可确认Shadowrocket支持吗？",
+        "answer": "只有第三方订阅的笼统资料，具体客户端尚未确认。"
+      },
+      {
+        "question": "榴莲云适合哪类用户了解？",
+        "answer": "从资料与选择条件看，可供轻量预算且愿意先查协议及客户端的用户比较。需要先核对付款条件、设备或客户端及当前在售情况；不是速度或稳定性保证。"
+      },
+      {
+        "question": "榴莲云的线路、协议与客户端资料是什么？",
+        "answer": "资料列IEPL，2024年运营；协议未统一提供。自研客户端及第三方订阅资料，具体软件未给。线路名称与协议不等于实际性能或通用订阅兼容。"
+      },
+      {
+        "question": "榴莲云和哪些机场可以比较？",
+        "answer": "大佬云、闪电鼠、云界线、环球梯；重点核对协议。只按可比事实研究，未知项不评分，历史与现行数据不混排。"
+      }
+    ],
+    "candidateKeywords": [
+      "榴莲云机场",
+      "榴莲云评测",
+      "榴莲云套餐价格",
+      "榴莲云 5.6元年付",
+      "榴莲云 60GB月流量",
+      "榴莲云 低预算年付",
+      "榴莲云 付款条件",
+      "榴莲云怎么样",
+      "榴莲云注册链接",
+      "榴莲云优惠码",
+      "榴莲云 季付7折",
+      "榴莲云客户端",
+      "榴莲云使用教程",
+      "榴莲云 协议未知",
+      "榴莲云 第三方订阅",
+      "榴莲云 自研客户端",
+      "榴莲云 客户端兼容",
+      "榴莲云节点与线路",
+      "榴莲云退款政策",
+      "榴莲云适合什么人",
+      "榴莲云运营状态",
+      "榴莲云 ll88",
+      "榴莲云 IEPL",
+      "榴莲云 同类品牌"
+    ],
+    "rawSourceLineStart": 4011,
+    "rawSourceLineEnd": 4137,
+    "sourceDate": null,
+    "updatedAt": "2026-12-19",
+    "reviewStatus": "needs_human_review"
+  },
+  {
+    "brandId": "brand-shenxing",
+    "slug": "shenxing",
+    "name": "神行加速",
+    "aliases": [
+      "神行加速"
+    ],
+    "commercialOrder": null,
+    "displayIndex": 29,
+    "commercialStatus": "listed",
+    "isHistorical": false,
+    "researchAngle": "14元年付折算、120GB与新客优惠",
+    "answerFirstSummary": "神行加速是本资料库收录的网络订阅服务品牌。其核心选购问题是14元年付折算、120GB与新客优惠。已知价格与流量为：年付折合约14元/月120GB/月；实际年付总额及月付未知。线路与技术方面，资料列IEPL、VLESS，2024年运营。使用方式方面，自研客户端与第三方订阅，具体软件未知。对于比60GB轻量档需要更多流量但仍关注预算的用户，值得将实际付款、月度或总额度及客户端条件放在同一口径下查看。 不能从宣传或单次测量推出长期稳定性。需要特别核对：xs0077、新客7折条件未明；不得把折合14元当月付。横向研究可以参考大佬云、梯子云、暮光加速；对照年付折算与实际月付；比较结论仅适用于实际已有证据，不替代实际购买页面或服务条款。",
+    "launchYear": "2024年",
+    "networkSummary": "资料列IEPL、VLESS，2024年运营",
+    "protocols": [
+      "VLESS"
+    ],
+    "regionsSummary": "资料列IEPL、VLESS，2024年运营",
+    "clientsSummary": "自研客户端与第三方订阅，具体软件未知",
+    "supportsThirdPartyClash": "conditional",
+    "paymentMethods": [],
+    "discountCodes": [],
+    "refundPolicy": null,
+    "devicePolicy": null,
+    "aiStreamingSummary": "按原档案的场景宣传或历史摘要描述；缺少统一逐项测试，不推断支持列表。",
+    "historicalPerfSummary": "无可比逐地区有效测量；不生成实测图或性能排名",
+    "limitations": [
+      "价格、流量重置时间、优惠码及客户端权限以原始文字资料为依据，下单前须在品牌官网复核当前条款",
+      "含历史文字性能记录或单日节点测速快照，不代表全天候稳定性或所有宽带运营商一致表现"
+    ],
+    "relatedBrandSlugs": [
+      "twilight",
+      "dalaoyun",
+      "tiziyun"
+    ],
+    "canonicalUrl": "/brands/shenxing/",
+    "facts": [
+      {
+        "factId": "shenxing-identity",
+        "relation": "品牌 → 服务类别",
+        "value": "网络订阅 / 代理服务；不是机场航空设施",
+        "statusNote": "编辑分类"
+      },
+      {
+        "factId": "shenxing-plans",
+        "relation": "品牌 → 提供 → 套餐",
+        "value": "年付折合约14元/月120GB/月；实际年付总额及月付未知",
+        "statusNote": "user_supplied；在售未核验"
+      },
+      {
+        "factId": "shenxing-network",
+        "relation": "品牌 → 线路 / 协议 / 地区",
+        "value": "资料列IEPL、VLESS，2024年运营",
+        "statusNote": "vendor_reported / user_supplied"
+      },
+      {
+        "factId": "shenxing-client",
+        "relation": "品牌或套餐 → 客户端 / 订阅条件",
+        "value": "自研客户端与第三方订阅，具体软件未知",
+        "statusNote": "依实际套餐及资料条件"
+      },
+      {
+        "factId": "shenxing-scenario",
+        "relation": "资料特征 → 用户研究场景",
+        "value": "比60GB轻量档需要更多流量但仍关注预算的用户",
+        "statusNote": "编辑分析；非实际用户调查"
+      },
+      {
+        "factId": "shenxing-compare",
+        "relation": "品牌 → 可比对象",
+        "value": "大佬云、梯子云、暮光加速；对照年付折算与实际月付",
+        "statusNote": "编辑选题；非性能排名"
+      },
+      {
+        "factId": "shenxing-limits",
+        "relation": "事实 → 限制条件",
+        "value": "xs0077、新客7折条件未明；不得把折合14元当月付",
+        "statusNote": "待核实 / 历史 / 条件说明"
+      },
+      {
+        "factId": "shenxing-entry",
+        "relation": "品牌 → 原始注册或推广入口",
+        "value": "`https://qwerty.shenxingaff.com/#/?code=gawDQqVE`",
+        "statusNote": "原文保留；有效性及归属未核验"
+      },
+      {
+        "factId": "shenxing-offer",
+        "relation": "品牌 → 优惠码 / 邀请码",
+        "value": "**基础数据**：2024年运营 ／ 年付约14元/月 120GB/月 ／ 优惠码 `xs0077`",
+        "statusNote": "原始记录；适用范围与时效须核对"
+      },
+      {
+        "factId": "shenxing-performance",
+        "relation": "品牌 → 性能记录",
+        "value": "无可比逐地区有效测量；不生成实测图或性能排名",
+        "statusNote": "历史文字记录 / 未测试；非本站独立实测"
+      },
+      {
+        "factId": "shenxing-availability",
+        "relation": "品牌或套餐 → AI / 流媒体资料",
+        "value": "按原档案的场景宣传或历史摘要描述；缺少统一逐项测试，不推断支持列表。",
+        "statusNote": "品牌资料 / 历史 / 未核验"
+      }
+    ],
+    "faqs": [
+      {
+        "question": "神行加速：神行的120GB比60GB多多少？",
+        "answer": "名义月度额度为两倍，其他权益及成本仍需比较。"
+      },
+      {
+        "question": "神行加速：14元是否月付？",
+        "answer": "是年付折算记录，当前实际月付和年付总价未给。"
+      },
+      {
+        "question": "神行加速：新用户7折可续费吗？",
+        "answer": "原文只说明新客优惠，不确认续费。"
+      },
+      {
+        "question": "神行加速适合哪类用户了解？",
+        "answer": "从资料与选择条件看，可供比60GB轻量档需要更多流量但仍关注预算的用户比较。需要先核对付款条件、设备或客户端及当前在售情况；不是速度或稳定性保证。"
+      },
+      {
+        "question": "神行加速的线路、协议与客户端资料是什么？",
+        "answer": "资料列IEPL、VLESS，2024年运营。自研客户端与第三方订阅，具体软件未知。线路名称与协议不等于实际性能或通用订阅兼容。"
+      },
+      {
+        "question": "神行加速和哪些机场可以比较？",
+        "answer": "大佬云、梯子云、暮光加速；对照年付折算与实际月付。只按可比事实研究，未知项不评分，历史与现行数据不混排。"
+      }
+    ],
+    "candidateKeywords": [
+      "神行加速机场",
+      "神行加速评测",
+      "神行加速套餐价格",
+      "神行加速 14元年付折算",
+      "神行加速 120GB月度",
+      "神行加速 年付实际总价",
+      "神行加速 120GB对比",
+      "神行加速怎么样",
+      "神行加速注册链接",
+      "神行加速优惠码",
+      "神行加速 新用户7折",
+      "神行加速 优惠条件",
+      "神行加速客户端",
+      "神行加速使用教程",
+      "神行加速 自研客户端",
+      "神行加速 第三方订阅",
+      "神行加速节点与线路",
+      "神行加速退款政策",
+      "神行加速适合什么人",
+      "神行加速运营状态",
+      "神行加速 xs0077",
+      "神行加速 IEPL",
+      "神行加速 VLESS",
+      "神行加速 中低预算"
+    ],
+    "rawSourceLineStart": 4138,
+    "rawSourceLineEnd": 4263,
+    "sourceDate": null,
+    "updatedAt": "2026-12-19",
+    "reviewStatus": "needs_human_review"
+  },
+  {
+    "brandId": "brand-huanqiuti",
+    "slug": "huanqiuti",
+    "name": "环球梯",
+    "aliases": [
+      "环球梯"
+    ],
+    "commercialOrder": null,
+    "displayIndex": 30,
+    "commercialStatus": "listed",
+    "isHistorical": false,
+    "researchAngle": "60GB低预算年付与原始入口核对",
+    "answerFirstSummary": "环球梯是本资料库收录的网络订阅服务品牌。其核心选购问题是60GB低预算年付与原始入口核对。已知价格与流量为：年付折合约5.6元/月60GB/月，实际总价未给。线路与技术方面，资料列IEPL、VLESS，2024年运营。使用方式方面，自研客户端及第三方订阅，具体软件未知。对于预算优先、关注续费及入口准确性的用户，值得将实际付款、月度或总额度及客户端条件放在同一口径下查看。 不能从宣传或单次测量推出长期稳定性。需要特别核对：HQ66及季付以上7折；原链接不带Hash，需原样保留。横向研究可以参考大佬云、闪电鼠、云界线、榴莲云；按真实条款比较；比较结论仅适用于实际已有证据，不替代实际购买页面或服务条款。",
+    "launchYear": "2024年",
+    "networkSummary": "资料列IEPL、VLESS，2024年运营",
+    "protocols": [
+      "VLESS"
+    ],
+    "regionsSummary": "资料列IEPL、VLESS，2024年运营",
+    "clientsSummary": "自研客户端及第三方订阅，具体软件未知",
+    "supportsThirdPartyClash": "conditional",
+    "paymentMethods": [],
+    "discountCodes": [],
+    "refundPolicy": null,
+    "devicePolicy": null,
+    "aiStreamingSummary": "按原档案的场景宣传或历史摘要描述；缺少统一逐项测试，不推断支持列表。",
+    "historicalPerfSummary": "无可比逐地区有效测量；不生成实测图或性能排名",
+    "limitations": [
+      "价格、流量重置时间、优惠码及客户端权限以原始文字资料为依据，下单前须在品牌官网复核当前条款",
+      "含历史文字性能记录或单日节点测速快照，不代表全天候稳定性或所有宽带运营商一致表现"
+    ],
+    "relatedBrandSlugs": [
+      "dalaoyun",
+      "shandianshu",
+      "yunjiexian",
+      "liulianyun"
+    ],
+    "canonicalUrl": "/brands/huanqiuti/",
+    "facts": [
+      {
+        "factId": "huanqiuti-identity",
+        "relation": "品牌 → 服务类别",
+        "value": "网络订阅 / 代理服务；不是机场航空设施",
+        "statusNote": "编辑分类"
+      },
+      {
+        "factId": "huanqiuti-plans",
+        "relation": "品牌 → 提供 → 套餐",
+        "value": "年付折合约5.6元/月60GB/月，实际总价未给",
+        "statusNote": "user_supplied；在售未核验"
+      },
+      {
+        "factId": "huanqiuti-network",
+        "relation": "品牌 → 线路 / 协议 / 地区",
+        "value": "资料列IEPL、VLESS，2024年运营",
+        "statusNote": "vendor_reported / user_supplied"
+      },
+      {
+        "factId": "huanqiuti-client",
+        "relation": "品牌或套餐 → 客户端 / 订阅条件",
+        "value": "自研客户端及第三方订阅，具体软件未知",
+        "statusNote": "依实际套餐及资料条件"
+      },
+      {
+        "factId": "huanqiuti-scenario",
+        "relation": "资料特征 → 用户研究场景",
+        "value": "预算优先、关注续费及入口准确性的用户",
+        "statusNote": "编辑分析；非实际用户调查"
+      },
+      {
+        "factId": "huanqiuti-compare",
+        "relation": "品牌 → 可比对象",
+        "value": "大佬云、闪电鼠、云界线、榴莲云；按真实条款比较",
+        "statusNote": "编辑选题；非性能排名"
+      },
+      {
+        "factId": "huanqiuti-limits",
+        "relation": "事实 → 限制条件",
+        "value": "HQ66及季付以上7折；原链接不带Hash，需原样保留",
+        "statusNote": "待核实 / 历史 / 条件说明"
+      },
+      {
+        "factId": "huanqiuti-entry",
+        "relation": "品牌 → 原始注册或推广入口",
+        "value": "`https://qwerty.huanqiutiaff.com/?code=9I4KRNPH`",
+        "statusNote": "原文保留；有效性及归属未核验"
+      },
+      {
+        "factId": "huanqiuti-offer",
+        "relation": "品牌 → 优惠码 / 邀请码",
+        "value": "**基础数据**：2024年运营 ／ 年付约5.6元/月 60GB/月 ／ 优惠码 `HQ66`",
+        "statusNote": "原始记录；适用范围与时效须核对"
+      },
+      {
+        "factId": "huanqiuti-performance",
+        "relation": "品牌 → 性能记录",
+        "value": "无可比逐地区有效测量；不生成实测图或性能排名",
+        "statusNote": "历史文字记录 / 未测试；非本站独立实测"
+      },
+      {
+        "factId": "huanqiuti-availability",
+        "relation": "品牌或套餐 → AI / 流媒体资料",
+        "value": "按原档案的场景宣传或历史摘要描述；缺少统一逐项测试，不推断支持列表。",
+        "statusNote": "品牌资料 / 历史 / 未核验"
+      }
+    ],
+    "faqs": [
+      {
+        "question": "环球梯与其他5.6元档有什么独有优势？",
+        "answer": "资料规格接近，没有足够证据证明独有性能或服务优势。"
+      },
+      {
+        "question": "环球梯：注册地址为何无Hash？",
+        "answer": "原地址如此记录，不自行添加。"
+      },
+      {
+        "question": "环球梯：实际年付总价是多少？",
+        "answer": "未提供，不能由近似折算价反推。"
+      },
+      {
+        "question": "环球梯适合哪类用户了解？",
+        "answer": "从资料与选择条件看，可供预算优先、关注续费及入口准确性的用户比较。需要先核对付款条件、设备或客户端及当前在售情况；不是速度或稳定性保证。"
+      },
+      {
+        "question": "环球梯的线路、协议与客户端资料是什么？",
+        "answer": "资料列IEPL、VLESS，2024年运营。自研客户端及第三方订阅，具体软件未知。线路名称与协议不等于实际性能或通用订阅兼容。"
+      },
+      {
+        "question": "环球梯和哪些机场可以比较？",
+        "answer": "大佬云、闪电鼠、云界线、榴莲云；按真实条款比较。只按可比事实研究，未知项不评分，历史与现行数据不混排。"
+      }
+    ],
+    "candidateKeywords": [
+      "环球梯机场",
+      "环球梯评测",
+      "环球梯套餐价格",
+      "环球梯 5.6元折算",
+      "环球梯 60GB年付",
+      "环球梯 实际付款",
+      "环球梯怎么样",
+      "环球梯注册链接",
+      "环球梯优惠码",
+      "环球梯 季付7折",
+      "环球梯客户端",
+      "环球梯使用教程",
+      "环球梯 自研客户端",
+      "环球梯 通用订阅核查",
+      "环球梯节点与线路",
+      "环球梯退款政策",
+      "环球梯适合什么人",
+      "环球梯运营状态",
+      "环球梯 HQ66",
+      "环球梯 IEPL",
+      "环球梯 VLESS",
+      "环球梯 原始入口",
+      "环球梯 续费条件",
+      "环球梯 低预算比较"
+    ],
+    "rawSourceLineStart": 4264,
+    "rawSourceLineEnd": 4390,
+    "sourceDate": null,
+    "updatedAt": "2026-12-19",
+    "reviewStatus": "needs_human_review"
+  },
+  {
+    "brandId": "brand-tiziyun",
+    "slug": "tiziyun",
+    "name": "梯子云",
+    "aliases": [
+      "梯子云"
+    ],
+    "commercialOrder": null,
+    "displayIndex": 31,
+    "commercialStatus": "listed",
+    "isHistorical": false,
+    "researchAngle": "自研客户端与通用订阅双支持、60GB年付",
+    "answerFirstSummary": "梯子云是本资料库收录的网络订阅服务品牌。其核心选购问题是自研客户端与通用订阅双支持、60GB年付。已知价格与流量为：年付折合约7.4元/月60GB/月；完整价表未给。线路与技术方面，资料列IEPL、VLESS、60+节点、2Gbps+及500Mbps高峰冗余宣传。使用方式方面，全平台自研客户端与通用订阅，具体软件格式仍待核对。对于兼顾简单登录和第三方配置的用户，值得将实际付款、月度或总额度及客户端条件放在同一口径下查看。 不能从宣传或单次测量推出长期稳定性。需要特别核对：tiziyun规则未知；带宽与冗余不是用户测速。横向研究可以参考隐形人、飞猫云、光速云；比较客户端政策；比较结论仅适用于实际已有证据，不替代实际购买页面或服务条款。",
+    "launchYear": "2025年",
+    "networkSummary": "资料列IEPL、VLESS、60+节点、2Gbps+及500Mbps高峰冗余宣传",
+    "protocols": [
+      "VLESS"
+    ],
+    "regionsSummary": "资料列IEPL、VLESS、60+节点、2Gbps+及500Mbps高峰冗余宣传",
+    "clientsSummary": "全平台自研客户端与通用订阅，具体软件格式仍待核对",
+    "supportsThirdPartyClash": "conditional",
+    "paymentMethods": [],
+    "discountCodes": [],
+    "refundPolicy": null,
+    "devicePolicy": null,
+    "aiStreamingSummary": "按原档案的场景宣传或历史摘要描述；缺少统一逐项测试，不推断支持列表。",
+    "historicalPerfSummary": "无可比逐地区有效测量；不生成实测图或性能排名",
+    "limitations": [
+      "价格、流量重置时间、优惠码及客户端权限以原始文字资料为依据，下单前须在品牌官网复核当前条款",
+      "含历史文字性能记录或单日节点测速快照，不代表全天候稳定性或所有宽带运营商一致表现"
+    ],
+    "relatedBrandSlugs": [
+      "guangsuyun",
+      "flycat",
+      "invisible"
+    ],
+    "canonicalUrl": "/brands/tiziyun/",
+    "facts": [
+      {
+        "factId": "tiziyun-identity",
+        "relation": "品牌 → 服务类别",
+        "value": "网络订阅 / 代理服务；不是机场航空设施",
+        "statusNote": "编辑分类"
+      },
+      {
+        "factId": "tiziyun-plans",
+        "relation": "品牌 → 提供 → 套餐",
+        "value": "年付折合约7.4元/月60GB/月；完整价表未给",
+        "statusNote": "user_supplied；在售未核验"
+      },
+      {
+        "factId": "tiziyun-network",
+        "relation": "品牌 → 线路 / 协议 / 地区",
+        "value": "资料列IEPL、VLESS、60+节点、2Gbps+及500Mbps高峰冗余宣传",
+        "statusNote": "vendor_reported / user_supplied"
+      },
+      {
+        "factId": "tiziyun-client",
+        "relation": "品牌或套餐 → 客户端 / 订阅条件",
+        "value": "全平台自研客户端与通用订阅，具体软件格式仍待核对",
+        "statusNote": "依实际套餐及资料条件"
+      },
+      {
+        "factId": "tiziyun-scenario",
+        "relation": "资料特征 → 用户研究场景",
+        "value": "兼顾简单登录和第三方配置的用户",
+        "statusNote": "编辑分析；非实际用户调查"
+      },
+      {
+        "factId": "tiziyun-compare",
+        "relation": "品牌 → 可比对象",
+        "value": "隐形人、飞猫云、光速云；比较客户端政策",
+        "statusNote": "编辑选题；非性能排名"
+      },
+      {
+        "factId": "tiziyun-limits",
+        "relation": "事实 → 限制条件",
+        "value": "tiziyun规则未知；带宽与冗余不是用户测速",
+        "statusNote": "待核实 / 历史 / 条件说明"
+      },
+      {
+        "factId": "tiziyun-entry",
+        "relation": "品牌 → 原始注册或推广入口",
+        "value": "`https://tiziyun3.ladderaff.com/#/?code=7EmnpHs0`",
+        "statusNote": "原文保留；有效性及归属未核验"
+      },
+      {
+        "factId": "tiziyun-offer",
+        "relation": "品牌 → 优惠码 / 邀请码",
+        "value": "**基础数据**：2025年运营 ／ 年付约7.4元/月 60GB/月 ／ 优惠码 `tiziyun`",
+        "statusNote": "原始记录；适用范围与时效须核对"
+      },
+      {
+        "factId": "tiziyun-performance",
+        "relation": "品牌 → 性能记录",
+        "value": "无可比逐地区有效测量；不生成实测图或性能排名",
+        "statusNote": "历史文字记录 / 未测试；非本站独立实测"
+      },
+      {
+        "factId": "tiziyun-availability",
+        "relation": "品牌或套餐 → AI / 流媒体资料",
+        "value": "按原档案的场景宣传或历史摘要描述；缺少统一逐项测试，不推断支持列表。",
+        "statusNote": "品牌资料 / 历史 / 未核验"
+      }
+    ],
+    "faqs": [
+      {
+        "question": "梯子云与隐形人订阅政策差别？",
+        "answer": "梯子云资料列自研及通用订阅，隐形人正文明确不提供订阅。"
+      },
+      {
+        "question": "梯子云：60+节点是真实在线数吗？",
+        "answer": "品牌资料所列数量，当前在线未核验。"
+      },
+      {
+        "question": "梯子云：500Mbps高峰冗余等于实际下载吗？",
+        "answer": "不是；属于线路资源宣传，缺实际测速环境。"
+      },
+      {
+        "question": "梯子云适合哪类用户了解？",
+        "answer": "从资料与选择条件看，可供兼顾简单登录和第三方配置的用户比较。需要先核对付款条件、设备或客户端及当前在售情况；不是速度或稳定性保证。"
+      },
+      {
+        "question": "梯子云的线路、协议与客户端资料是什么？",
+        "answer": "资料列IEPL、VLESS、60+节点、2Gbps+及500Mbps高峰冗余宣传。全平台自研客户端与通用订阅，具体软件格式仍待核对。线路名称与协议不等于实际性能或通用订阅兼容。"
+      },
+      {
+        "question": "梯子云和哪些机场可以比较？",
+        "answer": "隐形人、飞猫云、光速云；比较客户端政策。只按可比事实研究，未知项不评分，历史与现行数据不混排。"
+      }
+    ],
+    "candidateKeywords": [
+      "梯子云机场",
+      "梯子云评测",
+      "梯子云套餐价格",
+      "梯子云 7.4元折算",
+      "梯子云 60GB年付",
+      "梯子云 2Gbps标称",
+      "梯子云怎么样",
+      "梯子云注册链接",
+      "梯子云优惠码",
+      "梯子云客户端",
+      "梯子云使用教程",
+      "梯子云 自研全平台客户端",
+      "梯子云 通用订阅",
+      "梯子云 兼容性",
+      "梯子云节点与线路",
+      "梯子云退款政策",
+      "梯子云适合什么人",
+      "梯子云运营状态",
+      "梯子云 60+节点",
+      "梯子云 500Mbps冗余",
+      "梯子云 tiziyun",
+      "梯子云 IEPL",
+      "梯子云 VLESS",
+      "梯子云 新手登录"
+    ],
+    "rawSourceLineStart": 4391,
+    "rawSourceLineEnd": 4522,
+    "sourceDate": null,
+    "updatedAt": "2026-12-19",
+    "reviewStatus": "needs_human_review"
+  },
+  {
+    "brandId": "brand-lingdongcloud",
+    "slug": "lingdongcloud",
+    "name": "灵动云",
+    "aliases": [
+      "灵动云"
+    ],
+    "commercialOrder": null,
+    "displayIndex": 32,
+    "commercialStatus": "historical_archive",
+    "isHistorical": true,
+    "researchAngle": "2026年8月历史多周期、流量包与测试摘要",
+    "answerFirstSummary": "灵动云是本资料库收录的网络订阅服务品牌。现有记录属于历史资料。其核心选购问题是2026年8月历史多周期、流量包与测试摘要。已知价格与流量为：历史20元100GB/月、99元年付70GB/月；另有300GB、700GB、1.5T周期套餐及199元150G等一次性包。线路与技术方面，历史资料列IEPL及VLESS，站点文案混提Trojan；2025年开业资料。使用方式方面，当前客户端与订阅支持未知。对于研究历史价格、旧测试差异及续费核查的用户，值得将实际付款、月度或总额度及客户端条件放在同一口径下查看。 不能从宣传或单次测量推出长期稳定性。需要特别核对：2026-07-20/21第三方摘要无完整证据；旧链接和价格不视为当前。横向研究可以参考浪网、边缘节点；仅比较同日期历史记录；比较结论仅适用于实际已有证据，不替代实际购买页面或服务条款。",
+    "launchYear": "2025年",
+    "networkSummary": "历史资料列IEPL及VLESS，站点文案混提Trojan；2025年开业资料",
+    "protocols": [
+      "VLESS",
+      "Trojan"
+    ],
+    "regionsSummary": "历史资料列IEPL及VLESS，站点文案混提Trojan；2025年开业资料",
+    "clientsSummary": "当前客户端与订阅支持未知",
+    "supportsThirdPartyClash": "unknown",
+    "paymentMethods": [
+      "支付宝",
+      "微信",
+      "USDT"
+    ],
+    "discountCodes": [],
+    "refundPolicy": null,
+    "devicePolicy": null,
+    "aiStreamingSummary": "按原档案的场景宣传或历史摘要描述；缺少统一逐项测试，不推断支持列表。",
+    "historicalPerfSummary": "2026-07-20/21 历史第三方摘要：珠海联通9Gbps、60测速/60解锁；20–80MB/s、HTTPS延迟偏高，原始完整证据缺失。",
+    "limitations": [
+      "历史档案品牌：当前是否仍在运营及实时价格未经独立核验，不纳入常规当前套餐排名",
+      "含历史文字性能记录或单日节点测速快照，不代表全天候稳定性或所有宽带运营商一致表现"
+    ],
+    "relatedBrandSlugs": [
+      "wavenet",
+      "edgenova"
+    ],
+    "canonicalUrl": "/brands/lingdongcloud/",
+    "facts": [
+      {
+        "factId": "lingdongcloud-identity",
+        "relation": "品牌 → 服务类别",
+        "value": "网络订阅 / 代理服务；不是机场航空设施",
+        "statusNote": "编辑分类"
+      },
+      {
+        "factId": "lingdongcloud-plans",
+        "relation": "品牌 → 提供 → 套餐",
+        "value": "历史20元100GB/月、99元年付70GB/月；另有300GB、700GB、1.5T周期套餐及199元150G等一次性包",
+        "statusNote": "historical"
+      },
+      {
+        "factId": "lingdongcloud-network",
+        "relation": "品牌 → 线路 / 协议 / 地区",
+        "value": "历史资料列IEPL及VLESS，站点文案混提Trojan；2025年开业资料",
+        "statusNote": "historical"
+      },
+      {
+        "factId": "lingdongcloud-client",
+        "relation": "品牌或套餐 → 客户端 / 订阅条件",
+        "value": "当前客户端与订阅支持未知",
+        "statusNote": "依实际套餐及资料条件"
+      },
+      {
+        "factId": "lingdongcloud-scenario",
+        "relation": "资料特征 → 用户研究场景",
+        "value": "研究历史价格、旧测试差异及续费核查的用户",
+        "statusNote": "编辑分析；非实际用户调查"
+      },
+      {
+        "factId": "lingdongcloud-compare",
+        "relation": "品牌 → 可比对象",
+        "value": "浪网、边缘节点；仅比较同日期历史记录",
+        "statusNote": "编辑选题；非性能排名"
+      },
+      {
+        "factId": "lingdongcloud-limits",
+        "relation": "事实 → 限制条件",
+        "value": "2026-07-20/21第三方摘要无完整证据；旧链接和价格不视为当前",
+        "statusNote": "待核实 / 历史 / 条件说明"
+      },
+      {
+        "factId": "lingdongcloud-entry",
+        "relation": "品牌 → 原始注册或推广入口",
+        "value": "`https://varnexa.lingdongaff.com/#/?code=wZvEhEoI`",
+        "statusNote": "原文保留；有效性及归属未核验"
+      },
+      {
+        "factId": "lingdongcloud-offer",
+        "relation": "品牌 → 优惠码 / 邀请码",
+        "value": "- 优惠码：未提供",
+        "statusNote": "原始记录；适用范围与时效须核对"
+      },
+      {
+        "factId": "lingdongcloud-performance",
+        "relation": "品牌 → 性能记录",
+        "value": "2026-07-20/21 历史第三方摘要：珠海联通9Gbps、60测速/60解锁；20–80MB/s、HTTPS延迟偏高，原始完整证据缺失。",
+        "statusNote": "历史文字记录 / 未测试；非本站独立实测"
+      },
+      {
+        "factId": "lingdongcloud-availability",
+        "relation": "品牌或套餐 → AI / 流媒体资料",
+        "value": "按原档案的场景宣传或历史摘要描述；缺少统一逐项测试，不推断支持列表。",
+        "statusNote": "品牌资料 / 历史 / 未核验"
+      }
+    ],
+    "faqs": [
+      {
+        "question": "灵动云：历史99元年付多少流量？",
+        "answer": "2026-08-09记录为70G/月，不代表现行报价。"
+      },
+      {
+        "question": "灵动云：历史测速如何？",
+        "answer": "原文摘要记载2026-07-20/21珠海联通测试20–80MB/s、HTTPS延迟偏高；无完整原始证据。"
+      },
+      {
+        "question": "灵动云：当时平台支持是否一致？",
+        "answer": "摘要称OpenAI多地区可用但TikTok多失败、部分节点地区识别异常，不外推现在。"
+      },
+      {
+        "question": "灵动云适合哪类用户了解？",
+        "answer": "从资料与选择条件看，可供研究历史价格、旧测试差异及续费核查的用户比较。需要先核对付款条件、设备或客户端及当前在售情况；不是速度或稳定性保证。"
+      },
+      {
+        "question": "灵动云的线路、协议与客户端资料是什么？",
+        "answer": "历史资料列IEPL及VLESS，站点文案混提Trojan；2025年开业资料。当前客户端与订阅支持未知。线路名称与协议不等于实际性能或通用订阅兼容。"
+      },
+      {
+        "question": "灵动云和哪些机场可以比较？",
+        "answer": "浪网、边缘节点；仅比较同日期历史记录。只按可比事实研究，未知项不评分，历史与现行数据不混排。"
+      }
+    ],
+    "candidateKeywords": [
+      "灵动云机场",
+      "灵动云评测",
+      "灵动云套餐价格",
+      "灵动云 历史拂风20元",
+      "灵动云 历史穿云99元",
+      "灵动云 1.5T套餐",
+      "灵动云 闲云150G",
+      "灵动云 惊云400G",
+      "灵动云 飞云800G",
+      "灵动云 2026年8月价格",
+      "灵动云怎么样",
+      "灵动云注册链接",
+      "灵动云优惠码",
+      "灵动云客户端",
+      "灵动云使用教程",
+      "灵动云节点与线路",
+      "灵动云退款政策",
+      "灵动云适合什么人",
+      "灵动云运营状态",
+      "灵动云 IEPL历史",
+      "灵动云 VLESS历史",
+      "灵动云 2026年7月测速",
+      "灵动云 续费核查",
+      "灵动云 平台地区差异"
+    ],
+    "rawSourceLineStart": 4523,
+    "rawSourceLineEnd": 4684,
+    "sourceDate": null,
+    "updatedAt": "2026-12-19",
+    "reviewStatus": "needs_human_review"
+  },
+  {
+    "brandId": "brand-wavenet",
+    "slug": "wavenet",
+    "name": "浪网",
+    "aliases": [
+      "浪网"
+    ],
+    "commercialOrder": null,
+    "displayIndex": 33,
+    "commercialStatus": "historical_archive",
+    "isHistorical": true,
+    "researchAngle": "历史商业2000G、多周期价格及缺失流量",
+    "answerFirstSummary": "浪网是本资料库收录的网络订阅服务品牌。现有记录属于历史资料。其核心选购问题是历史商业2000G、多周期价格及缺失流量。已知价格与流量为：历史月付30元入门流量未知、70元450G、120元800G、200元2000G；年付119元80G/月；一次性239元180G等。线路与技术方面，2026-08-09历史资料标IEPL，具体协议未知。使用方式方面，客户端、设备与订阅未提供。对于希望查询历史大流量及付款周期的用户，值得将实际付款、月度或总额度及客户端条件放在同一口径下查看。 不能从宣传或单次测量推出长期稳定性。需要特别核对：入门档流量缺失；无独立测量或当前在售证据。横向研究可以参考灵动云、边缘节点；同日历史价格研究；比较结论仅适用于实际已有证据，不替代实际购买页面或服务条款。",
+    "launchYear": null,
+    "networkSummary": "2026-08-09历史资料标IEPL，具体协议未知",
+    "protocols": [],
+    "regionsSummary": "2026-08-09历史资料标IEPL，具体协议未知",
+    "clientsSummary": "客户端、设备与订阅未提供",
+    "supportsThirdPartyClash": "unknown",
+    "paymentMethods": [],
+    "discountCodes": [],
+    "refundPolicy": null,
+    "devicePolicy": null,
+    "aiStreamingSummary": "按原档案的场景宣传或历史摘要描述；缺少统一逐项测试，不推断支持列表。",
+    "historicalPerfSummary": "无可比逐地区有效测量；不生成实测图或性能排名",
+    "limitations": [
+      "历史档案品牌：当前是否仍在运营及实时价格未经独立核验，不纳入常规当前套餐排名",
+      "含历史文字性能记录或单日节点测速快照，不代表全天候稳定性或所有宽带运营商一致表现"
+    ],
+    "relatedBrandSlugs": [
+      "lingdongcloud",
+      "edgenova"
+    ],
+    "canonicalUrl": "/brands/wavenet/",
+    "facts": [
+      {
+        "factId": "wavenet-identity",
+        "relation": "品牌 → 服务类别",
+        "value": "网络订阅 / 代理服务；不是机场航空设施",
+        "statusNote": "编辑分类"
+      },
+      {
+        "factId": "wavenet-plans",
+        "relation": "品牌 → 提供 → 套餐",
+        "value": "历史月付30元入门流量未知、70元450G、120元800G、200元2000G；年付119元80G/月；一次性239元180G等",
+        "statusNote": "historical"
+      },
+      {
+        "factId": "wavenet-network",
+        "relation": "品牌 → 线路 / 协议 / 地区",
+        "value": "2026-08-09历史资料标IEPL，具体协议未知",
+        "statusNote": "historical"
+      },
+      {
+        "factId": "wavenet-client",
+        "relation": "品牌或套餐 → 客户端 / 订阅条件",
+        "value": "客户端、设备与订阅未提供",
+        "statusNote": "依实际套餐及资料条件"
+      },
+      {
+        "factId": "wavenet-scenario",
+        "relation": "资料特征 → 用户研究场景",
+        "value": "希望查询历史大流量及付款周期的用户",
+        "statusNote": "编辑分析；非实际用户调查"
+      },
+      {
+        "factId": "wavenet-compare",
+        "relation": "品牌 → 可比对象",
+        "value": "灵动云、边缘节点；同日历史价格研究",
+        "statusNote": "编辑选题；非性能排名"
+      },
+      {
+        "factId": "wavenet-limits",
+        "relation": "事实 → 限制条件",
+        "value": "入门档流量缺失；无独立测量或当前在售证据",
+        "statusNote": "待核实 / 历史 / 条件说明"
+      },
+      {
+        "factId": "wavenet-entry",
+        "relation": "品牌 → 原始注册或推广入口",
+        "value": "`https://varnexa.wavenetaff.com/#/?code=xwAM4tTd`",
+        "statusNote": "原文保留；有效性及归属未核验"
+      },
+      {
+        "factId": "wavenet-offer",
+        "relation": "品牌 → 优惠码 / 邀请码",
+        "value": "- 优惠码：未提供",
+        "statusNote": "原始记录；适用范围与时效须核对"
+      },
+      {
+        "factId": "wavenet-performance",
+        "relation": "品牌 → 性能记录",
+        "value": "无可比逐地区有效测量；不生成实测图或性能排名",
+        "statusNote": "历史文字记录 / 未测试；非本站独立实测"
+      },
+      {
+        "factId": "wavenet-availability",
+        "relation": "品牌或套餐 → AI / 流媒体资料",
+        "value": "按原档案的场景宣传或历史摘要描述；缺少统一逐项测试，不推断支持列表。",
+        "statusNote": "品牌资料 / 历史 / 未核验"
+      }
+    ],
+    "faqs": [
+      {
+        "question": "浪网：历史30元入门有多少流量？",
+        "answer": "原表字段缺失，不补写数字。"
+      },
+      {
+        "question": "浪网：200元商业档多少流量？",
+        "answer": "2026-08-09历史记录2000G/月。"
+      },
+      {
+        "question": "浪网：能用于当前价格榜吗？",
+        "answer": "不能，价格与在售状态尚未更新核验。"
+      },
+      {
+        "question": "浪网适合哪类用户了解？",
+        "answer": "从资料与选择条件看，可供希望查询历史大流量及付款周期的用户比较。需要先核对付款条件、设备或客户端及当前在售情况；不是速度或稳定性保证。"
+      },
+      {
+        "question": "浪网的线路、协议与客户端资料是什么？",
+        "answer": "2026-08-09历史资料标IEPL，具体协议未知。客户端、设备与订阅未提供。线路名称与协议不等于实际性能或通用订阅兼容。"
+      },
+      {
+        "question": "浪网和哪些机场可以比较？",
+        "answer": "灵动云、边缘节点；同日历史价格研究。只按可比事实研究，未知项不评分，历史与现行数据不混排。"
+      }
+    ],
+    "candidateKeywords": [
+      "浪网机场",
+      "浪网评测",
+      "浪网套餐价格",
+      "浪网 历史30元入门",
+      "浪网 历史70元450G",
+      "浪网 历史120元800G",
+      "浪网 历史200元2000G",
+      "浪网 119元年付",
+      "浪网 239元180G",
+      "浪网 入门流量缺失",
+      "浪网 历史价格",
+      "浪网怎么样",
+      "浪网注册链接",
+      "浪网优惠码",
+      "浪网客户端",
+      "浪网使用教程",
+      "浪网节点与线路",
+      "浪网退款政策",
+      "浪网适合什么人",
+      "浪网运营状态",
+      "浪网 历史多周期",
+      "浪网 IEPL历史",
+      "浪网 运营核查",
+      "浪网 定制线路包"
+    ],
+    "rawSourceLineStart": 4685,
+    "rawSourceLineEnd": 4843,
+    "sourceDate": null,
+    "updatedAt": "2026-12-19",
+    "reviewStatus": "needs_human_review"
+  },
+  {
+    "brandId": "brand-edgenova",
+    "slug": "edgenova",
+    "name": "边缘节点",
+    "aliases": [
+      "边缘节点"
+    ],
+    "commercialOrder": null,
+    "displayIndex": 34,
+    "commercialStatus": "historical_archive",
+    "isHistorical": true,
+    "researchAngle": "历史极界套餐、限时月付与年付资料",
+    "answerFirstSummary": "边缘节点是本资料库收录的网络订阅服务品牌。现有记录属于历史资料。其核心选购问题是历史极界套餐、限时月付与年付资料。已知价格与流量为：历史15元72G/月限时档；25元120G、50元250G、100元500G、200元1000G月付；108元年付45G/月限时。线路与技术方面，历史资料列高速直连/IPLC及多线路自动分配。使用方式方面，具体客户端、协议、设备条件未给。对于需要查询历史产品与核对当前活动的用户，值得将实际付款、月度或总额度及客户端条件放在同一口径下查看。 不能从宣传或单次测量推出长期稳定性。需要特别核对：TH888八折属历史；限时档不默认在售；无现行测试。横向研究可以参考灵动云、浪网；同日历史价格；不能作为当前价格榜；比较结论仅适用于实际已有证据，不替代实际购买页面或服务条款。",
+    "launchYear": null,
+    "networkSummary": "历史资料列高速直连/IPLC及多线路自动分配",
+    "protocols": [],
+    "regionsSummary": "历史资料列高速直连/IPLC及多线路自动分配",
+    "clientsSummary": "具体客户端、协议、设备条件未给",
+    "supportsThirdPartyClash": "unknown",
+    "paymentMethods": [
+      "支付宝",
+      "微信",
+      "USDT"
+    ],
+    "discountCodes": [
+      "TH888"
+    ],
+    "refundPolicy": null,
+    "devicePolicy": null,
+    "aiStreamingSummary": "按原档案的场景宣传或历史摘要描述；缺少统一逐项测试，不推断支持列表。",
+    "historicalPerfSummary": "无可比逐地区有效测量；不生成实测图或性能排名",
+    "limitations": [
+      "历史档案品牌：当前是否仍在运营及实时价格未经独立核验，不纳入常规当前套餐排名",
+      "含历史文字性能记录或单日节点测速快照，不代表全天候稳定性或所有宽带运营商一致表现"
+    ],
+    "relatedBrandSlugs": [
+      "lingdongcloud",
+      "wavenet"
+    ],
+    "canonicalUrl": "/brands/edgenova/",
+    "facts": [
+      {
+        "factId": "edgenova-identity",
+        "relation": "品牌 → 服务类别",
+        "value": "网络订阅 / 代理服务；不是机场航空设施",
+        "statusNote": "编辑分类"
+      },
+      {
+        "factId": "edgenova-plans",
+        "relation": "品牌 → 提供 → 套餐",
+        "value": "历史15元72G/月限时档；25元120G、50元250G、100元500G、200元1000G月付；108元年付45G/月限时",
+        "statusNote": "historical"
+      },
+      {
+        "factId": "edgenova-network",
+        "relation": "品牌 → 线路 / 协议 / 地区",
+        "value": "历史资料列高速直连/IPLC及多线路自动分配",
+        "statusNote": "historical"
+      },
+      {
+        "factId": "edgenova-client",
+        "relation": "品牌或套餐 → 客户端 / 订阅条件",
+        "value": "具体客户端、协议、设备条件未给",
+        "statusNote": "依实际套餐及资料条件"
+      },
+      {
+        "factId": "edgenova-scenario",
+        "relation": "资料特征 → 用户研究场景",
+        "value": "需要查询历史产品与核对当前活动的用户",
+        "statusNote": "编辑分析；非实际用户调查"
+      },
+      {
+        "factId": "edgenova-compare",
+        "relation": "品牌 → 可比对象",
+        "value": "灵动云、浪网；同日历史价格；不能作为当前价格榜",
+        "statusNote": "编辑选题；非性能排名"
+      },
+      {
+        "factId": "edgenova-limits",
+        "relation": "事实 → 限制条件",
+        "value": "TH888八折属历史；限时档不默认在售；无现行测试",
+        "statusNote": "待核实 / 历史 / 条件说明"
+      },
+      {
+        "factId": "edgenova-entry",
+        "relation": "品牌 → 原始注册或推广入口",
+        "value": "`https://work.edgenovaaff.cc/#/register?code=cl3iB5YG`",
+        "statusNote": "原文保留；有效性及归属未核验"
+      },
+      {
+        "factId": "edgenova-offer",
+        "relation": "品牌 → 优惠码 / 邀请码",
+        "value": "- 优惠码：TH888（8 折）；- 提供新用户优惠码。",
+        "statusNote": "原始记录；适用范围与时效须核对"
+      },
+      {
+        "factId": "edgenova-performance",
+        "relation": "品牌 → 性能记录",
+        "value": "无可比逐地区有效测量；不生成实测图或性能排名",
+        "statusNote": "历史文字记录 / 未测试；非本站独立实测"
+      },
+      {
+        "factId": "edgenova-availability",
+        "relation": "品牌或套餐 → AI / 流媒体资料",
+        "value": "按原档案的场景宣传或历史摘要描述；缺少统一逐项测试，不推断支持列表。",
+        "statusNote": "品牌资料 / 历史 / 未核验"
+      }
+    ],
+    "faqs": [
+      {
+        "question": "边缘节点15元档现在还有吗？",
+        "answer": "2026-08-09历史记录注明限时月付72G，现行活动未知。"
+      },
+      {
+        "question": "边缘节点：108元年付每月多少？",
+        "answer": "历史表45G/月，不能作为当前报价。"
+      },
+      {
+        "question": "边缘节点：TH888是否仍有效？",
+        "answer": "仅有历史八折记录，当前活动适用范围及有效性未知。"
+      },
+      {
+        "question": "边缘节点适合哪类用户了解？",
+        "answer": "从资料与选择条件看，可供需要查询历史产品与核对当前活动的用户比较。需要先核对付款条件、设备或客户端及当前在售情况；不是速度或稳定性保证。"
+      },
+      {
+        "question": "边缘节点的线路、协议与客户端资料是什么？",
+        "answer": "历史资料列高速直连/IPLC及多线路自动分配。具体客户端、协议、设备条件未给。线路名称与协议不等于实际性能或通用订阅兼容。"
+      },
+      {
+        "question": "边缘节点和哪些机场可以比较？",
+        "answer": "灵动云、浪网；同日历史价格；不能作为当前价格榜。只按可比事实研究，未知项不评分，历史与现行数据不混排。"
+      }
+    ],
+    "candidateKeywords": [
+      "边缘节点机场",
+      "边缘节点评测",
+      "边缘节点套餐价格",
+      "边缘节点 历史15元72G",
+      "边缘节点 极界标准120G",
+      "边缘节点 极界进阶250G",
+      "边缘节点 极界高级500G",
+      "边缘节点 极界极限1000G",
+      "边缘节点 108元限时年付",
+      "边缘节点 历史价格",
+      "边缘节点怎么样",
+      "边缘节点注册链接",
+      "边缘节点优惠码",
+      "边缘节点 现行优惠核查",
+      "边缘节点客户端",
+      "边缘节点使用教程",
+      "边缘节点 客户端未知",
+      "边缘节点节点与线路",
+      "边缘节点退款政策",
+      "边缘节点适合什么人",
+      "边缘节点运营状态",
+      "边缘节点 TH888历史",
+      "边缘节点 IPLC历史",
+      "边缘节点 多线路"
+    ],
+    "rawSourceLineStart": 4844,
+    "rawSourceLineEnd": 4978,
+    "sourceDate": null,
+    "updatedAt": "2026-12-19",
+    "reviewStatus": "needs_human_review"
+  }
+]

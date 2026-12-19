@@ -1,0 +1,29 @@
+{
+  "schemaVersion": "6.0",
+  "project": "clash梯子云（CLASH TIZIY）",
+  "domain": "https://clashtiziy.homes",
+  "domainSource": "data/site-config.ts + user specification",
+  "stage": "awaiting-deployment",
+  "updatedAt": "2026-12-19",
+  "indexableDefault": true,
+  "indexableToggle": "process.env.INDEXABLE !== 'false' (use `npm run build:noindex` for private review)",
+  "gates": {
+    "localPreviewPass": true,
+    "technicalSeoPass": true,
+    "faqSchemaSyncPass": true,
+    "pagefindChinesePass": true,
+    "p0Blockers": 0,
+    "p1Issues": 0,
+    "productionDeployed": false,
+    "productionHttpVerified": "BLOCKED",
+    "searchPlatformVerified": "BLOCKED",
+    "sitemapSubmitted": false
+  },
+  "nextHumanSteps": [
+    "Complete human content sign-off in audit/review-ledger.json for key commercial/research pages",
+    "Verify Guangsuyun coupon AMM & long-term discount terms on checkout page",
+    "Deploy docs/.vitepress/dist/ to Cloudflare Pages (Node 22 auto via .node-version) or Apache (using built .htaccess)",
+    "Verify live HTTPS, apex canonical 301 redirect, robots.txt, sitemap.xml, llms.txt, real 404 status",
+    "Configure SITE_VERIFY_GOOGLE / SITE_VERIFY_BING env vars if using meta verification and submit sitemap.xml in GSC / Bing Webmaster Tools"
+  ]
+}
